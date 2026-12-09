@@ -253,11 +253,11 @@ Aplicadas el 9 de diciembre de 2026 sobre los CSV de `traduccion/csv/`:
 - **Terminología unificada:** `MP` → `PM` (17), `placa` → `plataforma` (234), `Mam`/`señora Mam` → `Madame M` (33), y los actores `Kylie` → `Kyrie` y `Jessie.` → `Jessie`.
 - **37 correcciones adicionales** de fragmentos que no coincidían literalmente con la línea.
 
-Total: **753 líneas** de los CSV modificadas, sin cambios en el número de filas, IDs, subentradas ni etiquetas, y sin caracteres japoneses restantes.
+Total: **762 líneas** de los CSV modificadas (753 en la 1.2 y 9 ajustes posteriores en la 1.2.1), sin cambios en el número de filas, IDs, subentradas ni etiquetas, y sin caracteres japoneses restantes.
 
 Quedan sin aplicar unas 43 propuestas marcadas como dudosas (`revisar`) o sin texto de reemplazo concreto. `ATB`/`BTC`, `HP`/`VIT` y `Suburbio`/`Barriada` se dejan como decisión de estilo: el mod es coherente consigo mismo y el japonés usa ATB y HP.
 
-El `.pak` se ha reconstruido y validado entrada por entrada: **892.925 bytes**, SHA-256 `BD48AAA042A773921C5703AA3E1DB5FBD8492E3433F6163022F04E804C29894F`.
+El `.pak` se ha reconstruido y validado entrada por entrada: **892.994 bytes**, SHA-256 `DD862934E07B836412EE6805D834DEC09A22EFE8B972374300BEAD54F350560D`.
 
 ## Anexo
 

@@ -17,9 +17,14 @@ El mod se distribuye como **release** de este repositorio:
 
 - **[Descargar la última versión](../../releases/latest)**
 - Archivo: `pakchunk99_ES_JP_P.pak`
-- Versión: **1.2** (09/12/2026)
-- Tamaño: **892.925 bytes**
-- SHA-256: `BD48AAA042A773921C5703AA3E1DB5FBD8492E3433F6163022F04E804C29894F`
+- Versión: **1.2.1** (09/12/2026)
+- Tamaño: **892.994 bytes**
+- SHA-256: `DD862934E07B836412EE6805D834DEC09A22EFE8B972374300BEAD54F350560D`
+
+### Novedades de la 1.2.1
+
+- Corregida la línea `$pv_tnnl4_0140_0010_cld_0` («ティファ！» → «¡Tifa!»), que se quedó fuera de la 1.2.
+- Corregidos los medios y menores detectados en la revisión posterior: nombre de Marlene, «Ayúdame a rescatarla», redundancias de invocación y otros ajustes.
 
 ### Novedades de la 1.2
 

@@ -3608,7 +3608,7 @@ $ev_slu5b_4580_0100_elm_0,,Aun así...
 $ev_slu5b_4580_0100_elm_0,ACTOR,Elmyra
 $ev_slu5b_4580_0105_elm_0,,
 $ev_slu5b_4580_0105_elm_0,ACTOR,
-$ev_slu5b_4580_0110_elm_0,,Ayudádmela a rescatar.
+$ev_slu5b_4580_0110_elm_0,,Ayúdame a rescatarla.
 $ev_slu5b_4580_0110_elm_0,ACTOR,Elmyra
 $ev_slu5b_4580_0115_cld_0,,
 $ev_slu5b_4580_0115_cld_0,ACTOR,
@@ -14061,7 +14061,7 @@ $tk_slu5b_45_0391_0040_mbn_0,,Pues ahora dame a probar el sabor ajo dorado.
 $tk_slu5b_45_0391_0040_mbn_0,ACTOR,
 $tk_slu5b_45_0392_0010_mbn_0,,¿Conoces la fortuna de las judías chocobo?
 $tk_slu5b_45_0392_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0392_0020_mbn_0,,"Si lanzas una judía y la atrapas en la boca,<br>se cumple un deseo, ¿verdad?"
+$tk_slu5b_45_0392_0020_mbn_0,,"Si lanzas una haba de chocobo al aire y la atrapas con la boca,<br>se cumple un deseo, ¿verdad?"
 $tk_slu5b_45_0392_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0392_0030_mbn_0,,¡Allá va!
 $tk_slu5b_45_0392_0030_mbn_0,ACTOR,

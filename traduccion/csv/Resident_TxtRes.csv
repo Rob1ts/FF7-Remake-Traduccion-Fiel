@@ -4873,9 +4873,9 @@ $menu_DlcMenu_Category_Costume,,Atuendos
 $menu_DlcMenu_Category_Item,,Objetos
 $menu_DlcMenu_Category_SummonMateria,,Materias de invocación
 $menu_DlcMenu_Check,,Obtenido
-$menu_DlcMenu_Contents_Document_000,,"Materia de invocación ""Carbuncle"".<br>Otorga fuerza a los aliados con el brillo de la joya de su frente.<br>Permite invocar a la invocación ""Carbuncle""."
-$menu_DlcMenu_Contents_Document_001,,"Materia de invocación ""Cactilio"".<br>Con su cara despreocupada, lanza potentes ataques de púas.<br>Permite invocar a la invocación ""Cactilio""."
-$menu_DlcMenu_Contents_Document_002,,"Materia de invocación ""Chocobito"".<br>Revolotea alegre y domina hechizos de diversos elementos.<br>Permite invocar a la invocación ""Chocobito""."
+$menu_DlcMenu_Contents_Document_000,,"Materia de invocación ""Carbuncle"".<br>Otorga fuerza a los aliados con el brillo de la joya de su frente.<br>Permite invocar a ""Carbuncle""."
+$menu_DlcMenu_Contents_Document_001,,"Materia de invocación ""Cactilio"".<br>Con su cara despreocupada, lanza potentes ataques de púas.<br>Permite invocar a ""Cactilio""."
+$menu_DlcMenu_Contents_Document_002,,"Materia de invocación ""Chocobito"".<br>Revolotea alegre y domina hechizos de diversos elementos.<br>Permite invocar a ""Chocobito""."
 $menu_DlcMenu_Contents_Document_003,,"Protección ""Brazalete de Midgar"".<br>Brazalete inspirado en la ciudad de mako de Midgar.<br>Tiene una ranura de materia independiente."
 $menu_DlcMenu_Contents_Document_004,,"Protección ""Brazalete de Shinra"".<br>Lujoso brazalete con el emblema de la Compañía Shinra.<br>Tiene dos ranuras de materia independientes."
 $menu_DlcMenu_Contents_Document_005,,"Protección ""Brazalete de Corneo"".<br>Llamativo brazalete con la insignia de Don Corneo.<br>Tiene dos ranuras de materia vinculadas."
@@ -5607,7 +5607,7 @@ $menu_Loading_Character_Biggs_Title,,Biggs
 $menu_Loading_Character_Chadley_Text,,"Investigador de desarrollo de materias que pertenece a Shinra.<br>Encarga a Cloud la recogida de datos para crear nuevas materias.<br>Desconfía de las políticas de Shinra y, al filtrar nuevas materias a los suburbios,<br>pretende otorgarles poder para oponerse. Es un niño, pero tiene una inteligencia sobresaliente."
 $menu_Loading_Character_Chadley_Title,,Chadley
 $menu_Loading_Character_ChocoboSam_Text,,"Dueño del establo de chocobos del Mercado del Muro.<br>Es una persona influyente que controla el distrito turístico y uno de los representantes que pueden recomendar a alguien para la audición de esposa de Corneo.<br>Su servicio de transporte y reparto en carruaje chocobo, ""Sam's Delivery"", es todo un éxito.<br>Es un jugador de nacimiento<br>y busca más la emoción que la victoria."
-$menu_Loading_Character_ChocoboSam_Title,,Sam
+$menu_Loading_Character_ChocoboSam_Title,,"Sam, el experto en chocobos"
 $menu_Loading_Character_Cloud_Text,,"Ex-SOLDIER de 1.ª clase.<br>Tras abandonar Shinra, empezó a trabajar como ""hombre para todo"" en Midgar.<br>Carga una gran espada a la espalda y cumple los encargos con frialdad."
 $menu_Loading_Character_Cloud_Title,,Cloud Strife
 $menu_Loading_Character_Domino_Text,,Alcalde de la ciudad de mako de Midgar.<br>Shinra le ha arrebatado el poder real y lo tiene organizando documentos.<br>En secreto ha tejido una red de espionaje y espera la ocasión de derrocar a Shinra.<br>Se percata de la intrusión de Cloud y los suyos y maniobra para que la información no se transmita.

@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## v1.2.1 — 09/12/2026
+
+Correcciones posteriores a la publicación de la v1.2.
+
+- Corregida la línea `050-TNNL4` `$pv_tnnl4_0140_0010_cld_0` («ティファ！» → «¡Tifa!»), que se quedó fuera de la v1.2.
+- Corregidos 8 medios y menores detectados en la revisión posterior: nombre de Marlene en `030-SLUM7`, «Ayúdame a rescatarla», redundancias de invocación en los documentos de DLC, haba de chocobo, «¿Y si sigue así...?» y título de Sam.
+- Pak reconstruido: **892.994 bytes**, SHA-256 `DD862934E07B836412EE6805D834DEC09A22EFE8B972374300BEAD54F350560D`.
+
 ## v1.2 — 09/12/2026
 
 Revisión completa de la traducción contra el japonés original.
