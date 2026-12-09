@@ -84,7 +84,7 @@ $ev_town8_0010_0100_jec_1,,Pero puede que el mako vaporizado haya reaccionado.
 $ev_town8_0010_0100_jec_1,ACTOR,Jessie
 $ev_town8_0010_0110_blt_0,,"Joder, puede que se haya llevado parte de la ciudad."
 $ev_town8_0010_0110_blt_0,ACTOR,Barret
-$ev_town8_0010_0120_big_0,,La ciudad no importa. ¿Y el planeta?
+$ev_town8_0010_0120_big_0,,"¿Más que la ciudad, el planeta, no?"
 $ev_town8_0010_0120_big_0,ACTOR,Biggs
 $ev_town8_0010_0130_big_0,,
 $ev_town8_0010_0130_big_0,ACTOR,
@@ -134,7 +134,7 @@ $ev_town8_0090_0017_jec_0,,
 $ev_town8_0090_0017_jec_0,ACTOR,
 $ev_town8_0090_0018_jec_0,,
 $ev_town8_0090_0018_jec_0,ACTOR,
-$ev_town8_0090_0020_big_0,,"Vaya, qué puerta..."
+$ev_town8_0090_0020_big_0,,"Está abierta, está abierta..."
 $ev_town8_0090_0020_big_0,ACTOR,Biggs
 $ev_town8_0090_0030_jec_0,,"Al que estorba, hecho trizas. Vamos."
 $ev_town8_0090_0030_jec_0,ACTOR,Jessie
@@ -215,7 +215,7 @@ $ev_town8_0100_0260_jec_0,ACTOR,
 $ev_town8_0100_0270_big_0,,
 $ev_town8_0100_0270_big_0,ACTOR,
 $ev_town8_0130_0010_jec_0,,"Toc, toc."
-$ev_town8_0130_0010_jec_0,ACTOR,Jessie.
+$ev_town8_0130_0010_jec_0,ACTOR,Jessie
 $ev_town8_0130_0015_cld_0,,
 $ev_town8_0130_0015_cld_0,ACTOR,
 $ev_town8_0130_0020_cld_0,,
@@ -406,13 +406,13 @@ $ev_town8_0380_0200_ath_0,,No es suficiente ni de lejos.
 $ev_town8_0380_0200_ath_0,ACTOR,Florista
 $ev_town8_0380_0210_ath_0,,Y encima te he dicho que te la daba gratis.
 $ev_town8_0380_0210_ath_0,ACTOR,Florista
-$ev_town8_0380_0210_ath_1,,¡Estás intentando quitártela de encima! ¡Y por cinco guiles!
+$ev_town8_0380_0210_ath_1,,¡Estás intentando librarte de mí! ¡Y encima por cinco guiles!
 $ev_town8_0380_0210_ath_1,ACTOR,Florista
 $ev_town8_0380_0215_cld_0,,
 $ev_town8_0380_0215_cld_0,ACTOR,
 $ev_town8_0380_0216_cld_0,,
 $ev_town8_0380_0216_cld_0,ACTOR,
-$ev_town8_0380_0220_ath_0,,"Así no te vas a salvar, ¿eh?"
+$ev_town8_0380_0220_ath_0,,"Así no te vas a salir con la tuya, ¿eh?"
 $ev_town8_0380_0220_ath_0,ACTOR,Florista
 $ev_town8_0380_0230_ath_0,,"Su significado es ""reencuentro""."
 $ev_town8_0380_0230_ath_0,ACTOR,Florista
@@ -758,7 +758,7 @@ $ev_town8_0710_0146_sbm_0,,
 $ev_town8_0710_0146_sbm_0,ACTOR,
 $ev_town8_0760_0010_jec_0,,"Oye, ¿hablamos un momento?"
 $ev_town8_0760_0010_jec_0,ACTOR,Jessie
-$ev_town8_0760_0030_jec_0,,A los nuevos miembros les explico esto con esto.
+$ev_town8_0760_0030_jec_0,,A los nuevos les explico esto con ayuda de esto.
 $ev_town8_0760_0030_jec_0,ACTOR,Jessie
 $ev_town8_0760_0030_jec_1,,"Seguro que ya lo sabes, pero escucha. Es una especie de ritual."
 $ev_town8_0760_0030_jec_1,ACTOR,Jessie
@@ -768,11 +768,11 @@ $ev_town8_0760_0050_jec_0,,
 $ev_town8_0760_0050_jec_0,ACTOR,
 $ev_town8_0760_0055_cld_0,,
 $ev_town8_0760_0055_cld_0,ACTOR,
-$ev_town8_0760_0060_jec_0,,"Tanto negar y negar, y lo buen mozo que eres..."
+$ev_town8_0760_0060_jec_0,,Tanto decir que no y vas a echar a perder lo buen mozo que eres.
 $ev_town8_0760_0060_jec_0,ACTOR,Jessie
 $ev_town8_0760_0080_jec_0,,"Mira. Es un modelo de la estructura de Midgar, la ciudad del mako."
 $ev_town8_0760_0080_jec_0,ACTOR,Jessie
-$ev_town8_0760_0080_jec_1,,"Una plataforma de acero llamada ""plate"" elevada a 300 metros sobre el suelo."
+$ev_town8_0760_0080_jec_1,,Una plataforma de acero elevada a 300 metros sobre el suelo.
 $ev_town8_0760_0080_jec_1,ACTOR,Jessie
 $ev_town8_0760_0080_jec_2,,"Y encima, una ciudad reluciente."
 $ev_town8_0760_0080_jec_2,ACTOR,Jessie
@@ -912,7 +912,7 @@ $pv_town8_0187_0010_wm03_0,,
 $pv_town8_0187_0010_wm03_0,ACTOR,
 $pv_town8_0188_0010_wm04_0,,
 $pv_town8_0188_0010_wm04_0,ACTOR,
-$pv_town8_0200_0010_cld_0,,La estación está intacta.
+$pv_town8_0200_0010_cld_0,,¿Estará bien la estación?
 $pv_town8_0200_0010_cld_0,ACTOR,Cloud
 $pv_town8_0255_0010_cld_0,,¿Dónde está?
 $pv_town8_0255_0010_cld_0,ACTOR,Cloud
@@ -1380,7 +1380,7 @@ $tk_town8_3176_0010_mn21_0,,Pronto vendrán a ayudarnos.
 $tk_town8_3176_0010_mn21_0,ACTOR,
 $tk_town8_3176_0020_wm16_0,,Shinra no nos abandonará.
 $tk_town8_3176_0020_wm16_0,ACTOR,
-$tk_town8_3176_0030_mn21_0,,Sí. Jamás.
+$tk_town8_3176_0030_mn21_0,,Sí. Sin duda.
 $tk_town8_3176_0030_mn21_0,ACTOR,
 $tk_town8_3177_0010_wm16_0,,¿De verdad ha sido un atentado?
 $tk_town8_3177_0010_wm16_0,ACTOR,
@@ -1450,7 +1450,7 @@ $tk_town8_3221_0030_wm20_0,,Dime que es mentira.
 $tk_town8_3221_0030_wm20_0,ACTOR,
 $tk_town8_3222_0010_wm20_0,,No lo entiendo.
 $tk_town8_3222_0010_wm20_0,ACTOR,
-$tk_town8_3222_0020_mn26_0,,No tienes que fingir.
+$tk_town8_3222_0020_mn26_0,,No hace falta que lo entiendas.
 $tk_town8_3222_0020_mn26_0,ACTOR,
 $tk_town8_3222_0030_wm20_0,,¿Tú puedes entenderlo?
 $tk_town8_3222_0030_wm20_0,ACTOR,

@@ -122,7 +122,7 @@ $ba_mako5_5010_4110_0010_cld_0,,Ahí viene.
 $ba_mako5_5010_4110_0010_cld_0,ACTOR,Cloud
 $ba_mako5_5010_4110_0020_blt_0,,Después de disparar hay una oportunidad.
 $ba_mako5_5010_4110_0020_blt_0,ACTOR,Barret
-$ba_mako5_5010_4130_0010_blt_0,,Quinientos años luz.
+$ba_mako5_5010_4130_0010_blt_0,,¡Es duro de pelar!
 $ba_mako5_5010_4130_0010_blt_0,ACTOR,Barret
 $ba_mako5_5010_4130_0020_tif_0,,Aprovechemos el hueco tras el ataque.
 $ba_mako5_5010_4130_0020_tif_0,ACTOR,Tifa
@@ -672,7 +672,7 @@ $pv_mako5_0162_0040_tif_0,,¿Un robot rápido? Eso da miedo. Piensa bien qué ti
 $pv_mako5_0162_0040_tif_0,ACTOR,Tifa
 $pv_mako5_0163_0020_blt_0,,El ascensor de aquí lleva bombas grandes.
 $pv_mako5_0163_0020_blt_0,ACTOR,Barret
-$pv_mako5_0163_0030_cld_0,,Su nombre oficial es Big Bang. Son bombas muy potentes.
+$pv_mako5_0163_0030_cld_0,,Se las conoce como Big Bang. Son bombas muy potentes.
 $pv_mako5_0163_0030_cld_0,ACTOR,Cloud
 $pv_mako5_0163_0040_blt_0,,"Si las tiramos, reduciremos su número de disparos. Decide qué tirar."
 $pv_mako5_0163_0040_blt_0,ACTOR,Barret
@@ -974,7 +974,7 @@ $pv_mako5_0352_5140_tif_0,,¡Nosotros podemos! ¡A la de tres!
 $pv_mako5_0352_5140_tif_0,ACTOR,Tifa
 $pv_mako5_0352_5220_blt_0,,"Oye, mejor hacedme caso a mí. ¡Uno, dos, tres, cuatro!"
 $pv_mako5_0352_5220_blt_0,ACTOR,Barret
-$pv_mako5_0352_5230_cld_0,,Así menos.
+$pv_mako5_0352_5230_cld_0,,Así es aún más confuso.
 $pv_mako5_0352_5230_cld_0,ACTOR,Cloud
 $pv_mako5_0352_5240_tif_0,,"¡Aunque sea difícil, no queda otra! ¡A la de tres!"
 $pv_mako5_0352_5240_tif_0,ACTOR,Tifa

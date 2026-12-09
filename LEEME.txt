@@ -1,5 +1,5 @@
 FINAL FANTASY VII REMAKE — Traducción al español (España) desde el japonés
-Versión: 1.1 - 14/11/2026
+Versión: 1.2 - 09/12/2026
 
 CONTENIDO
 ---------
@@ -44,9 +44,9 @@ Borra pakchunk99_ES_JP_P.pak de la carpeta ~mods.
 VERIFICACIÓN DEL PAQUETE
 ------------------------
 SHA-256 de pakchunk99_ES_JP_P.pak:
-48D8F39B72A5AC10A648F8F3732EE371169AAA90456F58D2FBCE2EEF83085700
+BD48AAA042A773921C5703AA3E1DB5FBD8492E3433F6163022F04E804C29894F
 
-Tamaño: 906.684 bytes.
+Tamaño: 892.925 bytes.
 
 Puedes comprobarlo en PowerShell con:
 Get-FileHash .\pakchunk99_ES_JP_P.pak -Algorithm SHA256
@@ -63,13 +63,17 @@ NOTAS
 - Los saltos de línea se ajustan al ancho de la caja de diálogo y se guardan
   como saltos nativos del juego (CRLF), no como etiquetas de texto.
 
-CORRECCIONES DE LA VERSIÓN 1.1
+CORRECCIONES DE LA VERSIÓN 1.2
 ------------------------------
-- Corregidas las 13 líneas que decían «Quanta»: ahora usan «Cuánta» o «Cuánto»
-  según el género del sustantivo. Incluye «Cuánta energía» en INTERmission.
-- Normalizadas las comillas angulares «» a comillas dobles ("), igual que el
-  locale ES oficial. Desaparece el texto <<>> de los diálogos de Yuffie.
-- Reconstruidos y verificados los 14 recursos afectados; el resto no cambia.
+- Corregidos los tramos desincronizados de 050-TNNL4 y 090-UNDG6, en los que la
+  traducción iba una réplica por detrás del japonés.
+- Corregidos los nombres de personaje cruzados (Marlene/Tifa, Tseng/Aeris,
+  Tifa/Barret).
+- Corregidas líneas con el significado invertido, omitido o sin relación con el
+  japonés, y errores gramaticales.
+- Unificada la terminología: PM, plataforma, Madame M y Kyrie.
+- Reconstruidos y verificados los 21 recursos; el pak se ha vuelto a empaquetar
+  y comprobar entrada por entrada.
 
 
 PRIMERA VERSIÓN PÚBLICA (1.0)

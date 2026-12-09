@@ -106,7 +106,7 @@ $CF_Unit_SHT_03,,Luchador especial
 $CF_Unit_SHT_03_help,,"Ataca con ondas a enemigos lejanos y aéreos. Aunque su poder de ataque es bajo, entre los tiradores tiene algo más de HP y es apto para combatir en primera línea."
 $CF_Unit_SHT_04,,Barredor
 $CF_Unit_SHT_04_help,,Ataca a los enemigos de delante con disparos de humo. Es una unidad muy poderosa: tiene el coste de despliegue más alto entre los tiradores y también aguante.
-$CF_Unit_SHT_05,,Stanley
+$CF_Unit_SHT_05,,Cañón aturdidor
 $CF_Unit_SHT_05_help,,Se desplaza por el aire y ataca con la ametralladora a enemigos algo lejanos. Puede atacar sin oposición a las unidades que no pueden atacar a objetivos aéreos.
 $CF_Unit_SHT_06,,Monodrive
 $CF_Unit_SHT_06_help,,Se desplaza por el aire y ataca a enemigos algo lejanos con bolas de fuego. Puede atacar sin oposición a las unidades que no pueden atacar a objetivos aéreos. La explosión de las bolas de fuego también alcanza a los enemigos de alrededor.
@@ -239,7 +239,7 @@ $Item_E_ACC_0021,ARTICLE,una baraja de
 $Item_E_ACC_0021,ARTICLE2,barajas de
 $Item_E_ACC_0021,PLURAL,cartas de tarot
 $Item_E_ACC_0021,SINGULAR,cartas de tarot
-$Item_E_ACC_0021_help,,Cartas del tarot que solo reúnen cartas que atraen la buena suerte.
+$Item_E_ACC_0021_help,,Baraja del tarot compuesta solo por cartas que atraen la buena suerte.
 $Item_E_ACC_0022,,Cristal misterioso
 $Item_E_ACC_0022,ARTICLE,un
 $Item_E_ACC_0022,PLURAL,cristales extraños
@@ -275,7 +275,7 @@ $Item_E_ACC_0028,,Amuleto antiguo
 $Item_E_ACC_0028,ARTICLE,un
 $Item_E_ACC_0028,PLURAL,talismanes antiguos
 $Item_E_ACC_0028,SINGULAR,talismán antiguo
-$Item_E_ACC_0028_help,,"Amuleto que, según se dice, los ancianos usaban a diario."
+$Item_E_ACC_0028_help,,"Amuleto que, según se dice, los Ancianos usaban a diario."
 $Item_E_ACC_0029,,Crepúsculo de los dioses
 $Item_E_ACC_0029,ARTICLE,un
 $Item_E_ACC_0029,PLURAL,Crepúsculos universales
@@ -357,11 +357,11 @@ $Item_E_ARM_1002,ARTICLE,un
 $Item_E_ARM_1002,PLURAL,protectores de pinchos
 $Item_E_ARM_1002,SINGULAR,protector de pinchos
 $Item_E_ARM_1002_help,,Aro con afiladas tachuelas que expresa el espíritu de rebeldía.
-$Item_E_ARM_1003,,Protector de placas
+$Item_E_ARM_1003,,Protector de plataformas
 $Item_E_ARM_1003,ARTICLE,un
 $Item_E_ARM_1003,PLURAL,protectores heráldicos
 $Item_E_ARM_1003,SINGULAR,protector heráldico
-$Item_E_ARM_1003_help,,Aro que protege con firmeza colocando materias en su placa.
+$Item_E_ARM_1003_help,,Aro que protege con firmeza colocando materias en su plataforma.
 $Item_E_ARM_1004,,Protector de élite
 $Item_E_ARM_1004,ARTICLE,un
 $Item_E_ARM_1004,PLURAL,protectores de élite
@@ -392,7 +392,7 @@ $Item_E_ARM_2004,ARTICLE,un
 $Item_E_ARM_2004,PLURAL,aros rúnicos
 $Item_E_ARM_2004,SINGULAR,aro rúnico
 $Item_E_ARM_2004_help,,Aro hecho de un material natural antiguo cargado de poder mágico.
-$Item_E_ARM_2005,,Místico
+$Item_E_ARM_2005,,Aro místico
 $Item_E_ARM_2005,ARTICLE,un
 $Item_E_ARM_2005,PLURAL,aros místicos
 $Item_E_ARM_2005,SINGULAR,aro místico
@@ -842,7 +842,7 @@ $Item_W_ROD_0005,,Bastón de metal
 $Item_W_ROD_0005,ARTICLE,un
 $Item_W_ROD_0005,PLURAL,bastones metálicos
 $Item_W_ROD_0005,SINGULAR,bastón metálico
-$Item_W_ROD_0005_help,,"Bastón robusto que el laboratorio del profesor Hojo, dedicado al estudio de los ancianos, estaba fabricando como prototipo."
+$Item_W_ROD_0005_help,,"Bastón robusto que el laboratorio del profesor Hojo, dedicado al estudio de los Ancianos, estaba fabricando como prototipo."
 $Item_W_ROD_0006,,Bastón mágico
 $Item_W_ROD_0006,ARTICLE,un
 $Item_W_ROD_0006,PLURAL,bastones mágicos
@@ -1195,7 +1195,7 @@ $M_CMD_003_atk002_help,,Absorbe HP de los enemigos que lo rodean. Consume 2 de A
 $M_CMD_003_atk003,,Aura de hielo
 $M_CMD_003_atk003_help,,Se envuelve en un aura que inflige daño de hielo a quien se acerque.
 $M_CMD_003_atk004,,Aliento fétido
-$M_CMD_003_atk004_help,,"Realiza un ataque con efectos de veneno, silencio y sueño. Consume 2 de ATB."
+$M_CMD_003_atk004_help,,"Realiza un ataque con efectos de Veneno, Mudez y Sueño. Consume 2 de ATB."
 $M_CMD_005_heal001,,Chakra
 $M_CMD_005_heal001_help,,"Recupera su HP perdido en proporción. Más eficaz cuanto más apurado está. También cura el estado ""Veneno""."
 $M_CMD_006_heal001,,Oración
@@ -1386,12 +1386,12 @@ $PC0006_00_Sacrifice001,,Arte de reencarnación
 $PCToad_00_Burst001,,Patada de rana
 $PCToad_00_Burst001_help,,Salta muy alto y embiste con fuerza.
 $PCToad_00_SAtk001,,Burbuja de rana
-$PLAT4_ITEM_000,,Máquina expendedora del interior de la placa
-$PLAT4_ITEM_010,,Máquina expendedora del interior de la placa
-$PLAT4_ITEM_100,,Máquina expendedora del interior de la placa
-$PLAT7_ITEM_000,,Máquina expendedora de la sección de la placa
-$PLAT7_ITEM_010,,Máquina expendedora de la sección de la placa
-$PLAT7_ITEM_100,,Máquina expendedora de la sección de la placa
+$PLAT4_ITEM_000,,Máquina expendedora del interior de la plataforma
+$PLAT4_ITEM_010,,Máquina expendedora del interior de la plataforma
+$PLAT4_ITEM_100,,Máquina expendedora del interior de la plataforma
+$PLAT7_ITEM_000,,Máquina expendedora de la sección de la plataforma
+$PLAT7_ITEM_010,,Máquina expendedora de la sección de la plataforma
+$PLAT7_ITEM_100,,Máquina expendedora de la sección de la plataforma
 $PSBL0_ITEM_000,,Máquina expendedora del edificio Shinra
 $PSBL0_ITEM_010,,Máquina expendedora del edificio Shinra
 $PSBL0_ITEM_020,,Máquina expendedora del edificio Shinra
@@ -1404,7 +1404,7 @@ $PSLM7_ITEM_030,,Máquina expendedora del suburbio del sector 7
 $PSLM7_ITEM_040,,Máquina expendedora del suburbio del sector 7
 $PSLM7_ITEM_050,,Máquina expendedora del taller del pilar principal
 $SBIL0_10_ITEM_000,,Máquina expendedora del edificio Shinra
-$SBIL0_40_ITEM_000,,"Tienda de objetos del piso 63, Refresh Floor"
+$SBIL0_40_ITEM_000,,"Tienda de objetos del piso 63, piso de descanso"
 $SBIL0_50_ITEM_000,,"Máquina expendedora del piso 66, laboratorio de Hojo"
 $SBIL0_50_ITEM_010,,"Máquina expendedora del piso 65, laboratorio de Hojo"
 $SBIL0_70_ITEM_000,,"Máquina expendedora del piso 67, instalación de investigación ultrasecreta"
@@ -1469,7 +1469,7 @@ $SU0007_00_Atk003,,Destello de esmeralda
 $SU0007_00_Atk003_help,,"Durante un tiempo, aumenta la cantidad de ATB que se acumula en todos los miembros del grupo."
 $SU0007_00_SP000,,Brillo de diamante
 $SU0008_00_Atk002,,Mil espinas
-$SU0008_00_Atk002_help,,"Inflige varias veces daño fijo al enemigo. Efecto: Veneno, Freno."
+$SU0008_00_Atk002_help,,"Inflige varias veces daño fijo al enemigo. Efecto: Veneno, Ralentizar."
 $SU0008_00_SP000,,¿Diez mil espinas?
 $SU0009_00_Mgc000,,Piro chocobil
 $SU0009_00_Mgc000_help,,Inflige daño del elemento Fuego.
@@ -1565,7 +1565,7 @@ $bt_Aps_TailAttack,,Coletazo
 $bt_Aps_TailAttack2,,Alboroto
 $bt_Aps_Tornado01,,Tornado de aguas fecales
 $bt_Aps_Tsunami01,,Tsunami de cloacas
-$bt_Aps_TsunamiDouble,,Marea de cloacas
+$bt_Aps_TsunamiDouble,,Tsunami de cloacas
 $bt_Aps_TsunamiDoubleWeak,,Marea de cloacas
 $bt_Aps_TsunamiNorth,,Tsunami de cloacas
 $bt_Aps_TsunamiSouth,,Tsunami de cloacas
@@ -1596,7 +1596,7 @@ $bt_Bahamut_ScratchCombo,,Garra rápida
 $bt_Behemoth_Berserk,,Modo descontrolado
 $bt_Behemoth_BodySlam,,Presa aplastante
 $bt_Behemoth_CounterFlare,,Fulgor de represalia
-$bt_Behemoth_HornUppercut,,Sollozo
+$bt_Behemoth_HornUppercut,,Gancho ascendente
 $bt_Behemoth_Recover,,Recarga de aguante
 $bt_Behemoth_Rubble,,¿?
 $bt_Behemoth_Slam,,Placaje
@@ -1911,7 +1911,7 @@ $bt_Levrikon_RockThrow,,Lanzamiento de rocas
 $bt_Levrikon_Rush,,Embestida
 $bt_Levrikon_SwingThrow,,Lanzamiento giratorio
 $bt_MPraecoG_Bomb01,,Pesadilla de terciopelo
-$bt_MPraecoG_NShot01,,Búsqueda abisal
+$bt_MPraecoG_NShot01,,Cuásar abisal
 $bt_MPraecoG_Snipe01,,Disparo perseguidor
 $bt_MPraecoG_WLaser01,,Láser de fotones
 $bt_MPraecoG_WShot01,,Vengador
@@ -1942,7 +1942,7 @@ $bt_Morbol_RollTentacle,,Digestión
 $bt_MothSlasher_DrillAttack,,Ataque arrollador
 $bt_MothSlasher_Elecdischarge,,Descarga
 $bt_MothSlasher_Elecdischarge_High,,Alto voltaje
-$bt_MothSlasher_Elecdischarge_Max,,Sobrerrevolucionado
+$bt_MothSlasher_Elecdischarge_Max,,Al límite / Sobre revoluciones
 $bt_Nero_AerialRush,,Picado giratorio
 $bt_Nero_BigRush,,Ala envolvente
 $bt_Nero_Blow,,Gancho alado
@@ -2010,7 +2010,7 @@ $bt_PC0002_Burst004,,Sobremarcha
 $bt_PC0002_Burst004_help,,Propina una ráfaga de golpes y aumenta la potencia de los comandos que uses después.
 $bt_PC0002_Burst005,,Esfera de energía
 $bt_PC0002_Burst005_help,,Dispara una bala de energía mágica hacia delante.
-$bt_PC0002_Burst006,,Estocada directa
+$bt_PC0002_Burst006,,Puñetazo directo
 $bt_PC0002_Burst006_help,,"Golpea rápidamente a un enemigo situado delante de ella. Si el enemigo está vulnerable, inflige más daño."
 $bt_PC0002_Burst007,,Mortal hacia atrás
 $bt_PC0002_Burst007_help,,Esquiva rápidamente y contraataca con un golpe. Efecto de estallido: medio.
@@ -2085,10 +2085,10 @@ $bt_PC0005_Burst003_T_Gauge2_help,,Técnica de ninjutsu cuya potencia aumenta al
 $bt_PC0005_Burst003_T_Gauge3,,Exorcismo eléctrico III
 $bt_PC0005_Burst003_T_Gauge3_help,,Técnica de ninjutsu cuya potencia aumenta al gastar ATB en otros comandos. Nivel máximo: 3. Se puede usar en el aire.
 $bt_PC0005_Burst004,,Ocultación
-$bt_PC0005_Burst004_help,,"Permite esquivar con invulnerabilidad. Efecto: si acierta, el ATB aumenta. Se puede usar en el aire."
+$bt_PC0005_Burst004_help,,"Permite esquivar con invulnerabilidad. Efecto: si tiene éxito, el ATB aumenta. Se puede usar en el aire."
 $bt_PC0005_Burst005,,Torbellino
 $bt_PC0005_Burst005_Link,,Torbellino sincronizado
-$bt_PC0005_Burst005_Link_help,,"Permite que Yuffie y Sonon coordinen sus ataques, consumiendo segmentos de sus barras de ATB. Efecto de estallido: grande."
+$bt_PC0005_Burst005_Link_help,,"Permite que Yuffie y Sonon coordinen sus ataques, consumiendo segmentos de sus barras de ATB. Si el objetivo está vulnerable, el daño aumenta."
 $bt_PC0005_Burst005_help,,La presión del shuriken envuelve a los enemigos de alrededor en el ataque. Efecto: atracción.
 $bt_PC0005_Burst006,,Carrera veloz
 $bt_PC0005_Burst006_help,,El shuriken corre y derriba a los enemigos de una amplia zona. Se puede usar en el aire.
@@ -2393,7 +2393,7 @@ $bt_Weiss_SpinBulletSlash,,Onda carmesí
 $bt_Weiss_Stinger,,Estocada mortal
 $bt_Weiss_XSlash,,Tajo cruzado
 $bt_Weiss_XSlashCombo,,Desgarro frenético
-$bt_Weiss_ZeroFlare,,Colgado salvaje
+$bt_Weiss_ZeroFlare,,Ahorcamiento salvaje (revisar)
 $bt_WereRat_Call,,Chillido
 $bt_WereRat_Catch,,Contra ratas
 $bt_WereRat_Dust,,Fango
@@ -2967,7 +2967,7 @@ $en_StunRay_GrenadeGun,,Cañón de granadas
 $en_StunRay_GrenadeGun,ARTICLE,un
 $en_StunRay_GrenadeGun,PLURAL,cañones exterminadores
 $en_StunRay_GrenadeGun,SINGULAR,cañón exterminador
-$en_StunRay_Standard,,Stanley
+$en_StunRay_Standard,,Cañón aturdidor (o Rayo aturdidor)
 $en_StunRay_Standard,ARTICLE,un
 $en_StunRay_Standard,PLURAL,cañones aturdidores
 $en_StunRay_Standard,SINGULAR,cañón aturdidor
@@ -3459,7 +3459,7 @@ $jukebox_item_bgm018_title,,18 Electro chocobo
 $jukebox_item_bgm018_title,ARTICLE,la pista
 $jukebox_item_bgm018_title,SINGULAR,"""Electric de Chocobo"""
 $jukebox_item_bgm019_detail,,Disco de música con arreglo de bossa nova.
-$jukebox_item_bgm019_title,,19 La costa del sol
+$jukebox_item_bgm019_title,,19 Costa del Sol
 $jukebox_item_bgm019_title,ARTICLE,la pista
 $jukebox_item_bgm019_title,SINGULAR,"""Costa del Sol"""
 $jukebox_item_bgm020_detail,,Disco de música con arreglo de banda de viento.
@@ -3542,10 +3542,10 @@ $key_MogMemberCard,,Tarjeta de socio de Moguri y Mog
 $key_MogMemberCard,ARTICLE,una
 $key_MogMemberCard,SINGULAR,tarjeta del bazar moguri
 $key_MogMemberCard_help,,Tarjeta de socio de la tienda de Mog en la base secreta del suburbio del sector 5.<br>Permite comprar con medallas de moguri.
-$key_MomQuestList,,Lista de encargos de Mam
+$key_MomQuestList,,Lista de encargos de Madame M
 $key_MomQuestList,ARTICLE,una
 $key_MomQuestList,SINGULAR,lista de encargos de Madame M
-$key_MomQuestList_help,,Lista de trabajos de hombre para todo recibida de Mam.
+$key_MomQuestList_help,,Lista de trabajos de hombre para todo recibida de Madame M.
 $key_Plat4_WireGun,,Carrete de cable
 $key_Plat4_WireGun,ARTICLE,una
 $key_Plat4_WireGun,PLURAL,pistolas de gancho
@@ -3706,7 +3706,7 @@ $key_Wm_ArenaTicket,ARTICLE,una
 $key_Wm_ArenaTicket,PLURAL,inscripciones de la Copa Corneo
 $key_Wm_ArenaTicket,SINGULAR,inscripción de la Copa Corneo
 $key_Wm_ArenaTicket_help,,Documento recibido de Madame M para participar en los combates del coliseo.
-$key_Wm_MomRecommend,,Carta de recomendación de Mam
+$key_Wm_MomRecommend,,Carta de recomendación de Madame M
 $key_Wm_MomRecommend,ARTICLE,una
 $key_Wm_MomRecommend,SINGULAR,recomendación de Madame M
 $key_Wm_MomRecommend_help,,Carta de recomendación para participar en las pruebas de selección de esposa de Corneo.
@@ -4118,7 +4118,7 @@ $key_yasai,,Verdura gysahl
 $key_yasai,ARTICLE,una
 $key_yasai,PLURAL,verduras gysahl
 $key_yasai,SINGULAR,verdura gysahl
-$key_yasai_help,,Verdura para alimentar a los chocobos que huyeron asustados por el derrumbe de la placa.
+$key_yasai_help,,Verdura para alimentar a los chocobos que huyeron asustados por el derrumbe de la plataforma.
 $keyboard_alt,,Alt
 $keyboard_backspace,,Retroceso
 $keyboard_control,,Ctrl
@@ -4133,7 +4133,7 @@ $keyboard_pageup,,RePág
 $keyboard_shift,,Mayús
 $keyboard_space,,Espacio
 $keyboard_tab,,Tab
-$keyitem_5thmako_cardkey,,Llave de tarjeta del reactor mako n.º 5
+$keyitem_5thmako_cardkey,,Tarjeta llave del reactor de mako n.º 5
 $keyitem_5thmako_cardkey,ARTICLE,una
 $keyitem_5thmako_cardkey,SINGULAR,tarjeta del reactor n.º<nbsp>5
 $keyitem_5thmako_cardkey_help,,Llave de tarjeta para operar el ascensor del reactor mako n.º 5.
@@ -4203,7 +4203,7 @@ $level_action_sys,,Acción
 $level_action_tresure,,Acción
 $level_chocobasha_en_001,,Entrada al Mercado del Muro
 $level_chocobasha_en_002,,Entrada al suburbio del sector 5
-$level_chocobasha_en_003,,Entrada a la autopista hundida
+$level_chocobasha_en_003,,Entrada a la carretera hundida
 $level_chocobasha_en_004,,Parque Verde del suburbio del sector 6
 $level_chocobasha_en_005,,Estación del suburbio del sector 5
 $level_chocobasha_en_006,,Iglesia del suburbio del sector 5
@@ -4221,9 +4221,9 @@ $level_chocobasha_jp_010,,Carretera hundida (solo subida)
 $level_chocobasha_jp_011,,Monte del Óxido (solo subida)
 $level_cmn_hidden_name,,
 $level_cmn_only_buttonskip,,
-$level_cmn_recover_all,,¡Se han recuperado todo el HP y los PM!
+$level_cmn_recover_all,,¡HP y PM recuperados por completo!
 $level_cmn_rest_temp,,¡Se ha recuperado el HP!
-$level_cmn_secret_name,,¿?
+$level_cmn_secret_name,,????
 $level_cmn_sel_no,,No
 $level_cmn_sel_no_iya,,No
 $level_cmn_sel_ok,,Confirmar
@@ -4248,23 +4248,23 @@ $level_locationtitle_en_030_410,,Pilar del suburbio del sector 7
 $level_locationtitle_en_040_010,,Túnel en espiral
 $level_locationtitle_en_040_020,,Zona residencial del sector 7
 $level_locationtitle_en_040_030,,Anexo S7-6
-$level_locationtitle_en_040_040,,Borde de la placa del sector 7
+$level_locationtitle_en_040_040,,Borde de la plataforma del sector 7
 $level_locationtitle_en_050_010,,Túnel en espiral
-$level_locationtitle_en_050_020,,Túnel en espiral: apeadero
+$level_locationtitle_en_050_020,,Túnel en espiral: cocheras
 $level_locationtitle_en_050_030,,Túnel de mantenimiento
 $level_locationtitle_en_050_040,,Túnel en espiral: sección C
 $level_locationtitle_en_050_050,,Túnel en espiral: sección D
 $level_locationtitle_en_050_060,,Túnel en espiral: sección C
 $level_locationtitle_en_050_070,,Túnel en espiral: sección C
 $level_locationtitle_en_050_080,,Túnel en espiral: sección E
-$level_locationtitle_en_060_010,,Zona inferior de la placa del sector 4
+$level_locationtitle_en_060_010,,Zona inferior de la plataforma del sector 4
 $level_locationtitle_en_060_020,,Sección G: nivel intermedio
 $level_locationtitle_en_060_030,,Sección G: nivel superior
 $level_locationtitle_en_060_040,,Sección H: zona de iluminación 1
 $level_locationtitle_en_060_050,,Sección H: zona de iluminación 2
 $level_locationtitle_en_060_060,,Sección H: zona de iluminación 3
 $level_locationtitle_en_060_065,,Sección G: nivel inferior
-$level_locationtitle_en_060_070,,Acceso de mantenimiento entre placas
+$level_locationtitle_en_060_070,,Acceso de mantenimiento entre plataformas
 $level_locationtitle_en_070_010,,Reactor de mako n.º 5: interior
 $level_locationtitle_en_070_020,,Reactor de mako n.º 5: planta de ensamblaje
 $level_locationtitle_en_070_030,,Reactor de mako n.º 5: núcleo
@@ -4289,11 +4289,11 @@ $level_locationtitle_en_110_010,,Puerta del suburbio del sector 6
 $level_locationtitle_en_120_010,,Túnel de servicio S7-6
 $level_locationtitle_en_120_020,,Suburbio del sector 7
 $level_locationtitle_en_120_030,,Instalación de pruebas subterránea de Shinra
-$level_locationtitle_en_130_010,,Placa derrumbada del sector 7
+$level_locationtitle_en_130_010,,Plataforma derrumbada del sector 7
 $level_locationtitle_en_140_010,,Edificio Shinra
 $level_locationtitle_en_140_020,,Aparcamiento subterráneo del edificio Shinra
 $level_locationtitle_en_140_030,,Entrada principal del edificio Shinra
-$level_locationtitle_en_140_031,,Planta 10: Departamento de Asuntos Generales
+$level_locationtitle_en_140_031,,Planta 10: Departamento de Asuntos Generales (unificar con 421)
 $level_locationtitle_en_140_033,,Planta 20: División de Investigación y Desarrollo
 $level_locationtitle_en_140_035,,Planta 30: División de Planificación Urbana
 $level_locationtitle_en_140_037,,Planta 40: División de Aeronáutica y Espacio
@@ -4317,7 +4317,7 @@ $level_locationtitle_en_140_130,,DRUM: sala 1
 $level_locationtitle_en_140_140,,DRUM: sala 2
 $level_locationtitle_en_140_150,,DRUM: sala 3
 $level_locationtitle_en_140_160,,DRUM: sala 4
-$level_locationtitle_en_140_200,,Planta 69: Suite Ejecutiva
+$level_locationtitle_en_140_200,,Planta 69: Planta VIP
 $level_locationtitle_en_140_210,,Planta 70: Despacho del Presidente
 $level_locationtitle_en_140_220,,Planta 58: Atrio Mirador
 $level_locationtitle_en_140_230,,Autopista de Midgar
@@ -4363,23 +4363,23 @@ $level_locationtitle_jp_030_410,,Pilar del sector 7
 $level_locationtitle_jp_040_010,,Túnel en espiral
 $level_locationtitle_jp_040_020,,Zona de viviendas del sector 7
 $level_locationtitle_jp_040_030,,Anexo S7-6
-$level_locationtitle_jp_040_040,,Borde de la placa
+$level_locationtitle_jp_040_040,,Borde de la plataforma
 $level_locationtitle_jp_050_010,,Túnel en espiral
 $level_locationtitle_jp_050_020,,Antiguas cocheras del túnel en espiral
-$level_locationtitle_jp_050_030,,Túnel de servicio de la placa
+$level_locationtitle_jp_050_030,,Túnel de servicio de la plataforma
 $level_locationtitle_jp_050_040,,Túnel en espiral: sección C
 $level_locationtitle_jp_050_050,,Túnel en espiral: sección D
 $level_locationtitle_jp_050_060,,Túnel en espiral: sección C
 $level_locationtitle_jp_050_070,,Túnel en espiral: sección C
 $level_locationtitle_jp_050_080,,Túnel en espiral: sección E
-$level_locationtitle_jp_060_010,,Interior de la placa del sector 4
+$level_locationtitle_jp_060_010,,Interior de la plataforma del sector 4
 $level_locationtitle_jp_060_020,,Sección G: nivel intermedio
 $level_locationtitle_jp_060_030,,Sección G: nivel superior
 $level_locationtitle_jp_060_040,,Sección H: zona de iluminación 1
 $level_locationtitle_jp_060_050,,Sección H: zona de iluminación 2
 $level_locationtitle_jp_060_060,,Sección H: zona de iluminación 3
 $level_locationtitle_jp_060_065,,Sección G: nivel inferior
-$level_locationtitle_jp_060_070,,Interior del mamparo de la placa
+$level_locationtitle_jp_060_070,,Interior del mamparo de la plataforma
 $level_locationtitle_jp_070_010,,Interior del reactor de mako n.º 5
 $level_locationtitle_jp_070_020,,Planta de ensamblaje del reactor de mako n.º 5
 $level_locationtitle_jp_070_030,,Depósito de mako del reactor de mako n.º 5
@@ -4404,7 +4404,7 @@ $level_locationtitle_jp_110_010,,Ante la puerta del suburbio del sector 6
 $level_locationtitle_jp_120_010,,Pasadizo eléctrico S7-6
 $level_locationtitle_jp_120_020,,Suburbio del sector 7
 $level_locationtitle_jp_120_030,,Laboratorio subterráneo de la Compañía Shinra
-$level_locationtitle_jp_130_010,,Sección de la placa del sector 7
+$level_locationtitle_jp_130_010,,Sección de la plataforma del sector 7
 $level_locationtitle_jp_140_010,,Edificio Shinra
 $level_locationtitle_jp_140_020,,Aparcamiento subterráneo del edificio Shinra
 $level_locationtitle_jp_140_030,,Entrada principal del edificio Shinra
@@ -4414,7 +4414,7 @@ $level_locationtitle_jp_140_035,,P30: Desarrollo urbanístico
 $level_locationtitle_jp_140_037,,P40: Exploración espacial
 $level_locationtitle_jp_140_039,,P45: Desarrollo armamentístico
 $level_locationtitle_jp_140_03a,,P50: Seguridad pública
-$level_locationtitle_jp_140_040,,P59: Skyfloor
+$level_locationtitle_jp_140_040,,P59: Mirador
 $level_locationtitle_jp_140_050,,P60: Memorial Floor
 $level_locationtitle_jp_140_052,,"Exposición ""El presidente Shinra"""
 $level_locationtitle_jp_140_055,,"Exposición ""Departamentos de Shinra"""
@@ -4439,11 +4439,11 @@ $level_locationtitle_jp_140_230,,Autopista de Midgar
 $level_locationtitle_jp_140_235,,Planta VIP del edificio Shinra
 $level_locationtitle_jp_140_240,,Fin de la autopista
 $level_locationtitle_jp_140_250,,La singularidad del destino
-$level_locationtitle_jp_140_500,,S13: Sala de generación de materias
+$level_locationtitle_jp_140_500,,B13: Sala de generación de materias
 $level_locationtitle_jp_140_510,,P63: Dirección de desarrollo urbanístico
 $level_locationtitle_jp_140_520,,P69: Planta VIP
 $level_locationtitle_jp_140_530,,P66: Laboratorio de Hojo
-$level_locationtitle_jp_140_540,,S3: Oficina de investigación de Asuntos Generales
+$level_locationtitle_jp_140_540,,B3: Oficina de investigación de Asuntos Generales
 $level_locationtitle_jp_210_010,,Afueras del suburbio del sector 7
 $level_locationtitle_jp_210_020,,Calle de la chatarra
 $level_locationtitle_jp_210_030,,Suburbio del sector 7
@@ -4454,7 +4454,7 @@ $level_locationtitle_jp_210_070,,Depósito de materiales
 $level_locationtitle_jp_210_080,,Planta de tratamiento de residuos
 $level_locationtitle_jp_210_090,,Área de mantenimiento del pilar principal
 $level_locationtitle_jp_220_010,,Entrada principal del edificio Shinra
-$level_locationtitle_jp_220_020,,B16: Armamento avanzado (inspección)
+$level_locationtitle_jp_220_020,,B16: Desarrollo armamentístico (inspección)
 $level_locationtitle_jp_220_030,,B15: Armamento avanzado (producción)
 $level_locationtitle_jp_220_040,,B14: Armamento avanzado (mantenimiento)
 $level_locationtitle_jp_220_050,,B13: Armamento avanzado (desarrollo)
@@ -4470,10 +4470,10 @@ $level_safe_save_grav7_020,,Capítulo 11: huida de las cocheras
 $level_safe_save_mako1_010,,Capítulo 1: antes del combate contra el escorpión guardián
 $level_safe_save_mako1_010_confirm,,Vuelve al punto anterior al combate contra el escorpión guardián y reanuda la partida.<br>¿Quieres cargar los datos?
 $level_safe_save_mako5_010,,Capítulo 7: tras desactivar el bloqueo de emergencia
-$level_safe_save_plat4_010,,Capítulo 6: sección F de la placa del sector 4
+$level_safe_save_plat4_010,,Capítulo 6: sección F de la plataforma del sector 4
 $level_safe_save_plat4_020,,Capítulo 6: tras activar el montacargas principal
-$level_safe_save_plat7_010,,"Capítulo 15: sección de la placa, ciudad derrumbada"
-$level_safe_save_plat7_020,,"Capítulo 15: sección de la placa, edificios en ruinas"
+$level_safe_save_plat7_010,,"Capítulo 15: sección de la plataforma, ciudad derrumbada"
+$level_safe_save_plat7_020,,"Capítulo 15: sección de la plataforma, edificios en ruinas"
 $level_safe_save_psbl0_010,,"Capítulo 2: edificio Shinra, entrada al departamento de armamento subterráneo"
 $level_safe_save_psbl0_020,,"Capítulo 2: campo de pruebas de armamento, acceso al ascensor"
 $level_safe_save_pslm7_010,,Capítulo 1: llegada a Midgar
@@ -4496,8 +4496,8 @@ $level_safe_save_slu5b_030,,"Capítulo 8: encargo de Oates, el alboroto del homb
 $level_safe_save_slu5b_040,,Capítulo 8: de camino a casa de Aeris
 $level_safe_save_slu5b_110,,Capítulo 9: entrada a la carretera hundida
 $level_safe_save_slu5b_210,,Capítulo 9: llegada al Mercado del Muro
-$level_safe_save_slu5b_220,,"Capítulo 9: encargo de Mam, participación en el coliseo"
-$level_safe_save_slu5b_230,,Capítulo 9: comienzo del trabajo de hombre para todo
+$level_safe_save_slu5b_220,,"Capítulo 9: encargo de Madame M, participación en el coliseo"
+$level_safe_save_slu5b_230,,Capítulo 9: comienzo del trabajo de mercenario
 $level_safe_save_slu7p_010,,Capítulo 12: batalla en el pilar del sector 7
 $level_safe_save_slum7_010,,Capítulo 3: antes del reencuentro con Tifa
 $level_safe_save_slum7_020,,Capítulo 3: comienzo del trabajo de hombre para todo
@@ -4559,7 +4559,7 @@ $level_sys_undg7_gunsearch,,Buscar
 $level_sys_undg7_gunshoot,,Disparar
 $mainmenu_guide_0000_0000,,<button=triangle> Guardar
 $mainmenu_guide_0000_0001,,
-$mainmenu_guide_0001_0000,,<button=R3> Organizar
+$mainmenu_guide_0001_0000,,<button=R3> Ordenar
 $mainmenu_guide_0001_0001,,
 $mainmenu_guide_0002_0000,,<button=R1> Materias rápidas
 $mainmenu_guide_0002_0001,,<button=R3> Organizar  <button=R1> Materias rápidas
@@ -4609,7 +4609,7 @@ $mainmenu_guide_0016_0000,,<button=L1> Objetivo único/múltiple  <button=square
 $menu_BattleReportMenu_0000_0000,,Informe
 $menu_BattleReportMenu_0000_0001,,Informes completos:
 $menu_BattleReportMenu_0000_0002,,Requisitos
-$menu_BattleReportMenu_0000_0003,,Materia obtenida
+$menu_BattleReportMenu_0000_0003,,Materia en desarrollo
 $menu_BattleReportMenu_0000_0004,,
 $menu_BattleReport_01_Condition,,Analiza a <count=0> tipos de enemigos.
 $menu_BattleReport_01_Detail,,"Monstruos que habitan entornos hostiles.<br>Esta vez me centraré en su ""capacidad de curación natural"".<br>Identificaré ese elemento común para convertirlo en materia.<br>Te encargo una investigación mediante ""Analizar""."
@@ -4672,10 +4672,10 @@ $menu_BattleReport_20_Condition,,Derrota a la invocación Bahamut.
 $menu_BattleReport_20_Detail,,"Tras procesar todos los datos recopilados,<br>he logrado recrear a Bahamut, el rey de los dragones.<br>Solo queda confirmar su comportamiento en combate real.<br>Te encargo un combate simulado contra él."
 $menu_BattleReport_20_Title,,Combate simulado contra Bahamut
 $menu_BattleReport_SummonBattle_01,,Shiva
-$menu_BattleReport_SummonBattle_02,,Chocobo gordo
+$menu_BattleReport_SummonBattle_02,,Chocobo Gordo
 $menu_BattleReport_SummonBattle_03,,Leviatán
 $menu_BattleReport_SummonBattle_04,,Bahamut
-$menu_BattleReport_SummonBattle_05,,Ramuh
+$menu_BattleReport_SummonBattle_05,,Lamú
 $menu_BattleReport_SummonBattle_05_Condition,,Derrota a la invocación Lamú.
 $menu_BattleReport_SummonBattle_help_01,,Combatirás contra Shiva.
 $menu_BattleReport_SummonBattle_help_02,,Combatirás contra el Chocobo Gordo.
@@ -4746,7 +4746,7 @@ $menu_Colosseum_CourseGuide_MemberSelect,,Elige al miembro n.º <count=0>.
 $menu_Colosseum_CourseGuide_PairSelect,,Elige la pareja.
 $menu_Colosseum_CourseGuide_ReaderSelect,,Elige al líder.
 $menu_Colosseum_CourseMenu_Course,,Desafío
-$menu_Colosseum_CourseMenu_Gil,,Guil
+$menu_Colosseum_CourseMenu_Gil,,Guiles
 $menu_Colosseum_CourseMenu_Rank,,Rango
 $menu_Colosseum_CourseRule_Aeris_Only,,Combate que Aeris deberá afrontar sola.
 $menu_Colosseum_CourseRule_Bullet_Only,,Combate que Barret deberá afrontar solo.
@@ -4886,7 +4886,7 @@ $menu_DlcMenu_Contents_Document_009,,"Accesorio ""Pendientes de retorno"".<br>Pe
 $menu_DlcMenu_Contents_Name_000,,Carbuncle
 $menu_DlcMenu_Contents_Name_001,,Cactilio
 $menu_DlcMenu_Contents_Name_002,,Chocobito
-$menu_DlcMenu_Contents_Name_003,,Aro de Midgar
+$menu_DlcMenu_Contents_Name_003,,Brazalete de Midgar
 $menu_DlcMenu_Contents_Name_003,ARTICLE,un
 $menu_DlcMenu_Contents_Name_003,PLURAL,brazaletes de Midgar
 $menu_DlcMenu_Contents_Name_003,SINGULAR,brazalete de Midgar
@@ -4934,7 +4934,7 @@ $menu_EQSkill_E_ACC_0006,,"Evita por completo el estado ""Veneno"" durante el co
 $menu_EQSkill_E_ACC_0007,,"Provoca el estado ""Locura"" durante el combate."
 $menu_EQSkill_E_ACC_0008,,"Otorga el estado ""Retorno"" durante el combate. Al activarse, el accesorio se rompe."
 $menu_EQSkill_E_ACC_0009,,Empieza el combate con la barra de ATB algo cargada.
-$menu_EQSkill_E_ACC_0010,,Refuerza a las invocaciones que invocas.
+$menu_EQSkill_E_ACC_0010,,Refuerza a las invocaciones.
 $menu_EQSkill_E_ACC_0011,,Aumenta el efecto de las acciones curativas.
 $menu_EQSkill_E_ACC_0012,,"Al activar Clarividencia, la barra de ATB se llena al máximo."
 $menu_EQSkill_E_ACC_0013,,Consumir barra de ATB aumenta la barra de Límite.
@@ -4975,7 +4975,7 @@ $menu_Ending_ChapterSelect_Guide,,
 $menu_Ending_ChapterSelect_Lecture,,
 $menu_Ending_ClearSave_Guide,,
 $menu_Ending_SaveType_GamesClear,,
-$menu_EnemyBookText_EB0000_00_GuardScorpion_Standard,,Arma de vigilancia de gran tamaño fabricada por el departamento de desarrollo armamentístico de Shinra. Combina la movilidad de sus múltiples patas con la potencia de fuego de numerosas armas pesadas. Está desplegada en el núcleo del reactor mako n.º 1 para eliminar a los intrusos.
+$menu_EnemyBookText_EB0000_00_GuardScorpion_Standard,,Arma de vigilancia de gran tamaño fabricada por el departamento de desarrollo armamentístico de Shinra. Combina la movilidad de sus múltiples patas con la potencia de fuego de numerosas armas pesadas. Está desplegada en el núcleo del reactor de mako n.º 1 para eliminar a los intrusos.
 $menu_EnemyBookText_EB0001_00_BigStunRay_Standard,,"Arma de vigilancia de gran tamaño fabricada por el departamento de desarrollo armamentístico de Shinra. Es un modelo antiguo que destacó durante la guerra, por lo que estaba almacenado en un depósito del túnel en espiral. Se mueve con lentitud, pero posee una gran defensa y una potencia de fuego abrumadora."
 $menu_EnemyBookText_EB0001_10_StunRay_Zako,,"Arma de vigilancia compacta fabricada por el departamento de desarrollo armamentístico de Shinra. Gracias al control de la gravedad, puede volar a gran velocidad. Se encarga de perseguir e interceptar a los intrusos."
 $menu_EnemyBookText_EB0002_00_AirBuster_Standard,,"Unidad móvil de gran tamaño que el departamento de desarrollo armamentístico aún estaba desarrollando. Seguía en fase de prototipo, pero se apresuró su ajuste final y se desplegó en combate para ejecutar públicamente a Avalancha."
@@ -5014,7 +5014,7 @@ $menu_EnemyBookText_EB0029_01_FeelerPraeco_MiniKnackle,,Entidad materializada a 
 $menu_EnemyBookText_EB0029_02_FeelerPraeco_MiniGun,,Entidad materializada a partir del destino futuro. Maneja armas de fuego y trata de proteger el futuro que la conforma.
 $menu_EnemyBookText_EB1000_00_Centipede_Standard,,Arma de gran tamaño y múltiples patas fabricada por el departamento de desarrollo armamentístico de Shinra. Equipa una gran cantidad de misiles y repele a quienes invaden el pilar principal.
 $menu_EnemyBookText_EB1001_00_CentipedeDrone_Standard,,"Pequeño dispositivo desplegado por el arma de múltiples patas ""Gigantópodo"". Captura a los intrusos con láseres guiados y dirige los misiles."
-$menu_EnemyBookText_EB1002_00_Scarlet_Battle,,"Directora del departamento de desarrollo armamentístico de la Compañía Shinra. Se sube al equipo mágico que ella misma diseñó y, con la excusa de probar su rendimiento, tortura y masacra a los cobayas."
+$menu_EnemyBookText_EB1002_00_Scarlet_Battle,,"Directora del departamento de desarrollo armamentístico de la Compañía Shinra. Se sube al equipo mágico que ella misma diseñó y, con la excusa de probar su rendimiento, tortura y masacra a las cobayas."
 $menu_EnemyBookText_EB1003_00_ScrMagArmor_Standard,,"Equipo mágico carmesí exclusivo de Escarlata. La suntuosa decoración de la cabina y las armas de sus descomunales brazos, construidos sacrificando el rendimiento de la propulsión, revelan la personalidad de su diseñadora."
 $menu_EnemyBookText_EB1004_00_Nero_Standard,,"Uno de los Tsviets, la unidad de élite de los SOLDIER de Deepground. Apodado Nero, la Oscuridad Absoluta. Controla el poder de las tinieblas, condensación del estancamiento de la vida, y engulle todo cuanto existe."
 $menu_EnemyBookText_EB1005_00_Weiss_Standard,,"El SOLDIER de Deepground más fuerte, temible y cruel, recreado en un espacio virtual. Es conocido como el Emperador Inmaculado y reina en la cúspide de Deepground."
@@ -5084,7 +5084,7 @@ $menu_EnemyBookText_EN2000_04_GuardHound_KalmFang,,Bestia que originalmente habi
 $menu_EnemyBookText_EN2001_00_WereRat_Standard,,Rata de gran tamaño que vive en los suburbios. Aparece en busca de comida. Es muy cautelosa y siempre se desplaza en grupo.
 $menu_EnemyBookText_EN2001_01_WereRat_Subspecies,,"Variante de la Toxirrata. Es aún más grande y más inteligente que un individuo normal. No teme a los humanos y, si matan a sus compañeros, viene a vengarse."
 $menu_EnemyBookText_EN2001_02_WereRat_Poison,,"Rata de gran tamaño que habita en todos los suburbios. Al volver tóxico su propio cuerpo, logró escapar de sus depredadores y reproducirse con éxito."
-$menu_EnemyBookText_EN2002_00_Grashtrike_Standard,,Insecto de gran tamaño que prefiere lugares cerrados y oscuros. Habita sobre todo en túneles y en el interior de la placa. Escupe un hilo viscoso por la boca que priva de libertad a su presa.
+$menu_EnemyBookText_EN2002_00_Grashtrike_Standard,,Insecto de gran tamaño que prefiere lugares cerrados y oscuros. Habita sobre todo en túneles y en el interior de la plataforma. Escupe un hilo viscoso por la boca que priva de libertad a su presa.
 $menu_EnemyBookText_EN2002_01_Grashtrike_Subspecies,,"Subespecie del insecto gigante ""Toximantis"". Tiene un caparazón de manchas amarillas y negras, y posee una toxicidad muy intensa."
 $menu_EnemyBookText_EN2002_02_Grashtrike_Queen,,"Reina del insecto gigante ""Toximantis"". Puede poner huevos y dirige a sus crías. Escupe un hilo muy viscoso por la boca para proteger el nido de los enemigos."
 $menu_EnemyBookText_EN2003_01_PuzoCute_Standard,,"Ser acuático que prefiere los lugares húmedos. Aunque parece un pez, también puede vivir en tierra. Es muy cobarde y, cuando lo descubren, ataca presa del pánico."
@@ -5094,7 +5094,7 @@ $menu_EnemyBookText_EN2005_01_HedgehogPie_Subspecies,,"Rey erizo que dirige a la
 $menu_EnemyBookText_EN2006_00_WholeEater_Standard,,Insecto de gran tamaño que habita en todos los suburbios. Siempre se desplaza en grupo y no solo rebusca restos de comida: también ataca para depredar pequeños animales e incluso humanos.
 $menu_EnemyBookText_EN2006_01_WholeEater_Subspecies,,"Subespecie del insecto gigante ""Larvoraz"". Es más grande que un individuo normal y tiene patas delanteras en forma de cuchilla. Ha probado la carne humana y ahora aparece en las zonas residenciales."
 $menu_EnemyBookText_EN2007_00_SmogFact_Standard,,Arma robótica autónoma desechada por Shinra. Ejecutó su programa de autorespiración y se regeneró uniendo los materiales de desecho de su alrededor. Genera una niebla tóxica.
-$menu_EnemyBookText_EN2007_01_SmogFact_Subspecies,,Arma robótica autónoma desechada por Shinra. Ejecutó su programa de autorespiración y se regeneró uniendo los materiales de desecho de su alrededor. Blande una bola de hierro que ha absorbido.
+$menu_EnemyBookText_EN2007_01_SmogFact_Subspecies,,Arma robótica autónoma desechada por Shinra. Ejecutó su programa de autorreparación y se regeneró uniendo los materiales de desecho de su alrededor. Blande una bola de hierro que ha absorbido.
 $menu_EnemyBookText_EN2008_00_Ceasar_Standard,,"Crustáceo de gran tamaño que habita en el alcantarillado subterráneo. Vive alimentándose de la carne muerta que arrastra la corriente. Cuando descubre algo que amenaza su territorio, ataca con sus enormes pinzas."
 $menu_EnemyBookText_EN2009_00_Sahagin_Standard,,"Ser acuático que se ha instalado en el alcantarillado subterráneo. Es muy inteligente y posee un sistema lingüístico propio. Para evitar la invasión humana, maneja armas y ataca."
 $menu_EnemyBookText_EN2009_00_Sahagin_Standard_Jyabou,,
@@ -5111,7 +5111,7 @@ $menu_EnemyBookText_EN2012_01_Ghost_Subspecies,,"Se cree que es una subespecie d
 $menu_EnemyBookText_EN2013_00_ApsBaby_Standard,,"Cría de ""Aps"", la bestia que cría Don Corneo. Tiene su nido en el alcantarillado subterráneo y vive en grupo. Su carácter es cruel. Cuando ve algo que se mueve, se lanza a atacarlo en masa."
 $menu_EnemyBookText_EN2013_01_ApsBaby_ForBoss,,"Cría de ""Aps"", la bestia que cría Don Corneo. Tiene su nido en el alcantarillado subterráneo y vive en grupo. Cuando está con su progenitor, actúa siguiendo sus órdenes."
 $menu_EnemyBookText_EN2013_02_ApsBaby_Leslie,,"Cría de ""Aps"", la bestia que cría Don Corneo. Tiene su nido en el alcantarillado subterráneo y vive en grupo. Es más inteligente que un individuo normal y muy astuta."
-$menu_EnemyBookText_EN2014_00_BizarreBug_Standard,,Insecto de gran tamaño que habita bajo tierra en Midgar. La caída de la placa lo ha activado. Siente una fuerte hostilidad hacia los intrusos y ataca con toda la colonia.
+$menu_EnemyBookText_EN2014_00_BizarreBug_Standard,,Insecto de gran tamaño que habita bajo tierra en Midgar. La caída de la plataforma lo ha activado. Siente una fuerte hostilidad hacia los intrusos y ataca con toda la colonia.
 $menu_EnemyBookText_EN2015_00_Bomb_Standard,,"Monstruo con forma de bola de fuego. Cuanto más se hincha, más peligroso es."
 $menu_EnemyBookText_EN2015_04_Bomb_Shadow,,"Peluche de origen desconocido invocado por el ""Chocobo Gordo"". Parece ser un monstruo con un nombre de dos letras."
 $menu_EnemyBookText_EN2016_00_Morbol_Standard,,Monstruo repugnante con innumerables tentáculos. De su enorme boca expulsa un líquido corrosivo y un aliento terriblemente fétido.
@@ -5333,7 +5333,7 @@ $menu_EnemyBook_LocationName_020_TOWN8,,Distrito central del sector 8
 $menu_EnemyBook_LocationName_030_SLUM7,,Suburbio del sector 7
 $menu_EnemyBook_LocationName_040_TOWN7,,Distrito central del sector 7
 $menu_EnemyBook_LocationName_050_TNNL4,,Túnel en espiral
-$menu_EnemyBook_LocationName_060_PLAT4,,Placa del sector 4
+$menu_EnemyBook_LocationName_060_PLAT4,,Plataforma del sector 4
 $menu_EnemyBook_LocationName_070_MAKO5,,Reactor mako n.º 5
 $menu_EnemyBook_LocationName_080_SLU5B,,Suburbio del sector 5
 $menu_EnemyBook_LocationName_080_SLU5B_B,,Suburbio del sector 6
@@ -5345,7 +5345,7 @@ $menu_EnemyBook_LocationName_110_SLU5A_A,,Suburbio del sector 5 (tras el derrumb
 $menu_EnemyBook_LocationName_110_SLU5A_B,,Suburbio del sector 6 (tras el derrumbe)
 $menu_EnemyBook_LocationName_120_UNDG7,,Suburbio del sector 7 (tras el derrumbe)
 $menu_EnemyBook_LocationName_122_UND6A,,Alcantarillado subterráneo (tras el derrumbe)
-$menu_EnemyBook_LocationName_130_PLAT7,,Sección de la placa
+$menu_EnemyBook_LocationName_130_PLAT7,,Sección de la plataforma
 $menu_EnemyBook_LocationName_140_SBIL0,,Edificio Shinra
 $menu_EnemyBook_LocationName_150_HWAY0,,Autopista de Midgar
 $menu_EnemyBook_LocationName_210_PSLM7,,Suburbio del sector 7
@@ -5440,7 +5440,7 @@ $menu_EquipmentSkill_help_0050_0031,,
 $menu_EquipmentSkill_help_0050_0042,,"Al empezar el combate, hay cierta probabilidad de que aumente el nivel de ""Técnica secreta""."
 $menu_EquipmentSkill_help_0060_0000,,Amplía en un nivel las ranuras de materia.
 $menu_EquipmentSkill_help_0070_0000,,"Cuando un aliado sufre un estado alterado, lo cura en cuanto tiene ocasión."
-$menu_EquipmentSkill_help_0070_0001,,Aumenta los PA obtenidos al derrotar enemigos.
+$menu_EquipmentSkill_help_0070_0001,,Aumenta los PH obtenidos al derrotar enemigos.
 $menu_EquipmentSkill_help_0070_0002,,"Cuanto menor sea el porcentaje de PM restante, más daño infliges."
 $menu_EquipmentSkill_help_0070_0003,,"Cuanto mayor sea el porcentaje de HP restante, más daño infliges."
 $menu_EquipmentSkill_help_0070_0004,,Es más difícil que te interrumpan mientras lanzas magia.
@@ -5532,7 +5532,7 @@ $menu_EquipmentSkill_name_0050_0031,,
 $menu_EquipmentSkill_name_0050_0042,,Concentración de Zangan
 $menu_EquipmentSkill_name_0060_0000,,Ampliación de ranuras
 $menu_EquipmentSkill_name_0070_0000,,Curación automática de estados
-$menu_EquipmentSkill_name_0070_0001,,PA obtenidos ↑
+$menu_EquipmentSkill_name_0070_0001,,PH obtenidos ↑
 $menu_EquipmentSkill_name_0070_0002,,Más daño con menos PM
 $menu_EquipmentSkill_name_0070_0003,,Más daño con más HP
 $menu_EquipmentSkill_name_0070_0004,,Concentración ↑
@@ -5632,7 +5632,7 @@ $menu_Loading_Character_Mireiyu_Text,,"Anciana que vive en el suburbio del secto
 $menu_Loading_Character_Mireiyu_Title,,Mireia
 $menu_Loading_Character_Palmer_Text,,"Director del departamento de desarrollo espacial de la compañía Shinra.<br>El departamento se creó para buscar recursos espaciales, pero tras el descubrimiento del mako quedó congelado.<br>Por eso Palmer, su director, también tiene tiempo de sobra."
 $menu_Loading_Character_Palmer_Title,,Palmer
-$menu_Loading_Character_President_Text,,"Presidente de la compañía Shinra.<br>Convirtió Shinra, que no era más que una pequeña empresa de armamento, en una gran corporación que domina el mundo. No reparaba en medios por el beneficio:<br>elimina sin piedad a quien se opone y desecha a los débiles.<br>A los elegidos les ofrece una vida cómoda y próspera, y controla hábilmente la opinión pública."
+$menu_Loading_Character_President_Text,,"Presidente de la compañía Shinra.<br>Convirtió Shinra, que no era más que una pequeña empresa de armamento, en una gran corporación que domina el mundo. No repara en medios por el beneficio:<br>elimina sin piedad a quien se opone y desecha a los débiles.<br>A los elegidos les ofrece una vida cómoda y próspera, y controla hábilmente la opinión pública."
 $menu_Loading_Character_President_Title,,Presidente Shinra
 $menu_Loading_Character_Red13_Text,,"Bestia que habla el lenguaje humano.<br>Fue capturada y encerrada como muestra de investigación de Hojo.<br>""Red XIII"" es un número de modelo, no su verdadero nombre."
 $menu_Loading_Character_Red13_Title,,Red XIII
@@ -5642,7 +5642,7 @@ $menu_Loading_Character_Reno_Text,,"Miembro del departamento de investigación d
 $menu_Loading_Character_Reno_Title,,Reno
 $menu_Loading_Character_Rude_Text,,"Miembro del departamento de investigación de asuntos generales de la compañía Shinra, los ""TURKS"".<br>Un gigante calvo con gafas de sol. Cumple sus misiones sin perder el tiempo en charlas.<br>No lleva armas: lucha solo con artes marciales aprovechando su cuerpo robusto."
 $menu_Loading_Character_Rude_Title,,Rude
-$menu_Loading_Character_Rufus_Text,,"Hijo del presidente Shinra y actual vicepresidente.<br>Estaba fuera de la sede por un viaje de negocios, pero regresa tras el accidente del derrumbe de la placa.<br>Acompañado de su perro militar Tiniebla, maneja una escopeta y artes de defensa personal."
+$menu_Loading_Character_Rufus_Text,,"Hijo del presidente Shinra y actual vicepresidente.<br>Estaba fuera de la sede por un viaje de negocios, pero regresa tras el accidente del derrumbe de la plataforma.<br>Acompañado de su perro militar Tiniebla, maneja una escopeta y artes de defensa personal."
 $menu_Loading_Character_Rufus_Title,,Rufus Shinra
 $menu_Loading_Character_Scarlet_Text,,"Directora del departamento de desarrollo armamentístico de la compañía Shinra.<br>Durante la guerra creó uno tras otro armas novedosas y de alto rendimiento,<br>y sus logros, que reportaron enormes beneficios a la compañía, le valieron el ascenso a directiva."
 $menu_Loading_Character_Scarlet_Title,,Escarlata
@@ -5678,9 +5678,9 @@ $menu_Loading_LimitBreak_Somersault_Text,,Técnica de límite que Tifa puede usa
 $menu_Loading_LimitBreak_Somersault_Title,,Salto mortal
 $menu_Loading_Location_ChurchFront_Text,,Antigua iglesia situada en las afueras del suburbio del sector 5.<br>Se desconoce su origen.<br>El edificio está deteriorado y un cohete de Shinra que falló al despegar sigue clavado y abandonado.<br>También es uno de los pocos lugares del suburbio devastado donde crecen flores de forma natural.
 $menu_Loading_Location_ChurchFront_Title,,Iglesia del suburbio del sector 5
-$menu_Loading_Location_FifthAvenue2_Text,,"Un seísmo y un estruendo sacudieron Midgar de repente.<br>Los vecinos del suburbio del sector 5 observan el exterior con temor.<br>Entre una nube de polvo llega la noticia del derrumbe de la placa del sector 7.<br>Hay quien se queda atónito, quien rompe a llorar, quien tiembla de miedo y quien se niega a creerlo.<br>El vaivén de informaciones sume todo Midgar en el caos."
+$menu_Loading_Location_FifthAvenue2_Text,,"Un seísmo y un estruendo sacudieron Midgar de repente.<br>Los vecinos del suburbio del sector 5 observan el exterior con temor.<br>Entre una nube de polvo llega la noticia del derrumbe de la plataforma del sector 7.<br>Hay quien se queda atónito, quien rompe a llorar, quien tiembla de miedo y quien se niega a creerlo.<br>El vaivén de informaciones sume todo Midgar en el caos."
 $menu_Loading_Location_FifthAvenue2_Title,,Suburbio del sector 5
-$menu_Loading_Location_FifthAvenueFront_Text,,"Suburbio que se extiende bajo la placa del sector 5.<br>Una zona de viviendas construidas de cualquier manera con materiales reciclados. Hay un orfanato,<br>y muchos niños corretean entre los edificios.<br>Si te alejas hasta las afueras, queda en silencio una iglesia en ruinas."
+$menu_Loading_Location_FifthAvenueFront_Text,,"Suburbio que se extiende bajo la plataforma del sector 5.<br>Una zona de viviendas construidas de cualquier manera con materiales reciclados. Hay un orfanato,<br>y muchos niños corretean entre los edificios.<br>Si te alejas hasta las afueras, queda en silencio una iglesia en ruinas."
 $menu_Loading_Location_FifthAvenueFront_Title,,Suburbio del sector 5
 $menu_Loading_Location_FifthStationFront_Text,,"Antigua estación construida durante la construcción de Midgar.<br>Al principio transportaba a los obreros, pero hoy lleva a los habitantes del suburbio que van a trabajar a las instalaciones de Shinra o a la ciudad.<br>Los trenes no son frecuentes,<br>así que a la hora punta van muy llenos."
 $menu_Loading_Location_FifthStationFront_Title,,Estación del suburbio del sector 5
@@ -5695,50 +5695,50 @@ $menu_Loading_Location_LeafHouse_Title,,Casa de las Hojas
 $menu_Loading_Location_Mako1_Text,,"Uno de los ocho reactores de mako de Midgar.<br>El mako extraído del subsuelo se convierte en electricidad y sostiene la vida de los habitantes.<br>Para evitar filtraciones de información y casos de intoxicación por mako, el personal de la instalación es mínimo<br>y la mayoría de las tareas y de la vigilancia están mecanizadas."
 $menu_Loading_Location_Mako1_Title,,Reactor de mako n.º 1
 $menu_Loading_Location_Mako5_Text,,"Reactor de mako construido en el límite entre los sectores 4 y 5.<br>Junto al reactor de mako n.º 5 se encuentra una fábrica del departamento de desarrollo armamentístico que, día y noche, consume grandes cantidades de electricidad mientras fabrica todo tipo de armas.<br>En la actualidad, se está ultimando a marchas forzadas<br>un nuevo y enorme armamento."
-$menu_Loading_Location_Mako5_Title,,Reactor mako n.º 5
-$menu_Loading_Location_Midgal_Text,,"Ciudad de mako con ocho reactores construida por la compañía Shinra.<br>A 300 metros sobre el suelo se extiende una plancha de acero llamada ""placa"", y sobre ella se ha levantado una ciudad segura y cómoda.<br>Bajo la placa,<br>en cambio, siempre reina la penumbra en un suburbio en ruinas."
+$menu_Loading_Location_Mako5_Title,,Reactor de mako n.º 5
+$menu_Loading_Location_Midgal_Text,,"Ciudad de mako con ocho reactores construida por la compañía Shinra.<br>A 300 metros sobre el suelo se extiende una plancha de acero llamada ""plataforma"", y sobre ella se ha levantado una ciudad segura y cómoda.<br>Bajo la plataforma,<br>en cambio, siempre reina la penumbra en un suburbio en ruinas."
 $menu_Loading_Location_Midgal_Title,,Midgar
-$menu_Loading_Location_ParkFront_Text,,"Parque situado entre el suburbio del sector 7 y el Mercado del Muro.<br>Como la peligrosa carretera hundida está cerca, casi siempre está desierto.<br>Tras el derrumbe de la placa, se ha convertido en refugio para los afectados."
+$menu_Loading_Location_ParkFront_Text,,"Parque situado entre el suburbio del sector 7 y el Mercado del Muro.<br>Como la peligrosa carretera hundida está cerca, casi siempre está desierto.<br>Tras el derrumbe de la plataforma, se ha convertido en refugio para los afectados."
 $menu_Loading_Location_ParkFront_Title,,Parque Verde del sector 6
-$menu_Loading_Location_Plat4_Text,,"La placa está recorrida por pasarelas móviles para su mantenimiento.<br>Muchas reutilizan las instaladas durante la construcción,<br>y algunas llevan tanto tiempo abandonadas que están averiadas."
-$menu_Loading_Location_Plat4_Title,,Interior de la placa del sector 4
-$menu_Loading_Location_Plat7_Text,,"El plan de derrumbe de la placa del sector 7 que ejecutó Shinra.<br>Como resultado, en el sector 7 se apilan escombros y edificios derruidos,<br>que forman una extraña escalera hasta la placa."
-$menu_Loading_Location_Plat7_Title,,Sección de la placa
-$menu_Loading_Location_Sbil0_Text,,"Edificio central de la compañía Shinra.<br>En el rascacielos de 70 plantas que se alza en el centro de Midgar<br>se concentran las funciones neurálgicas de la compañía.<br>En estos momentos se está gestionando la emergencia por el derrumbe de la placa del sector 7,<br>y el departamento de seguridad pública mantiene un despliegue de máxima alerta en los accesos."
+$menu_Loading_Location_Plat4_Text,,"La plataforma está recorrida por pasarelas móviles para su mantenimiento.<br>Muchas reutilizan las instaladas durante la construcción,<br>y algunas llevan tanto tiempo abandonadas que están averiadas."
+$menu_Loading_Location_Plat4_Title,,Interior de la plataforma del sector 4
+$menu_Loading_Location_Plat7_Text,,"El plan de derrumbe de la plataforma del sector 7 que ejecutó Shinra.<br>Como resultado, en el sector 7 se apilan escombros y edificios derruidos,<br>que forman una extraña escalera hasta la plataforma."
+$menu_Loading_Location_Plat7_Title,,Sección de la plataforma
+$menu_Loading_Location_Sbil0_Text,,"Edificio central de la compañía Shinra.<br>En el rascacielos de 70 plantas que se alza en el centro de Midgar<br>se concentran las funciones neurálgicas de la compañía.<br>En estos momentos se está gestionando la emergencia por el derrumbe de la plataforma del sector 7,<br>y el departamento de seguridad pública mantiene un despliegue de máxima alerta en los accesos."
 $menu_Loading_Location_Sbil0_Title,,Edificio Shinra
 $menu_Loading_Location_SecretInstitute_Text,,"Enorme instalación construida con el único fin de estudiar a un determinado sujeto de experimentación.<br>Está considerada el secreto más importante de la compañía Shinra,<br>y solo los altos cargos y unos pocos investigadores conocen su existencia.<br>Con las células del sujeto de experimentación más secreto, conservadas bajo estricta vigilancia,<br>se crean sin cesar nuevos seres artificiales."
 $menu_Loading_Location_SecretInstitute_Title,,Laboratorio clasificado de Hojo: DRUM
 $menu_Loading_Location_SevensHeaven_Text,,"Bar del suburbio del sector 7.<br>Los platos y cócteles que sirve Tifa gozan de buena reputación, y el local es un remanso para los trabajadores.<br>Cuando cierra, muestra su otra cara:<br>el escondite de la organización anti-Shinra Avalancha."
 $menu_Loading_Location_SevensHeaven_Title,,El Séptimo Cielo
-$menu_Loading_Location_SinkingRoadFront_Text,,Atajo que conecta los suburbios de los sectores 5 y 7.<br>Es un vestigio del accidente del derrumbe de la placa del sector 6 ocurrido durante la construcción de Midgar.<br>Los escombros nunca se retiraron y se ha convertido en un nido de monstruos y ladrones.
+$menu_Loading_Location_SinkingRoadFront_Text,,Atajo que conecta los suburbios de los sectores 5 y 7.<br>Es un vestigio del accidente del derrumbe de la plataforma del sector 6 ocurrido durante la construcción de Midgar.<br>Los escombros nunca se retiraron y se ha convertido en un nido de monstruos y ladrones.
 $menu_Loading_Location_SinkingRoadFront_Title,,Carretera hundida
-$menu_Loading_Location_SinkingRoad_Text,,Atajo que conecta los suburbios de los sectores 5 y 7.<br>Es un vestigio del accidente del derrumbe de la placa del sector 6 ocurrido durante la construcción de Midgar.<br>Los escombros nunca se retiraron y se ha convertido en un nido de monstruos y ladrones.
+$menu_Loading_Location_SinkingRoad_Text,,Atajo que conecta los suburbios de los sectores 5 y 7.<br>Es un vestigio del accidente del derrumbe de la plataforma del sector 6 ocurrido durante la construcción de Midgar.<br>Los escombros nunca se retiraron y se ha convertido en un nido de monstruos y ladrones.
 $menu_Loading_Location_SinkingRoad_Title,,Carretera hundida
 $menu_Loading_Location_SkyFloor_Text,,"Edificio central de la compañía Shinra.<br>En el rascacielos de 70 plantas que se alza en el centro de Midgar<br>se concentran las funciones neurálgicas de la compañía. El edificio está abierto al público,<br>que puede conocer la historia de Shinra y probar su tecnología más reciente.<br>En las plantas superiores se encuentran los despachos del presidente Shinra y de los directores,<br>protegidos por la máxima seguridad."
 $menu_Loading_Location_SkyFloor_Title,,Edificio Shinra
-$menu_Loading_Location_Slu5A_Text,,Atajo que conecta los suburbios de los sectores 5 y 7.<br>Es un vestigio del accidente del derrumbe de la placa del sector 6 ocurrido durante la construcción de Midgar.<br>Los escombros nunca se retiraron y se ha convertido en un nido de monstruos y ladrones.
+$menu_Loading_Location_Slu5A_Text,,Atajo que conecta los suburbios de los sectores 5 y 7.<br>Es un vestigio del accidente del derrumbe de la plataforma del sector 6 ocurrido durante la construcción de Midgar.<br>Los escombros nunca se retiraron y se ha convertido en un nido de monstruos y ladrones.
 $menu_Loading_Location_Slu5A_Title,,Carretera hundida
 $menu_Loading_Location_Slu5BRoad_Text,,Antigua iglesia situada en las afueras del suburbio del sector 5.<br>Se desconoce su origen.<br>El edificio está deteriorado y un cohete de Shinra que falló al despegar sigue clavado y abandonado.<br>También es uno de los pocos lugares del suburbio devastado donde crecen flores de forma natural.
 $menu_Loading_Location_Slu5BRoad_Title,,Iglesia del suburbio del sector 5
-$menu_Loading_Location_Slu5B_Text,,"Suburbio que se extiende bajo la placa del sector 5.<br>Una zona de viviendas construidas de cualquier manera con materiales reciclados. Hay un orfanato,<br>y muchos niños corretean entre los edificios.<br>Si te alejas hasta las afueras, queda en silencio una iglesia en ruinas."
+$menu_Loading_Location_Slu5B_Text,,"Suburbio que se extiende bajo la plataforma del sector 5.<br>Una zona de viviendas construidas de cualquier manera con materiales reciclados. Hay un orfanato,<br>y muchos niños corretean entre los edificios.<br>Si te alejas hasta las afueras, queda en silencio una iglesia en ruinas."
 $menu_Loading_Location_Slu5B_Title,,Suburbio del sector 5
-$menu_Loading_Location_Slu7P_Text,,Enorme pilar que sostiene la placa del sector 7.<br>Se alza desde el centro del suburbio y sostiene la vida de los habitantes de la ciudad.<br>Al pilar está adosada una torre mecánica para las inspecciones de mantenimiento.
+$menu_Loading_Location_Slu7P_Text,,Enorme pilar que sostiene la plataforma del sector 7.<br>Se alza desde el centro del suburbio y sostiene la vida de los habitantes de la ciudad.<br>Al pilar está adosada una torre mecánica para las inspecciones de mantenimiento.
 $menu_Loading_Location_Slu7P_Title,,Pilar del sector 7
-$menu_Loading_Location_Slum7_Text,,"Suburbio que se extiende bajo la placa del sector 7.<br>Siempre está en penumbra y la tierra está yerma. En comparación con la ciudad de la placa,<br>los vecinos han formado una comunidad llena de vida pese a las malas condiciones de vida.<br>El hecho de que solo la policía vecinal se encargue de los monstruos<br>demuestra también un fuerte espíritu de independencia."
+$menu_Loading_Location_Slum7_Text,,"Suburbio que se extiende bajo la plataforma del sector 7.<br>Siempre está en penumbra y la tierra está yerma. En comparación con la ciudad de la plataforma,<br>los vecinos han formado una comunidad llena de vida pese a las malas condiciones de vida.<br>El hecho de que solo la policía vecinal se encargue de los monstruos<br>demuestra también un fuerte espíritu de independencia."
 $menu_Loading_Location_Slum7_Title,,Suburbio del sector 7
-$menu_Loading_Location_Tnnl4_Text,,"Túnel que conecta la ciudad de la placa con el suburbio.<br>Discurre en espiral por el interior del pilar central de Midgar. A todos los pasajeros del tren se les escanea el ID y se controla su entrada y salida.<br>Si se detecta a un sospechoso, se despliegan armas de seguridad<br>que lo eliminan sin demora."
+$menu_Loading_Location_Tnnl4_Text,,"Túnel que conecta la ciudad de la plataforma con el suburbio.<br>Discurre en espiral por el interior del pilar central de Midgar. A todos los pasajeros del tren se les escanea el ID y se controla su entrada y salida.<br>Si se detecta a un sospechoso, se despliegan armas de seguridad<br>que lo eliminan sin demora."
 $menu_Loading_Location_Tnnl4_Title,,Túnel en espiral
 $menu_Loading_Location_TopFloor_Text,,"Despacho del presidente Shinra.<br>Está en el punto más alto de Midgar y domina desde las alturas la ciudad, bajo un cielo cargado de mako. En el exterior cuenta con un helipuerto anexo,<br>y el presidente puede despegar en cualquier momento<br>en su aeronave privada."
 $menu_Loading_Location_TopFloor_Title,,Planta presidencial
-$menu_Loading_Location_Town7_Text,,"Zona urbana acondicionada sobre la placa del sector 7.<br>Además de la zona residencial, alberga el centro logístico de la compañía Shinra.<br>En sus almacenes se guardan equipos de mantenimiento de los reactores de mako, así como armas y munición."
+$menu_Loading_Location_Town7_Text,,"Zona urbana acondicionada sobre la plataforma del sector 7.<br>Además de la zona residencial, alberga el centro logístico de la compañía Shinra.<br>En sus almacenes se guardan equipos de mantenimiento de los reactores de mako, así como armas y munición."
 $menu_Loading_Location_Town7_Title,,Zona de viviendas del sector 7
-$menu_Loading_Location_Town8_Text,,"Zona urbana acondicionada sobre la placa del sector 8.<br>Es el distrito de construcción más reciente de Midgar<br>y destaca por sus hermosos edificios. También es un foco de difusión cultural,<br>y en su teatro se representa cada año el popular espectáculo ""LOVELESS""."
+$menu_Loading_Location_Town8_Text,,"Zona urbana acondicionada sobre la plataforma del sector 8.<br>Es el distrito de construcción más reciente de Midgar<br>y destaca por sus hermosos edificios. También es un foco de difusión cultural,<br>y en su teatro se representa cada año el popular espectáculo ""LOVELESS""."
 $menu_Loading_Location_Town8_Title,,Distrito central del sector 8
 $menu_Loading_Location_Und6A_Text,,"Don Corneo ha reformado parte del alcantarillado para su uso privado.<br>Ha creado una sala donde su feroz mascota se deshace de los intrusos y un almacén oculto donde guarda sus tesoros,<br>y además lo utiliza como ruta de escape."
 $menu_Loading_Location_Und6A_Title,,Alcantarillado subterráneo
 $menu_Loading_Location_Undg6_Text,,"Red de canales que recorre el subsuelo del suburbio.<br>Es el punto donde se reúnen y desembocan las aguas residuales de todo Midgar.<br>Su interior es un laberinto y está habitado por monstruos,<br>por lo que casi nadie se atreve a entrar."
 $menu_Loading_Location_Undg6_Title,,Alcantarillado subterráneo
-$menu_Loading_Location_Undg7_Text,,"El plan de derribo de la placa del sector 7 ejecutado por Shinra.<br>La zona urbana se vino abajo y el suburbio quedó aplastado.<br>Familias, parejas, amigos, hogares, trabajos... Mucha gente perdió muchísimo.<br>Todo quedó sepultado entre escombros, y el sector 7 quedó cubierto por la desesperación."
+$menu_Loading_Location_Undg7_Text,,"El plan de derribo de la plataforma del sector 7 ejecutado por Shinra.<br>La zona urbana se vino abajo y el suburbio quedó aplastado.<br>Familias, parejas, amigos, hogares, trabajos... Mucha gente perdió muchísimo.<br>Todo quedó sepultado entre escombros, y el sector 7 quedó cubierto por la desesperación."
 $menu_Loading_Location_Undg7_Title,,Suburbio del sector 7
 $menu_Loading_Location_WallMarketDevelopmentArea_Text,,"Terreno destinado a la urbanización en el límite entre los sectores 6 y 7.<br>Aunque estaba previsto para desarrollar, lleva mucho tiempo abandonado, y la maquinaria pesada y los materiales que se llevaron allí duermen cubiertos de polvo.<br>Si cruzas el muro que se alza ante ti,<br>llegarás al suburbio del sector 7."
 $menu_Loading_Location_WallMarketDevelopmentArea_Title,,Zona en desarrollo del Mercado del Muro
@@ -5748,7 +5748,7 @@ $menu_Loading_Location_WallMarket_Text,,"El barrio de ocio más famoso de Midgar
 $menu_Loading_Location_WallMarket_Title,,Mercado del Muro
 $menu_Loading_Tips_ATBUpSpeed_Text,,"Cuanto mayor sea la ""Velocidad"",<br>más aumentará la barra de ATB con el paso del tiempo."
 $menu_Loading_Tips_ATBUpSpeed_Title,,Velocidad y llenado de la barra de ATB
-$menu_Loading_Tips_Ability_Text,,"Cada personaje dispone de habilidades que cambian según el arma y las materias de comando equipadas.<br>Hay técnicas que infligen un gran daño al enemigo, como ""Chakra"", que recupera los HP propios,<br>y ""Analizar"", que revela las capacidades del enemigo. Aprende a usar esta variada gama de habilidades."
+$menu_Loading_Tips_Ability_Text,,"Cada personaje dispone de habilidades que cambian según el arma y las materias de comando equipadas.<br>Hay técnicas que infligen un gran daño al enemigo, otras como ""Chakra"", que recupera tus HP,<br>y ""Analizar"", que revela las capacidades del enemigo. Aprende a usar esta variada gama de habilidades."
 $menu_Loading_Tips_Ability_Title,,Habilidades
 $menu_Loading_Tips_Accessory_Text,,"Los accesorios tienen efectos especiales distintos de los de las armas y las protecciones.<br>Existen accesorios que anulan el veneno y el sueño, accesorios que provocan siempre furia<br>y objetos especiales que recuperan una vez el estado de fuera de combate."
 $menu_Loading_Tips_Accessory_Title,,Accesorios
@@ -5876,7 +5876,7 @@ $menu_Loading_UniqueAbility_AerisSkill_Text_plus,,"Aeris lanza la magia especial
 $menu_Loading_UniqueAbility_AerisSkill_Title,,Tempestad
 $menu_Loading_UniqueAbility_BalletSkill0_Text,,"Barret puede lanzar un ataque de gran potencia con <button=triangle>,<br>que acumula mucho la barra de ATB.<br>No se puede usar de forma consecutiva, pero con <button=triangle> se reduce el tiempo de carga."
 $menu_Loading_UniqueAbility_BalletSkill0_Text_plus,,"Barret puede lanzar un ataque de gran potencia con <button=unique-ability>,<br>que acumula mucho la barra de ATB.<br>No se puede usar de forma consecutiva, pero con <button=unique-ability> se reduce el tiempo de carga."
-$menu_Loading_UniqueAbility_BalletSkill0_Title,,Disparar a lo loco
+$menu_Loading_UniqueAbility_BalletSkill0_Title,,Estallido
 $menu_Loading_UniqueAbility_BalletSkill1_Text,,"Ataque cuerpo a cuerpo que Barret puede usar cuando equipa un arma de ataque cuerpo a cuerpo.<br>Con <button=triangle>, embiste mientras se protege y descarga un ataque potente sobre el enemigo.<br>No se puede usar de forma consecutiva, pero con <button=triangle> se reduce el tiempo de carga."
 $menu_Loading_UniqueAbility_BalletSkill1_Text_plus,,"Ataque cuerpo a cuerpo que Barret puede usar cuando equipa un arma de ataque cuerpo a cuerpo.<br>Con <button=unique-ability>, embiste mientras se protege y descarga un ataque potente sobre el enemigo.<br>No se puede usar de forma consecutiva, pero con <button=unique-ability> se reduce el tiempo de carga."
 $menu_Loading_UniqueAbility_BalletSkill1_Title,,Embestida
@@ -5946,7 +5946,7 @@ $menu_Loading_WeaponAbility_UnbridledStrength_Title,,Liberación de técnicas se
 $menu_Manual_Base_Controller_Text_00,,<aspace=30><color=yellow>Controles fuera de combate</color><br><aspace=48><button=L1>　Mostrar atributos<aspace=384><button=R1>/<button=R2>　Correr<br><aspace=54><button=L2>　Mostrar navegación<br><aspace=46><button=touch>　Abrir mapa de la zona<aspace=384><button=options>　Abrir menú principal<br><aspace=58><button=vert>　Seleccionar comando<aspace=396><button=triangle>　Examinar/hablar<br><aspace=396><button=decide>　Abrir comando/confirmar<br><aspace=396><button=cancel>　Cancelar<br><aspace=50><button=LS>　Moverse<aspace=392><button=RS>　Mover cámara<br><aspace=46><button=L3>　Alternar carrera<aspace=384><button=R3>　Restablecer cámara<br>
 $menu_Manual_Base_Controller_Text_00_plus,,"<aspace=30><color=yellow>Controles fuera de combate</color><br><aspace=48><button=show-status,pad><aspace=96>Mostrar atributos<aspace=396><button=dash-hold1,pad>/<button=dash-hold2,pad>　Correr<br><aspace=48><button=toggle-map,pad><aspace=96>Mostrar navegación<br><aspace=48><button=map-menu,pad><aspace=96>Abrir mapa de la zona<aspace=396><button=pause-menu,pad><aspace=444>Abrir menú principal<br><aspace=48><button=vert,pad><aspace=96>Seleccionar comando<aspace=396><button=field-action,pad><aspace=444>Examinar/hablar<br><aspace=396><button=decide,pad><aspace=444>Abrir comando/confirmar<br><aspace=396><button=cancel,pad><aspace=444>Cancelar<br><aspace=48><button=LS,pad><aspace=96>Moverse<aspace=396><button=RS,pad><aspace=444>Mover cámara<br><aspace=48><button=dash,pad><aspace=96>Alternar carrera<aspace=396><button=reset-camera,pad><aspace=444>Restablecer cámara<br>"
 $menu_Manual_Base_Controller_Text_01,,<aspace=30><color=yellow>Controles en combate</color><br><aspace=48><button=L1>　Atajos<aspace=384><button=R1>　Guardia<br><aspace=54><button=L2>　Dar órdenes al aliado 1<aspace=390><button=R2>　Dar órdenes al aliado 2<br><aspace=46><button=touch>　Consultar información del enemigo<aspace=384><button=options>　Pausa<br><aspace=38><button=vert> <button=horz>　Cambiar de personaje<aspace=396><button=triangle>　Habilidad personal<br><aspace=58><button=vert>　Seleccionar comando<aspace=396><button=square>　Atacar<br><aspace=58><button=horz>　Seleccionar nivel de magia<aspace=396><button=decide>　Abrir comando/confirmar<br><aspace=396><button=cancel>　Evadir/cancelar<br><aspace=50><button=LS>　Moverse<aspace=392><button=RS>　Seleccionar objetivo<br><aspace=384><button=R3>　Fijar objetivo/liberar objetivo
-$menu_Manual_Base_Controller_Text_01_plus,,"<aspace=30><color=yellow>Controles en combate</color><br><aspace=48><button=shortcut-menu,pad><aspace=96>Atajos<aspace=396><button=guard,pad><aspace=444>Guardia<br><aspace=48><button=prev-member,pad><aspace=96>Dar órdenes al aliado 1<aspace=396><button=next-member,pad><aspace=444>Dar órdenes al aliado 2<br><aspace=48><button=enemy-intel,pad><aspace=96>Consultar información del enemigo<aspace=396><button=pause-menu,pad><aspace=444>Pausa<br><aspace=48><button=vert,pad><button=horz,pad>　Cambiar de personaje<aspace=396><button=unique-ability,pad><aspace=444>Habilidad personal<br><aspace=48><button=vert,pad><aspace=96>Seleccionar comando<aspace=396><button=attack,pad><aspace=444>Atacar<br><aspace=48><button=horz,pad><aspace=96>Seleccionar nivel de magia<aspace=396><button=decide,pad><aspace=444>Abrir comando/confirmar<br><aspace=396><button=cancel,pad><aspace=444>Evadir/cancelar<br><aspace=48><button=LS,pad><aspace=96>Moverse<aspace=396><button=RS,pad><aspace=444>Mover cámara<br><aspace=396><button=target-lock,pad><aspace=444>Fijar objetivo/liberar objetivo"
+$menu_Manual_Base_Controller_Text_01_plus,,"<aspace=30><color=yellow>Controles en combate</color><br><aspace=48><button=shortcut-menu,pad><aspace=96>Atajos<aspace=396><button=guard,pad><aspace=444>Guardia<br><aspace=48><button=prev-member,pad><aspace=96>Dar órdenes al aliado 1<aspace=396><button=next-member,pad><aspace=444>Dar órdenes al aliado 2<br><aspace=48><button=enemy-intel,pad><aspace=96>Consultar información del enemigo<aspace=396><button=pause-menu,pad><aspace=444>Pausa<br><aspace=48><button=vert,pad><button=horz,pad>　Cambiar de personaje<aspace=396><button=unique-ability,pad><aspace=444>Habilidad personal<br><aspace=48><button=vert,pad><aspace=96>Seleccionar comando<aspace=396><button=attack,pad><aspace=444>Atacar<br><aspace=48><button=horz,pad><aspace=96>Seleccionar nivel de magia<aspace=396><button=decide,pad><aspace=444>Abrir comando/confirmar<br><aspace=396><button=cancel,pad><aspace=444>Evadir/cancelar<br><aspace=48><button=LS,pad><aspace=96>Moverse<aspace=396><button=RS,pad><aspace=444>Seleccionar objetivo<br><aspace=396><button=target-lock,pad><aspace=444>Fijar objetivo/liberar objetivo"
 $menu_Manual_Base_Controller_Title,,Controles
 $menu_Manual_Base_Difficulty_Text_00,,"Puedes elegir libremente la dificultad de los combates. La historia no cambia sea cual sea la dificultad que escojas.<br>Elige la dificultad que te permita jugar con comodidad y disfruta del juego.<br><br>Desde <color=orange>Menú principal > SYSTEM > OPTIONS > Ajustes de juego > Dificultad</color><br>puedes cambiar la dificultad en cualquier momento.<br><br><color=yellow>""CLASSIC""</color><br>Un modo en el que las acciones se ejecutan automáticamente y puedes concentrarte en seleccionar comandos con <button=decide>.<br>La dificultad es la misma que en EASY.<br><br><color=yellow>""EASY""</color><br>Una dificultad sencilla, adecuada para quienes desean disfrutar de la historia con tranquilidad.<br><br><color=yellow>""NORMAL""</color><br>Una dificultad estándar, adecuada para quienes desean disfrutar a fondo de la táctica en combate.<br>"
 $menu_Manual_Base_Difficulty_Text_00_plus,,"Puedes elegir libremente la dificultad de los combates. La historia no cambia sea cual sea la dificultad que escojas.<br>Elige la dificultad que te permita jugar con comodidad y disfruta del juego.<br><br>Desde <color=orange>Menú principal > SYSTEM > OPTIONS > Ajustes de juego > Dificultad</color><br>puedes cambiar la dificultad en cualquier momento.<br><br><color=yellow>""CLASSIC""</color><br>Un modo en el que las acciones se ejecutan automáticamente y puedes concentrarte en seleccionar comandos con <button=command-menu>.<br>La dificultad se puede elegir entre EASY y NORMAL.<br><br><color=yellow>""EASY""</color><br>Una dificultad sencilla, adecuada para quienes desean disfrutar de la historia con tranquilidad.<br><br><color=yellow>""NORMAL""</color><br>Una dificultad estándar, adecuada para quienes desean disfrutar a fondo de la táctica en combate.<br>"
@@ -6036,7 +6036,7 @@ $menu_Manual_Battle_EscapeBind_Text_01,,<color=cyan>* Los ataques de agarre no s
 $menu_Manual_Battle_EscapeBind_Title,,Escapar de un agarre
 $menu_Manual_Battle_LimitBreak_Text_00,,"El comando de combate ""LIMIT"" es un comando especial que consume la barra de Límite.<br>La barra de Límite se llena al recibir daño o al hacer vulnerable a un enemigo<br>y, cuando está completa, permite activar una ""técnica de límite"" ultrapoderosa.<br>"
 $menu_Manual_Battle_LimitBreak_Title,,Límite
-$menu_Manual_Battle_Magic_Text_00,,"Los hechizos disponibles en el comando de combate ""MAGIC"" se pueden usar<br>al engastar materias mágicas en las ranuras de armas y protecciones.<br>Para usar magia se necesita MP (puntos de magia), además de la barra de ATB.<br>"
+$menu_Manual_Battle_Magic_Text_00,,"Los hechizos disponibles en el comando de combate ""MAGIC"" se pueden usar<br>al engastar materias mágicas en las ranuras de armas y protecciones.<br>Para usar magia se necesita PM (puntos de magia), además de la barra de ATB.<br>"
 $menu_Manual_Battle_Magic_Text_01,,"<color=yellow>Magia ofensiva</color><br>La magia ofensiva sirve para atacar a enemigos a distancia. Tiene elementos como Fuego, Frío, Rayo y Viento. Por ejemplo, ""Piro"" ataca al enemigo con una bola de fuego.<br>"
 $menu_Manual_Battle_Magic_Text_02,,"<color=yellow>Magia curativa</color><br>La magia curativa recupera los HP y cura los estados alterados de uno mismo o de los aliados. Por ejemplo, ""Cura"" recupera HP perdidos y ""Esna"" cura el estado Veneno.<br>"
 $menu_Manual_Battle_Magic_Text_03,,"<color=yellow>Magia de apoyo</color><br>La magia de apoyo es magia especial que refuerza a uno mismo o a los aliados o debilita a los enemigos. Incluye ""Prisa"", que aumenta la acumulación de ATB; ""Ralentizar"", que reduce la frecuencia de las técnicas poderosas del enemigo, y ""Barrera"", que reduce el daño físico.<br>"
@@ -6049,8 +6049,8 @@ $menu_Manual_Battle_PersonalAbility_Title,,Habilidades personales
 $menu_Manual_Battle_Root_Title,,Fundamentos del combate
 $menu_Manual_Battle_SelectLimitBreak_Text_00,,"El ""Libro de secretos supremos"", que se obtiene como recompensa del Coliseo, es un objeto valioso<br>que permite aprender técnicas de límite de nivel 2.<br><br>Al obtener este objeto, podrás seleccionar en <color=orange>Menú principal > BATTLE SETTINGS > Técnicas de límite</color><br>la técnica de límite que usarás en combate.<br><br><color=cyan>* Las técnicas de límite de nivel 2 son poderosas, pero también aumentan la cantidad necesaria para llenar la barra de Límite.</color><br>"
 $menu_Manual_Battle_SelectLimitBreak_Title,,Técnicas de límite
-$menu_Manual_Battle_Shortcut_Text_00,,"Puedes registrar comandos de atajo en <color=orange>Menú principal > BATTLE SETTINGS</color>.<br>Los comandos registrados se pueden ejecutar simplemente manteniendo pulsado <button=L1> y pulsando<br>a la vez <button=circle>, <button=triangle>, <button=square> o <button=cross>.<br><br><color=cyan>* No se pueden usar si la barra de ATB no está llena o si no tienes suficiente MP.</color><br>"
-$menu_Manual_Battle_Shortcut_Text_00_plus,,Puedes registrar comandos de atajo en <color=orange>Menú principal > BATTLE SETTINGS</color>.<br>Los comandos registrados se pueden ejecutar solo con la operación indicada a continuación.<br><br><color=cyan>* No se pueden usar si la barra de ATB no está llena o si no tienes suficiente MP.</color><br>
+$menu_Manual_Battle_Shortcut_Text_00,,"Puedes registrar comandos de atajo en <color=orange>Menú principal > BATTLE SETTINGS</color>.<br>Los comandos registrados se pueden ejecutar simplemente manteniendo pulsado <button=L1> y pulsando<br>a la vez <button=circle>, <button=triangle>, <button=square> o <button=cross>.<br><br><color=cyan>* No se pueden usar si la barra de ATB no está llena o si no tienes suficiente PM.</color><br>"
+$menu_Manual_Battle_Shortcut_Text_00_plus,,Puedes registrar comandos de atajo en <color=orange>Menú principal > BATTLE SETTINGS</color>.<br>Los comandos registrados se pueden ejecutar solo con la operación indicada a continuación.<br><br><color=cyan>* No se pueden usar si la barra de ATB no está llena o si no tienes suficiente PM.</color><br>
 $menu_Manual_Battle_Shortcut_Text_01,,　<button=L1> + <button=square>:　Comando registrado 1<br>　<button=L1> + <button=triangle>:　Comando registrado 2<br>　<button=L1> + <button=circle>:　Comando registrado 3<br>　<button=L1> + <button=cross>:　Comando registrado 4<br>
 $menu_Manual_Battle_Shortcut_Text_01_plus,,　<button=shortcut1>:　Comando registrado 1<br>　<button=shortcut2>:　Comando registrado 2<br>　<button=shortcut3>:　Comando registrado 3<br>　<button=shortcut4>:　Comando registrado 4<br>
 $menu_Manual_Battle_Shortcut_Title,,Registrar comandos de atajo
@@ -6068,8 +6068,8 @@ $menu_Manual_Battle_Tifa_Title,,Características de Tifa
 $menu_Manual_Battle_Unguardable,,Ataques que no se pueden bloquear
 $menu_Manual_Battle_Unguardable_Text_00,,"Cuando un enemigo esté a punto de ejecutar un ataque que no se puede bloquear,<br>junto al nombre de la técnica aparecerá el icono <button=guard-break>: no se puede bloquear.<br><br>Esquiva con habilidad los ataques que no puedas bloquear moviéndote o evadiendo.<br>"
 $menu_Manual_Battle_UseItem_Text_00,,"En el comando de combate ""ITEM"" puedes usar<br>objetos como ""Poción"" o ""Granada"". Los objetos se compran en tiendas o se obtienen de cofres.<br><br>"
-$menu_Manual_Battle_UseItem_Text_01,,"<color=yellow>Objetos curativos</color><br>La ""Poción"", que recupera HP, y el ""Éter"", que recupera MP, son objetos imprescindibles en combate. No dejes que se te acaben y llévalos siempre encima.<br>"
-$menu_Manual_Battle_UseItem_Text_02,,"<color=yellow>Objetos ofensivos</color><br>Objetos como la ""Granada"" pueden atacar a varios enemigos a la vez. Son útiles cuando quieres ahorrar MP o no puedes usar magia.<br>"
+$menu_Manual_Battle_UseItem_Text_01,,"<color=yellow>Objetos curativos</color><br>La ""Poción"", que recupera HP, y el ""Éter"", que recupera PM, son objetos imprescindibles en combate. No dejes que se te acaben y llévalos siempre encima.<br>"
+$menu_Manual_Battle_UseItem_Text_02,,"<color=yellow>Objetos ofensivos</color><br>Objetos como la ""Granada"" pueden atacar a varios enemigos a la vez. Son útiles cuando quieres ahorrar PM o no puedes usar magia.<br>"
 $menu_Manual_Battle_UseItem_Title,,Usar objetos
 $menu_Manual_Equip_Accessory_Text_00,,"Los accesorios tienen efectos especiales distintos de los de las armas y las protecciones.<br>Hay accesorios que anulan el veneno y el sueño, accesorios que mantienen siempre el estado Locura<br>y accesorios especiales que permiten revivir una vez tras quedar fuera de combate.<br>"
 $menu_Manual_Equip_Accessory_Text_01,,<color=cyan>* Puedes cambiar el equipo de los aliados incluso cuando han abandonado el grupo.<br>　Cambia los accesorios según sea necesario.
@@ -6095,8 +6095,8 @@ $menu_Manual_Field_AreaMap_Text_00_plus,,"Con <button=map-menu> puedes consultar
 $menu_Manual_Field_AreaMap_Title,,Consultar el mapa
 $menu_Manual_Field_AutoAction_Text_00,,"Al acercarte al icono <button=auto-action>, se realizan acciones como ""Saltar"" o ""Pasar por un hueco"".<br>Si te pierdes, busca el icono <button=auto-action> a tu alrededor.<br>"
 $menu_Manual_Field_AutoAction_Title,,Acciones automáticas
-$menu_Manual_Field_BreakObject_Text_00,,"Las ""cajas de Shinra"", llenas de suministros, se pueden destruir con <button=square>.<br>Al destruirlas, a veces se encuentran objetos como ""Poción""<br>o ""fragmentos de mako"" que recuperan MP.<br>"
-$menu_Manual_Field_BreakObject_Text_00_plus,,"Las ""cajas de Shinra"", llenas de suministros, se pueden destruir con <button=attack>.<br>Al destruirlas, a veces se encuentran objetos como ""Poción""<br>o ""fragmentos de mako"" que recuperan MP.<br>"
+$menu_Manual_Field_BreakObject_Text_00,,"Las ""cajas de Shinra"", llenas de suministros, se pueden destruir con <button=square>.<br>Al destruirlas, a veces se encuentran objetos como ""Poción""<br>o ""fragmentos de mako"" que recuperan PM.<br>"
+$menu_Manual_Field_BreakObject_Text_00_plus,,"Las ""cajas de Shinra"", llenas de suministros, se pueden destruir con <button=attack>.<br>Al destruirlas, a veces se encuentran objetos como ""Poción""<br>o ""fragmentos de mako"" que recuperan PM.<br>"
 $menu_Manual_Field_BreakObject_Title,,Romper cajas de Shinra
 $menu_Manual_Field_BulletShot_Text_00,,"Cuando aparece la mira mientras controlas a Barret,<br>significa que hay un obstáculo destructible cerca.<br><br>Mira a tu alrededor; al encontrar el obstáculo, aparecerá una marca de objetivo.<br>Dispara con <button=square> y destruye el obstáculo para avanzar.<br><br><color=cyan>* No se puede destruir con armas de ataque cuerpo a cuerpo, así que cambia de equipo.</color><br><color=cyan>* Es una acción exclusiva del ""laboratorio subterráneo de la compañía Shinra"".</color><br>"
 $menu_Manual_Field_BulletShot_Text_00_plus,,"Cuando aparece la mira mientras controlas a Barret,<br>significa que hay un obstáculo destructible cerca.<br><br>Mira a tu alrededor; al encontrar el obstáculo, aparecerá una marca de objetivo.<br>Dispara con <button=attack> y destruye el obstáculo para avanzar.<br><br><color=cyan>* No se puede destruir con armas de ataque cuerpo a cuerpo, así que cambia de equipo.</color><br><color=cyan>* Es una acción exclusiva del ""laboratorio subterráneo de la compañía Shinra"".</color><br>"
@@ -6112,7 +6112,7 @@ $menu_Manual_Field_Destination_Text_02,,<color=yellow>Destino secundario</color>
 $menu_Manual_Field_Destination_Text_03,,"<color=yellow>Destino EX</color><br>Indica destinos opcionales, como tesoros ocultos o episodios."
 $menu_Manual_Field_Destination_Text_04,,<color=yellow>Destino de encargo</color><br>Indica el destino de un encargo.
 $menu_Manual_Field_Destination_Title,,Objetivos del mapa
-$menu_Manual_Field_HookShot_Text_00,,"Cuando quieras usar la pistola de gancho para saltar a un lugar elevado, busca primero las cuerdas del equipo de rescate.<br>Si aparece la mira, significa que hay cerca un lugar donde puedes enganchar la pistola de gancho.<br>Desde allí, mira a tu alrededor hacia arriba y busca un punto donde engancharla.<br><br><color=cyan>* Es una acción exclusiva del ""sector derrumbado de la placa"".</color><br>"
+$menu_Manual_Field_HookShot_Text_00,,"Cuando quieras usar la pistola de gancho para saltar a un lugar elevado, busca primero las cuerdas del equipo de rescate.<br>Si aparece la mira, significa que hay cerca un lugar donde puedes enganchar la pistola de gancho.<br>Desde allí, mira a tu alrededor hacia arriba y busca un punto donde engancharla.<br><br><color=cyan>* Es una acción exclusiva del ""sector derrumbado de la plataforma"".</color><br>"
 $menu_Manual_Field_HookShot_Title,,Uso de la pistola de gancho
 $menu_Manual_Field_Root_Title,,Exploración del escenario
 $menu_Manual_Field_Story_Text_00,,"Después de abrir el mapa con <button=touch>, pulsa <button=L2> para que aparezca el <color=orange>menú ""STORY""</color>.<br>Puedes consultar el progreso actual de la historia y repasar los acontecimientos pasados.<br>"
@@ -6163,7 +6163,7 @@ $menu_Manual_Other_BattleReport_Title,,Completa los informes de combate
 $menu_Manual_Other_ChapterSelect_Text_00,,"Al volver a jugar cada capítulo con <color=orange>""CHAPTER SELECT""</color>,<br>los datos de la historia y los encargos de ese capítulo se restablecen temporalmente<br>al estado que tenían al comenzar el capítulo.<br><br>Si avanzas hasta el final del capítulo, los datos de este se actualizan,<br>pero si eliges otro capítulo a mitad, volverán al estado original.<br><br><color=yellow>* Si quieres buscar ramificaciones de la historia o completar encargos,<br>　avanza hasta el final del capítulo antes de pasar a otro.</color><br>"
 $menu_Manual_Other_ChapterSelect_Text_01,,"<color=cyan>* Los informes de combate, los informes de enemigos y los objetos de colección,<br>　como los discos de música o los libros de mejora, no se restablecen.<br>　Una vez obtenidos, los datos se actualizan aunque pases a otro capítulo.</color><br><color=cyan>* Los atributos de los personajes, las mejoras de armas, el estado de crecimiento de las materias<br>　y los objetos normales tampoco se restablecen.</color><br>"
 $menu_Manual_Other_ChapterSelect_Title,,Avisos sobre la selección de capítulo
-$menu_Manual_Other_Colosseum_Text_00,,"En el coliseo del Mercado del Muro, el ""Coliseo de Don Corneo"",<br>día y noche se libran encarnizados combates.<br>Hay combates con combinaciones exclusivas del coliseo, como combates individuales o por parejas.<br>Si quieres probar un nuevo combate, baja al sótano y habla con el guardián.<br><br>Al ganar un combate obtienes diversas recompensas.<br>También hay objetos valiosos que solo se pueden conseguir en el coliseo.<br>Anímate a intentarlo.<br><br><color=orange>* En los combates del coliseo no se pueden usar objetos,<br>　pero los HP y los MP se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color><br>"
+$menu_Manual_Other_Colosseum_Text_00,,"En el coliseo del Mercado del Muro, el ""Coliseo de Don Corneo"",<br>día y noche se libran encarnizados combates.<br>Hay combates con combinaciones exclusivas del coliseo, como combates individuales o por parejas.<br>Si quieres probar un nuevo combate, baja al sótano y habla con el guardián.<br><br>Al ganar un combate obtienes diversas recompensas.<br>También hay objetos valiosos que solo se pueden conseguir en el coliseo.<br>Anímate a intentarlo.<br><br><color=orange>* En los combates del coliseo no se pueden usar objetos,<br>　pero los HP y los PM se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color><br>"
 $menu_Manual_Other_Colosseum_Title,,Coliseo de Don Corneo
 $menu_Manual_Other_EnemyReport_Text_00,,"Puedes consultar la información de los enemigos a los que te has enfrentado en <color=orange>Menú principal > ENEMY REPORT</color>.<br><br>Si usas la habilidad ""Analizar"" con un enemigo durante el combate, la información que se puede ver en <color=orange>""ENEMY REPORT""</color><br>será más detallada.<br><br>Así podrás conocer los puntos débiles del enemigo y pistas para derrotarlo, así que si te atascas,<br>consúltala.<br><br><color=cyan>* Durante el combate, puedes consultarla con <button=touch>.</color><br>"
 $menu_Manual_Other_EnemyReport_Text_00_plus,,"Puedes consultar la información de los enemigos a los que te has enfrentado en <color=orange>Menú principal > ENEMY REPORT</color>.<br><br>Si usas la habilidad ""Analizar"" con un enemigo durante el combate, la información que se puede ver en <color=orange>""ENEMY REPORT""</color><br>será más detallada.<br><br>Así podrás conocer los puntos débiles del enemigo y pistas para derrotarlo, así que si te atascas,<br>consúltala.<br><br><color=cyan>* Durante el combate, puedes consultarla con <button=enemy-intel>.</color><br>"
@@ -6177,7 +6177,7 @@ $menu_Manual_Other_PhotoMode_Text_00,,El modo foto es una función que detiene l
 $menu_Manual_Other_PhotoMode_Text_01,,"Puedes entrar en el modo foto en cualquier momento.<br>Primero pulsa <button=pause-menu> para pausar el juego o abrir el menú principal.<br><br>En ese estado, pulsa <button=square> para pasar al modo foto.<br><br>Mientras el modo foto está activo, los movimientos de los personajes y los efectos<br>y todas las demás acciones se detienen.<br><br>Puedes cambiar la posición y el ángulo de la cámara, la exposición (el brillo)<br>y el tono de color con filtros, entre otras cosas.<br>"
 $menu_Manual_Other_PhotoMode_Title,,Acerca del modo foto
 $menu_Manual_Other_Root_Title,,Contenidos adicionales
-$menu_Manual_Other_ShinraSimulator_Text_00,,"El ""simulador de combate de Shinra"" instalado en el edificio de Shinra<br>es un dispositivo desarrollado para el entrenamiento de los soldados.<br>Permite vivir combates similares a los reales en un espacio virtual.<br><br>Se obtienen recompensas especiales según la experiencia de combate y los resultados del entrenamiento.<br>Parece que también hay enemigos poderosos que solo aparecen en el simulador de combate.<br>Anímate a probarlo.<br><br><color=orange>* En el simulador de combate de Shinra no se pueden usar objetos,<br>　pero los HP y los MP se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color><br>"
+$menu_Manual_Other_ShinraSimulator_Text_00,,"El ""simulador de combate de Shinra"" instalado en el edificio de Shinra<br>es un dispositivo desarrollado para el entrenamiento de los soldados.<br>Permite vivir combates similares a los reales en un espacio virtual.<br><br>Se obtienen recompensas especiales según la experiencia de combate y los resultados del entrenamiento.<br>Parece que también hay enemigos poderosos que solo aparecen en el simulador de combate.<br>Anímate a probarlo.<br><br><color=orange>* En el simulador de combate de Shinra no se pueden usar objetos,<br>　pero los HP y los PM se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color><br>"
 $menu_Manual_Other_ShinraSimulator_Title,,Simulador Versus Shinra
 $menu_Manual_Other_SubQuest_Text_00,,"Cloud trabaja como ""hombre para todo"".<br>En Midgar vive gente con todo tipo de problemas cotidianos<br>y, al escuchar sus historias, surgen encargos, el trabajo de hombre para todo.<br><br>Con <button=touch> abre el mapa y pulsa <button=R2> para consultar en el menú <color=orange>""QUEST""</color> los trabajos que puedes aceptar.<br>"
 $menu_Manual_Other_SubQuest_Text_00_plus,,"Cloud trabaja como ""hombre para todo"".<br>En Midgar vive gente con todo tipo de problemas cotidianos<br>y, al escuchar sus historias, surgen encargos, el trabajo de hombre para todo.<br><br>Con <button=map-menu> abre el mapa y pulsa <button=R2> para consultar en el menú <color=orange>""QUEST""</color> los trabajos que puedes aceptar.<br>"
@@ -6257,7 +6257,7 @@ $menu_TutorialP_Btl_ElementChange,,"Habilidad de Yuffie: ""Ninjutsu elemental"""
 $menu_TutorialP_Btl_ElementChange_01,,"<color=caption-aqua>Ninjutsu elemental</color><br><br>Mientras el shuriken no está en tu mano, el ""ninjutsu"" de <button=attack><br>puede cambiar de elemento al usar la habilidad ""Ninjutsu elemental:<br>fuego, hielo, rayo o viento"".<br>Al seleccionar ""Ninjutsu elemental"",<br>puedes elegir el elemento con <button=horz>.<br><br>Usa bien ""Ninjutsu elemental"" para apuntar a las debilidades elementales<br>del enemigo.<br><br><color=cyan>* El ""ninjutsu"" es de elemento neutro al principio.</color><br>"
 $menu_TutorialP_Btl_Sonon,,Características de Sonon
 $menu_TutorialP_Btl_SononLink,,Modo de coordinación
-$menu_TutorialP_Btl_SononLink_01,,"<color=caption-aqua>Ataques sincronizados</color><br><br>Cuando Yuffie y Sonon actúan coordinadamente,<br>es más fácil hacer entrar en vulnerabilidad al enemigo.<br><br>Son especialmente eficaces cuando el enemigo pierde el equilibrio y entra en estado FATIGADO.<br><br><color=orange>Habilidades coordinadas</color><br>Si las barras de ATB de Yuffie y Sonon están llenas,<br>algunas habilidades se potencian y se convierten en técnicas coordinadas.<br><br>* Durante el modo de coordinación,<br>la barra de ATB de Sonon se llena más despacio.<br>* Puedes desactivar la coordinación con <button=prev-member>.<br>"
+$menu_TutorialP_Btl_SononLink_01,,"<color=caption-aqua>Ataques sincronizados</color><br><br>Cuando Yuffie y Sonon actúan coordinadamente,<br>es más fácil hacer entrar en vulnerabilidad al enemigo.<br><br>Son especialmente eficaces cuando el enemigo pierde el equilibrio y entra en estado HEAT.<br><br><color=orange>Habilidades coordinadas</color><br>Si las barras de ATB de Yuffie y Sonon están llenas,<br>algunas habilidades se potencian y se convierten en técnicas coordinadas.<br><br>* Durante el modo de coordinación,<br>la barra de ATB de Sonon se llena más despacio.<br>* Puedes desactivar la coordinación con <button=prev-member>.<br>"
 $menu_TutorialP_Btl_Sonon_01,,"<color=caption-aqua>Características de Sonon</color><br><br>Sonon no puede ser controlado directamente,<br>pero puedes darle órdenes con <button=next-member>.<br><br><color=orange>Coordinación con Yuffie</color><br>Con <button=prev-member>, Sonon entra en ""modo de coordinación""<br>y ataca al unísono con las acciones de Yuffie.<br><br>Prueba a activar el modo de coordinación con <button=prev-member>."
 $menu_TutorialP_Btl_UnblockableAtk,,Ataques que no se pueden bloquear
 $menu_TutorialP_Btl_UnblockableAtk_01,,"<color=caption-aqua>Ataques que no se pueden bloquear</color><br><br>Cuando un enemigo se dispone a usar un ataque que no se puede bloquear,<br>junto al nombre de la técnica aparece el icono <button=guard-break> de ataque no bloqueable.<br><br>Esquiva o aléjate para evitar estos ataques.<br><br>"
@@ -6332,7 +6332,7 @@ $menu_Tutorial_Btl_0030_01,,Bloqueo y esquiva
 $menu_Tutorial_Btl_0040_00,,"<color=caption-aqua>Fijar el objetivo</color><br><br>Si fijas un objetivo con <button=R3>,<br>te resultará más fácil apuntar a un enemigo concreto.<br><br><button=R3>: activar/desactivar fijación<br><button=RS> <button=horz>: cambiar de objetivo"
 $menu_Tutorial_Btl_0040_00_p,,"<color=caption-aqua>Fijar el objetivo</color><br><br>Si fijas un objetivo con <button=target-lock>,<br>te resultará más fácil apuntar a un enemigo concreto.<br><br><button=target-lock>: activar/desactivar fijación<br><button=RS> <button=horz>: cambiar de objetivo"
 $menu_Tutorial_Btl_0040_01,,Apuntar a un enemigo concreto
-$menu_Tutorial_Btl_0050_00,,"<color=caption-aqua>Cambio de modo</color><br><br>Al pulsar <button=triangle><br>se activa la habilidad personal del personaje.<br><br>Cloud puede usar el ""cambio de modo"".<br><br>Puede alternar entre el ""modo asalto"",<br>equilibrado en ataque y defensa,<br>y el ""modo bravo"", especializado en ataque.<br><br>Prueba a activarlo con <button=triangle>."
+$menu_Tutorial_Btl_0050_00,,"<color=caption-aqua>Cambio de modo</color><br><br>Al pulsar <button=triangle><br>se activa la habilidad personal del personaje.<br><br>Cloud puede usar el ""cambio de modo"".<br><br>Puede alternar entre el ""modo asalto"",<br>equilibrado en ataque y defensa,<br>y el ""modo braveza"", especializado en ataque.<br><br>Prueba a activarlo con <button=triangle>."
 $menu_Tutorial_Btl_0050_00_p,,"<color=caption-aqua>Cambio de modo</color><br><br>Al pulsar <button=unique-ability><br>se activa la habilidad personal del personaje.<br><br>Cloud puede usar el ""cambio de modo"".<br><br>Puede alternar entre el ""modo asalto"",<br>equilibrado en ataque y defensa,<br>y el ""modo bravo"", especializado en ataque.<br><br>Prueba a activarlo con <button=unique-ability>."
 $menu_Tutorial_Btl_0050_01,,Habilidad personal de Cloud
 $menu_Tutorial_Btl_0051_00,,"<color=caption-aqua>Modo bravo</color><br><br>En el modo bravo los desplazamientos son más lentos,<br>pero <button=square> se potencia y pasa a ser ""golpe fuerte"".<br><br>Además, si bloqueas un ataque cuerpo a cuerpo enemigo,<br>se activa un contraataque.<br><br>Sin embargo, no puedes bloquear ataques a distancia ni magia,<br>y al esquivar vuelves automáticamente al modo asalto.<br>Elige el momento adecuado para usarlo."
@@ -6358,7 +6358,7 @@ $menu_Tutorial_Btl_0100_00,,"<color=caption-aqua>HP y curación</color><br><br>C
 $menu_Tutorial_Btl_0100_01,,Recupera HP en apuros
 $menu_Tutorial_Btl_0110_00,,"<color=caption-aqua>Ataques de inmovilización</color><br><br>Algunos enemigos usan ""ataques de inmovilización""<br>que no se pueden bloquear.<br><br>Si un enemigo te inmoviliza y no puedes moverte,<br>cambia a otro compañero para hacerle frente."
 $menu_Tutorial_Btl_0110_01,,Cómo hacer frente a los agarres
-$menu_Tutorial_Btl_0120_00,,"<color=caption-aqua>Características de Tifa</color><br><br>Tifa es una luchadora experta en el combate cuerpo a cuerpo.<br>Aprovecha sus rápidos ataques consecutivos (combos).<br><br>Con <button=square> realiza ataques de artes marciales.<br><br>Si mantienes pulsado <button=square>,<br>puedes lanzar un golpe potente.<br><br>Al usar la habilidad ""Técnica secreta"",<br>su habilidad personal se potencia hasta tres niveles<br>y también aumenta el número de combos de ""Atacar""."
+$menu_Tutorial_Btl_0120_00,,"<color=caption-aqua>Características de Tifa</color><br><br>Tifa es una luchadora experta en el combate cuerpo a cuerpo.<br>Aprovecha sus rápidos ataques consecutivos (combos).<br><br>Con <button=square> realiza ataques de artes marciales.<br><br>Si mantienes pulsado <button=square>,<br>puedes lanzar un golpe potente.<br><br>Al usar la habilidad ""Liberación de técnica secreta"",<br>su habilidad personal se potencia hasta tres niveles<br>y también aumenta el número de combos de ""Atacar""."
 $menu_Tutorial_Btl_0120_00_p,,"<color=caption-aqua>Características de Tifa</color><br><br>Tifa es una luchadora experta en el combate cuerpo a cuerpo.<br>Aprovecha sus rápidos ataques consecutivos (combos).<br><br>Con <button=attack> realiza ataques de artes marciales.<br><br>Si mantienes pulsado <button=attack>,<br>puedes lanzar un golpe potente.<br><br>Al usar la habilidad ""Técnica secreta"",<br>su habilidad personal se potencia hasta tres niveles<br>y también aumenta el número de combos de ""Atacar""."
 $menu_Tutorial_Btl_0120_01,,Características de Tifa
 $menu_Tutorial_Btl_0121_00,,"<color=caption-aqua>Técnicas potenciadas por la Técnica secreta</color><br><br>Tifa, al pulsar <button=triangle>,<br>lanza una potente ""técnica secreta"".<br><br>Con la habilidad ""Técnica secreta"",<br>la técnica secreta se potencia hasta tres niveles:<br>""Golpe fuerte"" → ""Puñetazo explosivo"" → ""Ráfaga de palmas"".<br>Al usar una técnica, baja un nivel.<br><br>Si aciertas una técnica secreta a un enemigo vulnerable,<br>puedes aumentar el multiplicador de daño."
@@ -6377,7 +6377,7 @@ $menu_Tutorial_Btl_0141_01,,Características de las invocaciones
 $menu_Tutorial_Btl_0150_00,,"<color=caption-aqua>Modo CLÁSICO</color><br><br>Si pones la dificultad de combate en CLÁSICO,<br>el personaje que controlas también actúa automáticamente<br>y ataca y esquiva de forma adecuada.<br><br>Cuando se llene la barra de ATB,<br>podrás concentrarte solo en elegir acciones con <button=decide><br>y avanzar en el combate.<br><br>* Si realizas una acción, puedes controlar en cualquier momento.<br>La dificultad de combate es la misma que en FÁCIL."
 $menu_Tutorial_Btl_0150_00_p,,"<color=caption-aqua>Modo CLÁSICO</color><br><br>Si pones la dificultad de combate en CLÁSICO,<br>el personaje que controlas también actúa automáticamente<br>y ataca y esquiva de forma adecuada.<br><br>Cuando se llene la barra de ATB,<br>podrás concentrarte solo en elegir acciones con <button=command-menu><br>y avanzar en el combate.<br><br>* Si realizas una acción, puedes controlar en cualquier momento.<br>La dificultad de combate se puede elegir entre FÁCIL y NORMAL."
 $menu_Tutorial_Btl_0150_01,,Modo CLÁSICO
-$menu_Tutorial_Btl_0160_00,,"<color=caption-aqua>Cómo elegir el rango de magia</color><br><br>La materia ha crecido y ha subido<br>el rango de magia que puedes usar.<br><br>Por ejemplo, la magia de fuego<br>sube de potencia y de coste de MP así:<br>""Piro → Piro+ → Piro++"".<br><br>Cuando quieras usar magia de rango alto,<br>cambia con <button=horz> al seleccionar la acción.<br><br>La magia más potente consume más MP,<br>así que piensa cuándo usarla según la situación."
+$menu_Tutorial_Btl_0160_00,,"<color=caption-aqua>Cómo elegir el rango de magia</color><br><br>La materia ha crecido y ha subido<br>el rango de magia que puedes usar.<br><br>Por ejemplo, la magia de fuego<br>sube de potencia y de coste de PM así:<br>""Piro → Piro+ → Piro++"".<br><br>Cuando quieras usar magia de rango alto,<br>cambia con <button=horz> al seleccionar la acción.<br><br>La magia más potente consume más PM,<br>así que piensa cuándo usarla según la situación."
 $menu_Tutorial_Btl_0160_01,,Cómo elegir el rango de magia
 $menu_Tutorial_Fld_0010_00,,<color=caption-aqua>Menú principal y mapa</color><br><br>En el campo puedes consultar diversa información<br>desde el menú principal o el mapa.<br><br><button=options>: abre el menú principal.<br><br><button=touch>: consulta el objetivo actual y el mapa.
 $menu_Tutorial_Fld_0010_00_p,,<color=caption-aqua>Menú principal y mapa</color><br><br>En el campo puedes consultar diversa información<br>desde el menú principal o el mapa.<br><br><button=pause-menu>: abre el menú principal.<br><br><button=map-menu>: consulta el objetivo actual y el mapa.
@@ -6393,12 +6393,12 @@ $menu_Tutorial_Fld_0030_01,,Movimientos especiales
 $menu_Tutorial_Fld_0040_00,,"<color=caption-aqua>Examinar y hablar</color><br><br>Con <button=triangle> puedes abrir cofres<br>y hablar con la gente.<br><br>Cuando aparezca ""HOLD"",<br>reaccionarás manteniendo pulsado el botón."
 $menu_Tutorial_Fld_0040_00_p,,"<color=caption-aqua>Examinar y hablar</color><br><br>Con <button=field-action> puedes abrir cofres<br>y hablar con la gente.<br><br>Cuando aparezca ""HOLD"",<br>reaccionarás manteniendo pulsado el botón."
 $menu_Tutorial_Fld_0040_01,,Examinar cofres
-$menu_Tutorial_Fld_0050_00,,"<color=caption-aqua>Cajas de Shinra</color><br><br>Cuando encuentres una ""caja de Shinra"",<br>destrúyela blandiendo la espada con <button=square>.<br><br>Dentro de las cajas puedes encontrar objetos como ""pociones""<br>o ""fragmentos de mako"", que recuperan MP (puntos de magia).<br>"
-$menu_Tutorial_Fld_0050_00_p,,"<color=caption-aqua>Cajas de Shinra</color><br><br>Cuando encuentres una ""caja de Shinra"",<br>destrúyela blandiendo la espada con <button=attack>.<br><br>Dentro de las cajas puedes encontrar objetos como ""pociones""<br>o ""fragmentos de mako"", que recuperan MP (puntos de magia).<br>"
+$menu_Tutorial_Fld_0050_00,,"<color=caption-aqua>Cajas de Shinra</color><br><br>Cuando encuentres una ""caja de Shinra"",<br>destrúyela blandiendo la espada con <button=square>.<br><br>Dentro de las cajas puedes encontrar objetos como ""pociones""<br>o ""fragmentos de mako"", que recuperan PM (puntos de magia).<br>"
+$menu_Tutorial_Fld_0050_00_p,,"<color=caption-aqua>Cajas de Shinra</color><br><br>Cuando encuentres una ""caja de Shinra"",<br>destrúyela blandiendo la espada con <button=attack>.<br><br>Dentro de las cajas puedes encontrar objetos como ""pociones""<br>o ""fragmentos de mako"", que recuperan PM (puntos de magia).<br>"
 $menu_Tutorial_Fld_0050_01,,Objetos destructibles en el campo
 $menu_Tutorial_Fld_0080_00,,"<color=caption-aqua>Cambio de equipo al separarse del grupo</color><br><br>El equipo de los compañeros<br>también se puede cambiar cuando se separan del grupo.<br><br>Según la situación, cambia las materias y accesorios necesarios.<br>"
 $menu_Tutorial_Fld_0080_01,,Equipo de los compañeros separados
-$menu_Tutorial_Fld_0110_00,,"<color=caption-aqua>Recupera HP y MP en los puntos de descanso</color><br><br>Al descansar en un ""punto de descanso"", como un banco junto a una máquina expendedora<br>o la cama de tu habitación, puedes recuperar todos los HP y MP.<br>"
+$menu_Tutorial_Fld_0110_00,,"<color=caption-aqua>Recupera HP y PM en los puntos de descanso</color><br><br>Al descansar en un ""punto de descanso"", como un banco junto a una máquina expendedora<br>o la cama de tu habitación, puedes recuperar todos los HP y PM.<br>"
 $menu_Tutorial_Fld_0110_01,,Puntos de descanso
 $menu_Tutorial_Fld_0120_00,,"<color=caption-aqua>Trabajos de hombre para todo: encargos</color><br><br>Han comenzado los trabajos de hombre para todo, los ""encargos"".<br><br>Con <button=touch> abre el mapa y pulsa <button=R2> para consultar en el menú ""QUEST""<br>los trabajos que puedes aceptar ahora.<br><br>Los encargos se pueden realizar en paralelo.<br>Acepta muchos trabajos<br>y mejora la reputación de hombre para todo."
 $menu_Tutorial_Fld_0120_00_p,,"<color=caption-aqua>Trabajos de hombre para todo: encargos</color><br><br>Han comenzado los trabajos de hombre para todo, los ""encargos"".<br><br>Con <button=map-menu> abre el mapa y pulsa <button=R2> para consultar en el menú ""QUEST""<br>los trabajos que puedes aceptar ahora.<br><br>Los encargos se pueden realizar en paralelo.<br>Acepta muchos trabajos<br>y mejora la reputación de hombre para todo."
@@ -6471,7 +6471,7 @@ $menu_Tutorial_Fld_0255_p1_00,,"<color=caption-aqua>【Cajas azules】</color><b
 $menu_Tutorial_Fld_0255_p1_01,,Rompecajas: cajas azules
 $menu_Tutorial_Fld_0255_p2_00,,"<color=caption-aqua>Caja roja</color><br><br>Si rompes una caja roja, aumenta el tiempo restante.<br>Cuando encuentres una, destrúyela sin dudar."
 $menu_Tutorial_Fld_0255_p2_01,,Rompecajas: cajas rojas
-$menu_Tutorial_Fld_0260_00,,"<color=caption-aqua>【Coliseo de Don Corneo】</color><br><br>En el Coliseo de Don Corneo<br>se libran encarnizados combates día y noche.<br><br>Si quieres probar un nuevo combate,<br>baja al sótano y habla con el guardián.<br><br><color=orange>* En los combates del coliseo no se pueden usar objetos,<br>　pero los HP y los MP<br>se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color>"
+$menu_Tutorial_Fld_0260_00,,"<color=caption-aqua>【Coliseo de Don Corneo】</color><br><br>En el Coliseo de Don Corneo<br>se libran encarnizados combates día y noche.<br><br>Si quieres probar un nuevo combate,<br>baja al sótano y habla con el guardián.<br><br><color=orange>* En los combates del coliseo no se pueden usar objetos,<br>　pero los HP y los PM<br>se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color>"
 $menu_Tutorial_Fld_0260_01,,Coliseo de Don Corneo
 $menu_Tutorial_Fld_0270_00,,"<color=caption-aqua>【El secreto de Chadley】</color><br><br>Si colaboras en la recopilación de datos de los informes de combate,<br>avanzará el desarrollo de materias de Chadley<br>y podrás comprar materias de nuevos tipos.<br><br>Si completas muchos informes de combate,<br>quizá te encargue un informe especial."
 $menu_Tutorial_Fld_0270_01,,El secreto de Chadley
@@ -6481,7 +6481,7 @@ $menu_Tutorial_Fld_0271_00,,"<color=caption-aqua>【Combates contra invocaciones
 $menu_Tutorial_Fld_0271_01,,Combates contra invocaciones
 $menu_Tutorial_Fld_0280_00,,"<color=caption-aqua>【Batalla final】</color><br><br>Si cruzas la ""barrera"" que forman los Ecos,<br>no hay forma de saber qué ocurrirá después.<br><br>Si vuelves por la autopista, podrás usar la máquina expendedora.<br><br>Antes de cruzar la barrera, prepara bien el equipo<br>y las materias de todos los miembros del grupo."
 $menu_Tutorial_Fld_0280_01,,La singularidad del destino
-$menu_Tutorial_Fld_0290_00,,"<color=caption-aqua>【Hombre para todo: el último trabajo】</color><br><br>Tras la caída de la placa, hay personas en apuros<br>por todos los rincones del suburbio.<br><br>Una vez que entres en el edificio de Shinra,<br>ya no podrás hacer trabajos de hombre para todo.<br><br>Mientras buscas la forma de entrar en el edificio de Shinra,<br>ayuda al mayor número de personas posible.<br>"
+$menu_Tutorial_Fld_0290_00,,"<color=caption-aqua>【Hombre para todo: el último trabajo】</color><br><br>Tras la caída de la plataforma, hay personas en apuros<br>por todos los rincones del suburbio.<br><br>Una vez que entres en el edificio de Shinra,<br>ya no podrás hacer trabajos de hombre para todo.<br><br>Mientras buscas la forma de entrar en el edificio de Shinra,<br>ayuda al mayor número de personas posible.<br>"
 $menu_Tutorial_Fld_0290_01,,Hombre para todo: el último trabajo
 $menu_Tutorial_Fld_0300_00,,"<color=caption-aqua>【Viaje rápido en carruaje chocobo】</color><br><br>Ya puedes usar el carruaje chocobo.<br><br>Si subes al carruaje chocobo, podrás desplazarte<br>rápidamente a tu destino.<br><br>Si encuentras chocobos en el encargo ""Busca a los chocobos"",<br>aumentarán los destinos<br>del carruaje chocobo.<br><br>Para usar el carruaje chocobo,<br>consulta el horario de la parada de chocobos<br>o habla con el personal."
 $menu_Tutorial_Fld_0300_01,,Viaje rápido en carruaje chocobo
@@ -6491,7 +6491,7 @@ $menu_Tutorial_Fld_0320_00,,"<color=caption-aqua>【Aprender habilidades de arma
 $menu_Tutorial_Fld_0320_01,,Aprendizaje de habilidades del arma
 $menu_Tutorial_Fld_0330_00,,"<color=caption-aqua>【Técnicas de límite de nivel 2】</color><br><br>Al obtener el ""Libro de secretos supremos"",<br>has aprendido las ""técnicas de límite de nivel 2"".<br><br>En <color=orange>""BATTLE SETTINGS""</color>, dentro de ""Técnicas de límite"",<br>puedes elegir la técnica que usarás en combate.<br><br>Las técnicas de límite de nivel 2 son poderosas,<br>pero también aumentan la cantidad necesaria para llenar la barra de Límite.<br>Elige la técnica de límite<br>que mejor se adapte a tu estilo de juego."
 $menu_Tutorial_Fld_0330_01,,Técnicas de límite de nivel 2
-$menu_Tutorial_Fld_0340_00,,"<color=caption-aqua>【Simulador Versus Shinra】</color><br><br>Se ha desbloqueado nuevo contenido<br>en el simulador Versus Shinra.<br><br>Hay recompensas que solo se pueden obtener aquí,<br>así que anímate a probarlo.<br><br><color=orange>* En el simulador Versus Shinra no se pueden usar objetos,<br>　pero los HP y los MP<br>se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color>"
+$menu_Tutorial_Fld_0340_00,,"<color=caption-aqua>【Simulador Versus Shinra】</color><br><br>Se ha desbloqueado nuevo contenido<br>en el simulador Versus Shinra.<br><br>Hay recompensas que solo se pueden obtener aquí,<br>así que anímate a probarlo.<br><br><color=orange>* En el simulador Versus Shinra no se pueden usar objetos,<br>　pero los HP y los PM<br>se recuperan un poco tras cada combate.</color><br><color=orange>* No se pueden robar objetos con ""Robar"".</color>"
 $menu_Tutorial_Fld_0340_01,,Simulador de combate Shinra
 $menu_Tutorial_Fld_0350_00,,"<color=caption-aqua>【Salto de Red XIII】</color><br><br>Los lugares de la pared donde aparece el icono <button=auto-action-red><br>son puntos por los que Red XIII puede saltar.<br><br>Si hay un activador de cápsula en un lugar lejano,<br>pídele a Red XIII que te ayude con <button=triangle>."
 $menu_Tutorial_Fld_0350_00_p,,"<color=caption-aqua>【Salto de Red XIII】</color><br><br>Los lugares de la pared donde aparece el icono <button=auto-action-red><br>son puntos por los que Red XIII puede saltar.<br><br>Si hay un activador de cápsula en un lugar lejano,<br>pídele a Red XIII que te ayude con <button=field-action>."
@@ -6964,7 +6964,7 @@ $menu_WeaponUpgrade_skill_BLIZZARD_UP,,Daño por Frío +<count=0>%
 $menu_WeaponUpgrade_skill_BRAVEMODE_UP,,Daño del ataque fuerte +<count=0>%
 $menu_WeaponUpgrade_skill_BUFF_UP,,
 $menu_WeaponUpgrade_skill_BURST_DRAIN,,Drenaje de vulnerabilidad
-$menu_WeaponUpgrade_skill_COUNTER_UP,,Daño de contraataque en modo bravo +<count=0>%
+$menu_WeaponUpgrade_skill_COUNTER_UP,,Daño de contraataque en modo braveza +<count=0>%
 $menu_WeaponUpgrade_skill_CRI_DMG,,Daño de críticos +<count=0>%
 $menu_WeaponUpgrade_skill_CRI_UP,,Índice de críticos +<count=0>%
 $menu_WeaponUpgrade_skill_DAMAGE_UP,,
@@ -7116,7 +7116,7 @@ $menu_commandmenu_0001_0004,,
 $menu_commandmenu_0001_0005,,Atacar
 $menu_commandmenu_0001_0006,,
 $menu_commandmenu_0001_0007,,
-$menu_commandmenu_0001_0008,,Ataque potente
+$menu_commandmenu_0001_0008,,Ataque fuerte
 $menu_commandmenu_0001_0009,,Invocaciones
 $menu_commandmenu_0001_0010,,Habilidad de invocación
 $menu_commandmenu_0001_0011,,No se encuentra ningún objetivo.
@@ -7185,7 +7185,7 @@ $menu_condor_0018_0002,,<button=decide> Desplegar
 $menu_condor_0018_0003,,<button=decide> Usar
 $menu_condor_0018_0004,,<button=L2> Seleccionar tablero
 $menu_condor_0018_0005,,<button=R1> Empezar partida
-$menu_condor_0018_0006,,<button=options> Restablecer formación
+$menu_condor_0018_0006,,<button=options> Formación predeterminada
 $menu_condor_0018_0007,,Siguiente
 $menu_condor_0018_0008,,Hechizos
 $menu_condor_0019_0000,,ATB inicial
@@ -7584,7 +7584,7 @@ $menu_options_0002_0028,,No mostrar
 $menu_options_0002_0029,,
 $menu_options_0002_0030,,
 $menu_options_0002_0031,,Guía de combate
-$menu_options_0002_0032,,Inmunidad
+$menu_options_0002_0032,,Desactivado
 $menu_options_0002_0033,,Activada
 $menu_options_0003_0000,,Sensibilidad de la cámara
 $menu_options_0003_0001,,Rotación horizontal
@@ -7604,7 +7604,7 @@ $menu_options_0003_0014,,Fijación de objetivo
 $menu_options_0003_0015,,Cambio de objetivo
 $menu_options_0003_0016,,Objetivo durante los combos
 $menu_options_0003_0017,,Vibración de pantalla
-$menu_options_0003_0018,,Inmunidad
+$menu_options_0003_0018,,Desactivado
 $menu_options_0003_0019,,Activada
 $menu_options_0003_0020,,Stick derecho
 $menu_options_0003_0020_p,,Mover cámara: <button=RS>
@@ -7793,7 +7793,7 @@ $menu_options_keyboard_action_0052,,Mostrar menú de atajos
 $menu_options_keyboard_action_0053,,Disparo shinobi (solo INTERmission)
 $menu_options_keyboard_action_0054,,Desplazar: arriba/Ampliar mapa
 $menu_options_keyboard_action_0055,,Desplazar: abajo/Reducir mapa
-$menu_options_keyboard_action_0056,,Mostrar estado
+$menu_options_keyboard_action_0056,,Mostrar/ocultar estado
 $menu_options_keyboard_cannot_change,,"No se puede cambiar el ajuste ""<Object=1>"" de ""<Object=0>""."
 $menu_options_keyboard_cannot_use,,No se puede asignar la tecla o el botón seleccionado.
 $menu_options_keyboard_caution_dup,,"<Object=0> también se usa para <Object=1>.<br>Si lo asignas a ""<Object=2>"",<br>es posible que no funcione<br>correctamente."
@@ -8010,7 +8010,7 @@ $menu_shop_0010_0001,,Precio de venta
 $menu_shop_0010_0002,,Objetos
 $menu_shop_0010_0003,,Tienes
 $menu_shop_0010_0004,,Total
-$menu_shop_0010_0005,,Guil
+$menu_shop_0010_0005,,Guiles
 $menu_shop_0010_0006,,Medalla de moguri
 $menu_shop_0010_0007,,Monedas
 $menu_shop_0010_0008,,Invocaciones
@@ -8218,7 +8218,7 @@ $minigame_darts_sys_yes,,Sí
 $minigame_darts_triple,,TRIPLE
 $minigame_kensui_challenge_hard,,¡Ya puedes intentar el nivel avanzado!
 $minigame_kensui_challenge_normal,,¡Ya puedes intentar el nivel intermedio!
-$minigame_kensui_rewardlog_easy,,¡Has ganado el combate de flexiones: principiante!
+$minigame_kensui_rewardlog_easy,,¡Has ganado el combate de dominadas: principiante!
 $minigame_kensui_rewardlog_hard,,¡Has ganado el combate de flexiones: avanzado!
 $minigame_kensuit_rewardlog_normal,,¡Has ganado el combate de flexiones: intermedio!
 $minigame_lever_left_lever,,Palanca izquierda
@@ -8311,7 +8311,7 @@ $navi010_name_part007_010,,Pasarela intermedia central
 $navi010_name_part007_100,,Pasarela intermedia frontal
 $navi010_name_part008_010,,Pasarela inferior izquierda
 $navi010_name_part009_010,,Pasarela principal del núcleo
-$navi020_name_layer000,,Interior del mamparo de la placa
+$navi020_name_layer000,,Interior del mamparo de la plataforma
 $navi020_name_layer001,,Distrito central del sector 8
 $navi020_name_layer002,,Último tren al suburbio del sector 7
 $navi020_name_location,,Sector 8
@@ -8360,13 +8360,13 @@ $navi040_name_part000_010,,Túnel de emergencia
 $navi040_name_part001_010,,Túnel elevado
 $navi040_name_part001_020,,Zona residencial de empleados
 $navi040_name_part001_030,,Anexo S7-6
-$navi040_name_part001_040,,Pasarela de conexión de la placa
-$navi040_name_part001_050,,Borde de la placa
+$navi040_name_part001_040,,Pasarela de conexión de la plataforma
+$navi040_name_part001_050,,Borde de la plataforma
 $navi050_name_layer000,,Tren especial al sector 4
 $navi050_name_layer001,,Sección C
 $navi050_name_layer002,,Sección D
 $navi050_name_layer003,,Sección E
-$navi050_name_layer004,,Túnel de servicio de la placa
+$navi050_name_layer004,,Túnel de servicio de la plataforma
 $navi050_name_location,,Túnel en espiral
 $navi050_name_part000_010,,Vagón de pasajeros
 $navi050_name_part001_010,,Punto de control C1
@@ -8378,18 +8378,18 @@ $navi050_name_part003_020,,Punto de control E1
 $navi050_name_part003_030,,Punto de control E3
 $navi050_name_part003_040,,Antigua zona de cocheras
 $navi050_name_part004_010,,Zona de carga y descarga
-$navi060_name_Layer000,,Planta superior de la placa
+$navi060_name_Layer000,,Planta superior de la plataforma
 $navi060_name_Layer000_010,,Ascensor de carga de la sección F
 $navi060_name_Layer000_020,,Generador de luz 1 de la sección F
 $navi060_name_Layer000_030,,Sala de control de la sección F
 $navi060_name_Layer000_040,,Túnel de servicio de la sección G
-$navi060_name_Layer000_050,,Andamios de la ventilación de la placa
-$navi060_name_Layer000_060,,Sala de control de la ventilación de la placa
-$navi060_name_Layer000_070,,Interior de la ventilación de la placa
+$navi060_name_Layer000_050,,Andamios de la ventilación de la plataforma
+$navi060_name_Layer000_060,,Sala de control de la ventilación de la plataforma
+$navi060_name_Layer000_070,,Interior de la ventilación de la plataforma
 $navi060_name_Layer000_080,,Sección H: zona de iluminación 1
 $navi060_name_Layer000_090,,Sección H: zona de iluminación 2
 $navi060_name_Layer000_100,,Generador de luz 3 de la sección H
-$navi060_name_Layer001,,Planta intermedia de la placa
+$navi060_name_Layer001,,Planta intermedia de la plataforma
 $navi060_name_Layer001_010,,Túnel de servicio de la sección F
 $navi060_name_Layer001_020,,Túnel de servicio de la sección G
 $navi060_name_Layer001_030,,Túnel de servicio de la sección H
@@ -8397,12 +8397,12 @@ $navi060_name_Layer001_040,,Sección H: zona de iluminación 1
 $navi060_name_Layer001_050,,Sección H: zona de iluminación 2
 $navi060_name_Layer001_060,,Sección H: zona de iluminación 3
 $navi060_name_Layer001_070,,Túnel de servicio de la sección H
-$navi060_name_Layer002,,Planta inferior de la placa
+$navi060_name_Layer002,,Planta inferior de la plataforma
 $navi060_name_Layer002_010,,Túnel de servicio de la sección G
 $navi060_name_Layer002_020,,Túnel de servicio de la sección H
-$navi060_name_Layer003,,Interior del mamparo de la placa
+$navi060_name_Layer003,,Interior del mamparo de la plataforma
 $navi060_name_Layer003_010,,Pasarela de conexión de la planta inferior
-$navi060_name_location,,Interior de la placa del sector 4
+$navi060_name_location,,Interior de la plataforma del sector 4
 $navi070_name_layer001,,Reactor de mako n.º 5 (S1)
 $navi070_name_layer002,,Reactor de mako n.º 5 (S2)
 $navi070_name_layer003,,Reactor de mako n.º 5 (S3)
@@ -8412,7 +8412,7 @@ $navi070_name_layer006,,Reactor de mako n.º 5 (S6)
 $navi070_name_layer007,,Reactor de mako n.º 5 (S7)
 $navi070_name_layer008,,Reactor de mako n.º 5 (S8)
 $navi070_name_layer009,,Puerta principal del reactor n.º 5
-$navi070_name_location,,Reactor mako n.º 5
+$navi070_name_location,,Reactor de mako n.º 5
 $navi070_name_part001_010,,Corredor exterior
 $navi070_name_part001_020,,Pasarela de servicio
 $navi070_name_part002_020,,Pasarela de servicio
@@ -8472,7 +8472,7 @@ $navi080_name_part004_010,,Desván de la iglesia
 $navi080_name_part005_010,,Casa de Aeris (P1)
 $navi080_name_part006_010,,Balcón
 $navi080_name_part007_010,,Camino entre los sectores 5 y 6 (junto al sector 5)
-$navi080_name_part007_020,,Antiguo túnel de reparación de la placa
+$navi080_name_part007_020,,Antiguo túnel de reparación de la plataforma
 $navi080_name_part007_030,,Túnel derrumbado de la carretera hundida
 $navi080_name_part007_040,,Cementerio de maquinaria de la carretera hundida
 $navi080_name_part007_050,,Zona del gran hundimiento
@@ -8552,7 +8552,7 @@ $navi120_name_layer04,,Laboratorio subterráneo (S3)
 $navi120_name_layer05,,Laboratorio subterráneo (S4)
 $navi120_name_layer06,,Laboratorio subterráneo (S5)
 $navi120_name_layer07,,Laboratorio subterráneo (S6)
-$navi120_name_location,,Zona de derrumbe de la placa del sector 7
+$navi120_name_location,,Zona de derrumbe de la plataforma del sector 7
 $navi120_name_part000_010,,Instalación eléctrica subterránea
 $navi120_name_part000_020,,Instalación eléctrica subterránea: zona restringida
 $navi120_name_part001_010,,Acceso a la superficie
@@ -8587,14 +8587,14 @@ $navi130_name_layer013,,155 m sobre el suelo
 $navi130_name_layer014,,160 m sobre el suelo
 $navi130_name_layer015,,190 m sobre el suelo
 $navi130_name_layer016,,220 m sobre el suelo
-$navi130_name_location,,Sección de la placa del sector 7
+$navi130_name_location,,Sección de la plataforma del sector 7
 $navi130_name_part000_010,,Distrito urbano del sector 7
 $navi130_name_part000_020,,Torre de destilación 7-1 (PB)
 $navi130_name_part001_010,,Torre de destilación 7-2 (P1)
 $navi130_name_part002_010,,Torre de destilación 7-2 (P2)
 $navi130_name_part002_020,,Torre de destilación 7-1 (P2)
 $navi130_name_part003_010,,Torre de destilación 7-2 (P3)
-$navi130_name_part003_020,,Restos derrumbados del conducto común de la placa
+$navi130_name_part003_020,,Restos derrumbados del conducto común de la plataforma
 $navi130_name_part003_030,,Torre central (PB)
 $navi130_name_part004_010,,Edificio 7 de Industrias Químicas Shinra
 $navi130_name_part004_020,,Túnel 7 de la circunvalación de Midgar
@@ -8622,7 +8622,7 @@ $navi140_name_Layer004,,P3: ascensores
 $navi140_name_Layer005,,Vía de evacuación
 $navi140_name_Layer006,,P10: Administración general
 $navi140_name_Layer007,,P20: Ciencia y desarrollo
-$navi140_name_Layer008,,P59: Skyfloor
+$navi140_name_Layer008,,P59: Mirador
 $navi140_name_Layer009,,P60: Memorial Floor
 $navi140_name_Layer010,,P61: Visual Floor
 $navi140_name_Layer011,,P62: Library Floor (nivel inferior)
@@ -8989,7 +8989,7 @@ $status_icon_name_020,,Locura
 $status_icon_name_021,,Furia
 $status_icon_name_022,,Melancolía
 $status_icon_name_023,,Físico
-$status_icon_name_024,,Magia
+$status_icon_name_024,,Mágico
 $status_icon_name_025,,Físico y mágico
 $status_icon_name_026,,Habilidad bloqueable con Mudez
 $status_icon_name_027,,Subespecie
@@ -8999,7 +8999,7 @@ $status_icon_name_030,,Daño proporcional
 $stf102_SLU7P_Chapter13_End,,Fin del capítulo 13
 $stf102_SLU7P_Chapter13_End_d,,Fin del capítulo 13
 $stf102_SLU7P_Chapter13_Parent,,Capítulo 12: combate a muerte de Avalancha
-$stf102_SLU7P_Chapter13_Parent_d,,"Los disparos resuenan en el pilar del sector 7.<br>Sin saber que Shinra les ha tendido una trampa,<br>Avalancha libra una batalla desesperada por sus convicciones y sus vidas.<br>Para evitar el derrumbe de la placa y proteger a sus compañeros y a la gente del suburbio,<br>Cloud y los demás se dirigen al pilar."
+$stf102_SLU7P_Chapter13_Parent_d,,"Los disparos resuenan en el pilar del sector 7.<br>Sin saber que Shinra les ha tendido una trampa,<br>Avalancha libra una batalla desesperada por sus convicciones y sus vidas.<br>Para evitar el derrumbe de la plataforma y proteger a sus compañeros y a la gente del suburbio,<br>Cloud y los demás se dirigen al pilar."
 $stf102_SLU7P_Chapter13_Step010,,Corre al pilar
 $stf102_SLU7P_Chapter13_Step010_010_d,,Sigue el rastro de los extraños monstruos y corre al pilar.
 $stf102_SLU7P_Chapter13_Step010_990_d,,"Aun hostigados por los extraños monstruos,<br>el grupo logra finalmente llegar al pilar.<br>Cloud deja a Wedge, herido, al cuidado de Aeris y los demás<br>y sube solo por el pilar."
@@ -9027,7 +9027,7 @@ $stf102_SLU7P_Chapter13_Step050_990_d,,"Cloud y los demás suben por el pilar pa
 $stf102_SLU7P_Chapter13_Step050_d,,Esquiva los disparos del helicóptero y reúnete con Avalancha en los pisos superiores.
 $stf102_SLU7P_Chapter13_Step060,,Batalla final
 $stf102_SLU7P_Chapter13_Step060_010_d,,Busca una forma de escapar.
-$stf102_SLU7P_Chapter13_Step060_990_d,,"El plan para evitar la caída de la placa fracasa.<br>El sector 7 se derrumba.<br>Consumidos por la rabia y el arrepentimiento,<br>se aferran al único cable que encuentran y a los brazos de sus compañeros,<br>y todos descienden a la superficie."
+$stf102_SLU7P_Chapter13_Step060_990_d,,"El plan para evitar la caída de la plataforma fracasa.<br>El sector 7 se derrumba.<br>Consumidos por la rabia y el arrepentimiento,<br>se aferran al único cable que encuentran y a los brazos de sus compañeros,<br>y todos descienden a la superficie."
 $stf102_SLU7P_Chapter13_Step060_d,,Corre en ayuda de Barret.
 $str010_MAKO1_Chapter01_End,,Reactor de mako n.º 1 superado
 $str010_MAKO1_Chapter01_End_d,,
@@ -9108,7 +9108,7 @@ $str020_TOWN8_Chapter02_Step080,,El último tren
 $str020_TOWN8_Chapter02_Step080_990_d,,"Los pasajeros acumulan descontento por los daños del atentado contra el reactor.<br>Con Avalancha a bordo, cada uno con sus sentimientos encontrados,<br>el último tren se dirige al suburbio del sector 7."
 $str020_TOWN8_Chapter02_Step080_d,,Reúnete con Barret y los demás en el vagón delantero.
 $str030_SLUM7_Chapter03_Parent,,Capítulo 3: El Séptimo Cielo
-$str030_SLUM7_Chapter03_Parent_d,,"Tras completar el atentado, Cloud y los demás llegan a la estación bajo la placa.<br>Allí, a la sombra de la placa, se extiende una ciudad de chatarra<br>a la que no llega la luz: el suburbio del sector 7, base de Avalancha."
+$str030_SLUM7_Chapter03_Parent_d,,"Tras completar el atentado, Cloud y los demás llegan a la estación bajo la plataforma.<br>Allí, a la sombra de la plataforma, se extiende una ciudad de chatarra<br>a la que no llega la luz: el suburbio del sector 7, base de Avalancha."
 $str030_SLUM7_Chapter03_Step010,,Regreso a la base
 $str030_SLUM7_Chapter03_Step010_010_d,,Ve a El Séptimo Cielo y recibe tu recompensa.
 $str030_SLUM7_Chapter03_Step010_030_d,,Acompaña a Tifa al apartamento.
@@ -9242,7 +9242,7 @@ $str040_TOWN7_Chap04_GetCard_Step01_d,,Entra en casa de Jessie por la puerta tra
 $str040_TOWN7_Chap04_GetCard_Step02_d,,Sal de la casa mientras Jessie y los demás distraen a la familia.
 $str040_TOWN7_Chap04_GetCard_d,,Espera detrás de la casa de Jessie.
 $str040_TOWN7_Chap04_Parent,,Capítulo 4: Carrera a medianoche
-$str040_TOWN7_Chap04_Parent_d,,"A petición de Jessie,<br>Cloud la acompaña al sector 7, en la placa.<br>Cuando llegan a la estación donde habían quedado,<br>Biggs y Wedge los están esperando.<br>Comienza la ""operación secreta"" de Cloud con los tres amigos de la infancia."
+$str040_TOWN7_Chap04_Parent_d,,"A petición de Jessie,<br>Cloud la acompaña al sector 7, en la plataforma.<br>Cuando llegan a la estación donde habían quedado,<br>Biggs y Wedge los están esperando.<br>Comienza la ""operación secreta"" de Cloud con los tres amigos de la infancia."
 $str040_TOWN7_Chap04_RunAway,,Volvamos al suburbio
 $str040_TOWN7_Chap04_RunAway_Done_d,,"Gracias a la información de Jessie, el grupo consigue paracaídas para escapar.<br>Con la satisfacción del deber cumplido, descienden al suburbio del sector 7."
 $str040_TOWN7_Chap04_RunAway_Step01_d,,Dirígete al punto de escape.
@@ -9290,7 +9290,7 @@ $str050_TNNL4_Chapter05_Step060_990_d,,"Siguiendo las marcas, el grupo llega fre
 $str050_TNNL4_Chapter05_Step070_010_d,,Dirígete al pasadizo oculto de las cocheras.
 $str050_TNNL4_Chapter05_Step070_990_d,,"Destruyen el enorme arma de vigilancia que aguardaba en las cocheras.<br>Por fin, avanzan hacia el pasadizo oculto."
 $str050_TNNL4_Chapter05_Step080_010_d,,Avanza por el pasadizo oculto.
-$str050_TNNL4_Chapter05_Step080_990_d,,El grupo burla los obstáculos de Shinra y abandona el túnel en espiral.<br>Avanza por el interior de la placa hacia la ruta de infiltración del reactor de mako n.º 5.
+$str050_TNNL4_Chapter05_Step080_990_d,,El grupo burla los obstáculos de Shinra y abandona el túnel en espiral.<br>Avanza por el interior de la plataforma hacia la ruta de infiltración del reactor de mako n.º 5.
 $str060_PLAT4_Chapter06_Mate_01,,Más allá del pasillo derrumbado
 $str060_PLAT4_Chapter06_Mate_011_d,,Rodean el pasillo derrumbado<br>y consiguen la materia de la sección H-07.
 $str060_PLAT4_Chapter06_Mate_012_d,,"Han encontrado una materia en la sección H-07,<br>pero han seguido adelante sin cogerla."
@@ -9300,11 +9300,11 @@ $str060_PLAT4_Chapter06_Mate_021_d,,Han conseguido detener el ventilador.<br>Has
 $str060_PLAT4_Chapter06_Mate_022_d,,"Han encontrado una materia dentro del ventilador,<br>pero han seguido adelante sin cogerla."
 $str060_PLAT4_Chapter06_Mate_02_d,,Han encontrado una materia dentro del ventilador.<br>Busca la forma de conseguirla.
 $str060_PLAT4_Chapter06_Parent,,Capítulo 6: El sol de los suburbios
-$str060_PLAT4_Chapter06_Parent_d,,"Desde el pasadizo oculto del túnel en espiral,<br>el grupo llega al interior de la placa del sector 4.<br>Con la torre del reactor de mako n.º 5 al frente,<br>avanzan por los pasillos deteriorados de la placa."
+$str060_PLAT4_Chapter06_Parent_d,,"Desde el pasadizo oculto del túnel en espiral,<br>el grupo llega al interior de la plataforma del sector 4.<br>Con la torre del reactor de mako n.º 5 al frente,<br>avanzan por los pasillos deteriorados de la plataforma."
 $str060_PLAT4_Chapter06_Step010,,Dirígete a la sección G
 $str060_PLAT4_Chapter06_Step010_010_d,,Consigue energía para activar la puerta de la sección G.
 $str060_PLAT4_Chapter06_Step010_015_d,,Vuelve a la puerta y desbloquéala.
-$str060_PLAT4_Chapter06_Step010_990_d,,"Las instalaciones de la placa apenas funcionan por falta de energía.<br>El grupo apaga una luz para conseguir energía auxiliar,<br>reactiva la puerta de la sección G y continúa."
+$str060_PLAT4_Chapter06_Step010_990_d,,"Las instalaciones de la plataforma apenas funcionan por falta de energía.<br>El grupo apaga una luz para conseguir energía auxiliar,<br>reactiva la puerta de la sección G y continúa."
 $str060_PLAT4_Chapter06_Step010_d,,Avanza por el pasillo hacia la sección G.
 $str060_PLAT4_Chapter06_Step010_s10_010,,Ve a la sala de control
 $str060_PLAT4_Chapter06_Step010_s10_010_d,,Ve a la sala de control y comprueba el suministro eléctrico.
@@ -9534,7 +9534,7 @@ $str080_SLU5B_Chapter10_Step120_020_d,,Sube las escaleras y dirígete a la sala 
 $str080_SLU5B_Chapter10_Step120_990_d,,"Consiguen entrar en la mansión de Corneo y se reúnen con Tifa.<br>Tras las pruebas, Cloud queda elegido como candidato a esposa."
 $str080_SLU5B_Chapter10_Step130,,Enfrentamiento con Corneo
 $str080_SLU5B_Chapter10_Step130_000_d,,Vuelve a la habitación de Corneo y reúnete con Cloud.
-$str080_SLU5B_Chapter10_Step130_990_d,,"El plan de Shinra para destruir el pilar de la placa, sonsacado a Corneo.<br>Una crisis se cierne sobre el suburbio del sector 7.<br>Intentan presionar a Corneo para confirmar si el plan es cierto,<br>pero el grupo cae en una trampa y acaba en el sótano de la mansión."
+$str080_SLU5B_Chapter10_Step130_990_d,,"El plan de Shinra para destruir el pilar de la plataforma, sonsacado a Corneo.<br>Una crisis se cierne sobre el suburbio del sector 7.<br>Intentan presionar a Corneo para confirmar si el plan es cierto,<br>pero el grupo cae en una trampa y acaba en el sótano de la mansión."
 $str080_SLU5B_Chapter10_Step140,,La exigencia de Madame M
 $str080_SLU5B_Chapter10_Step140_000_d,,"Para demostrar tu sinceridad, acepta el masaje de Madame M."
 $str080_SLU5B_Chapter10_Step140_005_d,,"Para demostrar tu sinceridad, acepta el masaje de Madame M."
@@ -9543,7 +9543,7 @@ $str080_SLU5B_Chapter10_Step140_990_d,,"Madame M dice que, si ganan el torneo de
 $str090_UNDG6_Chapter11_End,,Fin del capítulo 10
 $str090_UNDG6_Chapter11_End_d,,Fin del capítulo 10
 $str090_UNDG6_Chapter11_Parent,,Capítulo 10: El canal de la impaciencia
-$str090_UNDG6_Chapter11_Parent_d,,"Cloud y los demás caen en la trampa de Corneo y acaban bajo el sector 6.<br>Si el plan para derribar la placa es cierto,<br>el suburbio del sector 7 corre peligro.<br>Conteniendo la inquietud y la impaciencia, avanzan por el oscuro alcantarillado."
+$str090_UNDG6_Chapter11_Parent_d,,"Cloud y los demás caen en la trampa de Corneo y acaban bajo el sector 6.<br>Si el plan para derribar la plataforma es cierto,<br>el suburbio del sector 7 corre peligro.<br>Conteniendo la inquietud y la impaciencia, avanzan por el oscuro alcantarillado."
 $str090_UNDG6_Chapter11_Step010,,Huye del calabozo
 $str090_UNDG6_Chapter11_Step010_010_d,,Comprueba qué hay al otro lado del muro derruido.
 $str090_UNDG6_Chapter11_Step010_990_d,,"Gracias a la embestida de Aps, por suerte se abre un camino hacia el alcantarillado.<br>Siguen el canal con el suburbio del sector 7 como destino."
@@ -9623,7 +9623,7 @@ $str110_SLU5A_Chapter14_AfterSlum7_02_d,,El grupo convence a Elmyra y decide ir 
 $str110_SLU5A_Chapter14_Parent,,Capítulo 13: Un mundo en ruinas
 $str110_SLU5A_Chapter14_Parent02,,Capítulo 14: En busca de esperanza
 $str110_SLU5A_Chapter14_Parent02_d,,"El grupo rescata a Wedge y vuelve al sector 5.<br>Sin embargo, Aeris, capturada por Shinra,<br>no da señales de volver.<br>No pueden permitirse perder a otra compañera querida.<br>En el corazón de cada uno empieza a brotar una firme determinación de luchar.<br>"
-$str110_SLU5A_Chapter14_Parent_d,,"El sector 7 quedó destruido con la caída de la placa.<br>Los gritos de dolor de la gente resuenan en la que fuera su ciudad.<br>El final de una lucha que empezó para salvar el planeta.<br>Aun así, no podían detenerse allí."
+$str110_SLU5A_Chapter14_Parent_d,,"El sector 7 quedó destruido con la caída de la plataforma.<br>Los gritos de dolor de la gente resuenan en la que fuera su ciudad.<br>El final de una lucha que empezó para salvar el planeta.<br>Aun así, no podían detenerse allí."
 $str110_SLU5A_Chapter14_Start,,Avanza entre los escombros
 $str110_SLU5A_Chapter14_Start_01d,,Busca a Barret.
 $str110_SLU5A_Chapter14_Start_02d,,"Cloud le dice a Barret, abatido,<br>que Marlene está bien.<br>Aferrándose a la esperanza que Aeris les ha dejado, el grupo echa a andar."
@@ -9645,7 +9645,7 @@ $str110_SLU5A_Chapter14_toPark_sub04_01_d,,"Para el trato con Leslie, dirígete 
 $str110_SLU5A_Chapter14_toPark_sub04_02_d,,"El grupo vuelve al alcantarillado subterráneo.<br>Siguiendo a Leslie, avanzan por el pasadizo derruido."
 $str110_SLU5A_Chapter14_toPlate,,Supera el muro
 $str110_SLU5A_Chapter14_toPlate_01_d,,Haz los preparativos y supera el muro con la pistola de gancho.
-$str110_SLU5A_Chapter14_toPlate_02_d,,"Superan el muro y empiezan a subir la placa del sector 7.<br>El edificio de Shinra, su objetivo, está muy arriba; aún no se ve."
+$str110_SLU5A_Chapter14_toPlate_02_d,,"Superan el muro y empiezan a subir la plataforma del sector 7.<br>El edificio de Shinra, su objetivo, está muy arriba; aún no se ve."
 $str110_SLU5A_Chapter14_toSlum5,,La esperanza que queda
 $str110_SLU5A_Chapter14_toSlum5_01_d,,Ve a buscar a Marlene.
 $str110_SLU5A_Chapter14_toSlum5_02_d,,Dirígete al suburbio del sector 5.
@@ -9654,9 +9654,9 @@ $str110_SLU5A_Chapter14_toSlum5_04_d,,"Ve a ver cómo está Marlene, en la segun
 $str110_SLU5A_Chapter14_toSlum5_05_d,,"Aeris fue llevada por Shinra para proteger a Marlene.<br>Ante la súplica de Elmyra,<br>el grupo decide esperar su regreso<br>y vuelve al suburbio del sector 7 para comprobar la suerte de sus compañeros."
 $str110_SLU5A_Chapter14_toWM,,Recopila información
 $str110_SLU5A_Chapter14_toWM_01_d,,Busca la forma de llegar al edificio de Shinra.
-$str110_SLU5A_Chapter14_toWM_02_d,,Ve a ver a Don Corneo y averigua cómo llegar a la placa.
+$str110_SLU5A_Chapter14_toWM_02_d,,Ve a ver a Don Corneo y averigua cómo llegar a la plataforma.
 $str110_SLU5A_Chapter14_toWM_03_d,,Habla con Leslie y dirígete al alcantarillado subterráneo.
-$str110_SLU5A_Chapter14_toWM_04_d,,"Leslie dice que les enseñará cómo llegar a la placa.<br>Avalancha decide ayudarlo.<br>Aunque desconfían de sus intenciones, se dirigen al alcantarillado subterráneo."
+$str110_SLU5A_Chapter14_toWM_04_d,,"Leslie dice que les enseñará cómo llegar a la plataforma.<br>Avalancha decide ayudarlo.<br>Aunque desconfían de sus intenciones, se dirigen al alcantarillado subterráneo."
 $str110_SLU5A_Quest010,,Los niños desaparecidos
 $str110_SLU5A_Quest010_01d,,Dicen que los niños de la Casa de las Hojas que salieron a patrullar no han vuelto.<br>Ve a buscarlos en lugar de la profesora.
 $str110_SLU5A_Quest010_02d,,"Derrota a los fantasmas en el cementerio común y rescata a los niños.<br>Incluso en medio del caos del derrumbe, los niños siguen viviendo sin olvidar la compasión."
@@ -9715,7 +9715,7 @@ $str110_SLU5A_Quest121_01d,,Lleva la cartera a Johnny.
 $str110_SLU5A_Quest121_02d,,"Johnny, que ha recuperado su cartera sano y salvo, vuelve a emprender su viaje como hombre."
 $str110_SLU5A_Quest121_99d,,No has llegado a devolverle la cartera a Johnny.<br>¿Llegará algún día el momento de volver a veros...?
 $str120_UNDG7_Chapter14_Step10,,Sal a la superficie
-$str120_UNDG7_Chapter14_Step10_990_d,,"El grupo atraviesa el pasadizo subterráneo y sale a la superficie del suburbio del sector 7.<br>Más allá del humo negro que se alza, la placa que cubría el cielo ha desaparecido."
+$str120_UNDG7_Chapter14_Step10_990_d,,"El grupo atraviesa el pasadizo subterráneo y sale a la superficie del suburbio del sector 7.<br>Más allá del humo negro que se alza, la plataforma que cubría el cielo ha desaparecido."
 $str120_UNDG7_Chapter14_Step10_d,,Cruza el pasadizo y dirígete a la superficie.
 $str120_UNDG7_Chapter14_Step20,,El lugar al que volver
 $str120_UNDG7_Chapter14_Step20_10_d,,Sigue al gato de Wedge.
@@ -9739,7 +9739,7 @@ $str120_UNDG7_Chapter14_Step50_990_d,,"Han logrado rescatar a Wedge, pero no han
 $str120_UNDG7_Chapter14_Step50_d,,Lleva a Wedge a un lugar seguro.
 $str122_UND6A_Chapter14_Step010,,Avanza por el alcantarillado
 $str122_UND6A_Chapter14_Step010_020_d,,Ve al gran canal asegurándote de que el camino es seguro.
-$str122_UND6A_Chapter14_Step010_990_d,,Rodean el pasillo derruido por la caída de la placa y llegan al gran canal.<br>La guarida de Corneo está cerca.
+$str122_UND6A_Chapter14_Step010_990_d,,Rodean el pasillo derruido por la caída de la plataforma y llegan al gran canal.<br>La guarida de Corneo está cerca.
 $str122_UND6A_Chapter14_Step010_d,,Sigue a Leslie y avanza.
 $str122_UND6A_Chapter14_Step020,,A la guarida
 $str122_UND6A_Chapter14_Step020_990_d,,"Ante la guarida, Leslie se lamenta de que le han robado la llave de la puerta.<br>El grupo sigue el rastro de la cría de Aps."
@@ -9760,8 +9760,8 @@ $str122_UND6A_Chapter14_Step050_d,,Comprueba que Leslie está bien.
 $str130_PLAT7_Chapter15_Parent,,Capítulo 15: La ciudad del ocaso
 $str130_PLAT7_Chapter15_Parent_d,,"Avalancha se pone en marcha para infiltrarse en el edificio de Shinra.<br>Para cerrar cuentas con lo que han hecho,<br>para rescatar a una compañera querida,<br>cada uno con sus propios sentimientos, avanzan por el derrumbado sector 7."
 $str130_PLAT7_Chapter15_Step010,,La ciudad derrumbada
-$str130_PLAT7_Chapter15_Step010_010_d,,Busca y recorre el camino que conecta con la placa.
-$str130_PLAT7_Chapter15_Step010_990_d,,"Los lamentos de la gente resuenan en la ciudad de la placa derrumbada.<br>Ignorando a los vecinos que intentan detenerlos, cruzan la montaña de escombros."
+$str130_PLAT7_Chapter15_Step010_010_d,,Busca y recorre el camino que conecta con la plataforma.
+$str130_PLAT7_Chapter15_Step010_990_d,,"Los lamentos de la gente resuenan en la ciudad de la plataforma derrumbada.<br>Ignorando a los vecinos que intentan detenerlos, cruzan la montaña de escombros."
 $str130_PLAT7_Chapter15_Step020,,Hacia lo alto
 $str130_PLAT7_Chapter15_Step020_010_d,,Ve hacia arriba mientras buscas lugares por los que puedas escalar.
 $str130_PLAT7_Chapter15_Step020_020_d,,Busca un lugar donde puedas usar la pistola de gancho.
@@ -9769,14 +9769,14 @@ $str130_PLAT7_Chapter15_Step020_990_d,,"Cloud y los demás usan la pistola de ga
 $str130_PLAT7_Chapter15_Step030,,Elude a los equipos de búsqueda
 $str130_PLAT7_Chapter15_Step030_010_d,,Ve hacia arriba mientras eludes la búsqueda de Shinra.
 $str130_PLAT7_Chapter15_Step030_020_d,,Rechaza a los refuerzos de Shinra y avanza.
-$str130_PLAT7_Chapter15_Step030_990_d,,El grupo se topa con los equipos de búsqueda de Shinra y los rechaza.<br>Llegan ante un rascacielos que se alza hacia la placa.
+$str130_PLAT7_Chapter15_Step030_990_d,,El grupo se topa con los equipos de búsqueda de Shinra y los rechaza.<br>Llegan ante un rascacielos que se alza hacia la plataforma.
 $str130_PLAT7_Chapter15_Step035,,El camino hacia arriba
 $str130_PLAT7_Chapter15_Step035_010_d,,Usa la pistola de gancho para subir por el edificio.
 $str130_PLAT7_Chapter15_Step035_020_d,,Ve hacia arriba mientras buscas lugares por los que puedas escalar.
 $str130_PLAT7_Chapter15_Step035_990_d,,"El grupo cruza el edificio derruido y sigue subiendo.<br>En ese momento, aparece el Helimetralleta, un arma de gran tamaño de Shinra."
 $str130_PLAT7_Chapter15_Step035_s10,,El edificio derruido
 $str130_PLAT7_Chapter15_Step035_s10_010_d,,Dirígete al interior del edificio.
-$str130_PLAT7_Chapter15_Step035_s10_990_d,,Se infiltran en el edificio.<br>Avanzan por el único camino que conecta con la superficie de la placa.
+$str130_PLAT7_Chapter15_Step035_s10_990_d,,Se infiltran en el edificio.<br>Avanzan por el único camino que conecta con la superficie de la plataforma.
 $str130_PLAT7_Chapter15_Step050,,Tiroteo
 $str130_PLAT7_Chapter15_Step050_010_d,,Esquiva los disparos del Helimetralleta.
 $str130_PLAT7_Chapter15_Step050_020_d,,Avanza mientras esquivas los disparos.
@@ -9787,10 +9787,10 @@ $str130_PLAT7_Chapter15_Step050_s10_990_d,,El grupo cruza el pasillo derruido po
 $str130_PLAT7_Chapter15_Step055,,La persecución de Shinra
 $str130_PLAT7_Chapter15_Step055_010_d,,Rechaza la persecución de Shinra y avanza.
 $str130_PLAT7_Chapter15_Step055_990_d,,"Cloud y los demás rechazan la insistente persecución de Shinra,<br>graban en sus ojos el sector 7 bañado por el sol del ocaso y siguen adelante."
-$str130_PLAT7_Chapter15_Step060,,A la superficie de la placa
-$str130_PLAT7_Chapter15_Step060_010_d,,Apresúrate hacia la superficie de la placa.
+$str130_PLAT7_Chapter15_Step060,,A la superficie de la plataforma
+$str130_PLAT7_Chapter15_Step060_010_d,,Apresúrate hacia la superficie de la plataforma.
 $str130_PLAT7_Chapter15_Step060_020_d,,Escapa de los disparos del Helimetralleta.
-$str130_PLAT7_Chapter15_Step060_990_d,,Derrotan al Helimetralleta y llegan por fin a la superficie de la placa.<br>Comienza la desesperada operación para recuperar a Aeris.
+$str130_PLAT7_Chapter15_Step060_990_d,,Derrotan al Helimetralleta y llegan por fin a la superficie de la plataforma.<br>Comienza la desesperada operación para recuperar a Aeris.
 $str140_SBIL0_Chapter16_End,,
 $str140_SBIL0_Chapter16_End_d,,
 $str140_SBIL0_Chapter16_Parent,,Capítulo 16: Infiltración en el edificio Shinra
@@ -9915,7 +9915,7 @@ $str140_SBIL0_Chapter18_Step020_990_d,,"Al otro lado de la ""encrucijada del des
 $str140_SBIL0_Chapter18_Step020_d,,Busca a Sefirot.
 $str210_PSLM7_Chapter21_Extra010,,El encargo de Chadley
 $str210_PSLM7_Chapter21_Extra010_010_d,,Chadley te ha pedido que colabores en su investigación.<br>Prueba el combate contra invocaciones en el simulador de combate.
-$str210_PSLM7_Chapter21_Extra010_990_d,,"Has ganado el combate contra Ramuh, el emperador del trueno.<br>Consiguen generar materia de invocación."
+$str210_PSLM7_Chapter21_Extra010_990_d,,"Yuffie vence a Ramuh, el emperador del trueno. / Genera materia de invocación."
 $str210_PSLM7_Chapter21_Extra010_995_d,,"Sin ganar el combate contra la invocación,<br>abandonan el suburbio del sector 7."
 $str210_PSLM7_Chapter21_Extra020,,Camino al Campeón Cóndor
 $str210_PSLM7_Chapter21_Extra020_010_d,,Vence al Campeón Cóndor y consigue el premio en metálico y la materia.
@@ -9954,10 +9954,10 @@ $str210_PSLM7_Chapter21_Step025_010_d,,Saca información de los miembros de Aval
 $str210_PSLM7_Chapter21_Step025_990_d,,"Yuffie reúne información de los miembros de Avalancha.<br>Mientras tanto, sigue esperando el regreso de su compañero Sonon, que está fuera."
 $str210_PSLM7_Chapter21_Step025_s10,,Billy Bob
 $str210_PSLM7_Chapter21_Step025_s10_010_d,,Habla con Billy Bob.
-$str210_PSLM7_Chapter21_Step025_s10_990_d,,"Yuffie habla con Billy Bob y obtiene información.<br>Al parecer, el edificio de Shinra está sobre la placa."
+$str210_PSLM7_Chapter21_Step025_s10_990_d,,"Yuffie habla con Billy Bob y obtiene información.<br>Al parecer, el edificio de Shinra está sobre la plataforma."
 $str210_PSLM7_Chapter21_Step025_s20,,Polk
-$str210_PSLM7_Chapter21_Step025_s20_010_d,,Habla con Polco.
-$str210_PSLM7_Chapter21_Step025_s20_990_d,,"Yuffie habla con Polco y obtiene información.<br>Al parecer, para subir a la placa se necesita una identificación."
+$str210_PSLM7_Chapter21_Step025_s20_010_d,,Habla con Polk.
+$str210_PSLM7_Chapter21_Step025_s20_990_d,,"Yuffie habla con Polco y obtiene información.<br>Al parecer, para subir a la plataforma se necesita una identificación."
 $str210_PSLM7_Chapter21_Step025_s30,,Nayo
 $str210_PSLM7_Chapter21_Step025_s30_010_d,,Habla con Nayo.
 $str210_PSLM7_Chapter21_Step025_s30_990_d,,"Yuffie habla con Nayo y obtiene información.<br>Al parecer, la materia suprema está en el sótano del edificio de Shinra."
@@ -10005,7 +10005,7 @@ $str210_PSLM7_Chapter21_Step100_010_d,,"Encuentra a Zhijie, que ha sido capturad
 $str210_PSLM7_Chapter21_Step100_990_d,,"Derrotan al Gigantópodo y consiguen rescatar a Zhijie.<br>Tras recibir la identificación, Yuffie y Sonon<br>vuelven al suburbio del sector 7 para ejecutar la operación."
 $str210_PSLM7_Chapter21_Step110,,Al edificio de Shinra
 $str210_PSLM7_Chapter21_Step110_010_d,,Haz los preparativos y dirígete a la estación del suburbio del sector 7.
-$str210_PSLM7_Chapter21_Step110_990_d,,"Con la ayuda de Nayo y los demás, la operación para robar la materia suprema<br>pasa por fin a la fase de ejecución. Entre la creciente tensión,<br>el tren que lleva a Yuffie y Sonon avanza en silencio hacia la placa."
+$str210_PSLM7_Chapter21_Step110_990_d,,"Con la ayuda de Nayo y los demás, la operación para robar la materia suprema<br>pasa por fin a la fase de ejecución. Entre la creciente tensión,<br>el tren que lleva a Yuffie y Sonon avanza en silencio hacia la plataforma."
 $str220PSBL0_Chapter22_Step010,,La trampa de Escarlata
 $str220PSBL0_Chapter22_Step010_010_d,,Explora las instalaciones y roba la materia suprema.
 $str220PSBL0_Chapter22_Step010_020_d,,Escapa de la sala de pruebas.
@@ -10040,7 +10040,7 @@ $str220PSBL0_Chapter22_Step050_060_d,,Elige al rival del quinto combate y diríg
 $str220PSBL0_Chapter22_Step050_990_d,,Superan el campo de pruebas de armamento.<br>Se dirigen adonde los espera Escarlata.
 $str220PSBL0_Chapter22_Step060,,El duelo del destino
 $str220PSBL0_Chapter22_Step060_010_d,,Sigue las indicaciones de Escarlata y avanza.
-$str220PSBL0_Chapter22_Step060_990_d,,"Yuffie y Sonon rechazan al Corcel Carmesí.<br>Escarlata, capturada, les revela<br>información sobre la materia suprema y el plan para derribar la placa del sector 7."
+$str220PSBL0_Chapter22_Step060_990_d,,"Yuffie y Sonon rechazan al Corcel Carmesí.<br>Escarlata, capturada, les revela<br>información sobre la materia suprema y el plan para derribar la plataforma del sector 7."
 $str220PSBL0_Chapter22_Step070,,Una nueva amenaza
 $str220PSBL0_Chapter22_Step070_010_d,,Acude en ayuda de Sonon.
 $str220PSBL0_Chapter22_Step070_990_d,,Una misteriosa organización se interpone ante Yuffie y Sonon.<br>Un poderoso ataque los derriba<br>y los dos quedan encerrados en una pequeña sala del edificio.
@@ -10053,7 +10053,7 @@ $str220PSBL0_Chapter22_Step090_020_d,,Escapa del edificio de Shinra.
 $str220PSBL0_Chapter22_Step090_990_d,,Yuffie y Sonon avanzan alarmados al ver<br>a los soldados brutalmente abatidos por alguien.<br>Una oscuridad absoluta aguarda en su camino.
 $str220PSBL0_Chapter22_Step100,,La partida
 $str220PSBL0_Chapter22_Step100_990_d,,"Tras fracasar en la misión de robar la materia suprema, Yuffie avanza sola por el páramo.<br>Con el dolor de haber perdido a un compañero querido en el pecho,<br>comienza una nueva batalla para la joven de Wutai..."
-$str220_PSBL0_Chapter22_End,,Capítulo 22: fin
+$str220_PSBL0_Chapter22_End,,Fin del capítulo 22
 $str220_PSBL0_Chapter22_End_d,,Capítulo 22: fin
 $str220_PSBL0_Chapter22_Parent,,Capítulo 2: El robo de la materia suprema
 $str220_PSBL0_Chapter22_Parent_d,,"Yuffie y Sonon llegan al edificio de Shinra<br>para robar la materia suprema. Tras los repetidos atentados<br>contra los reactores mako, atraviesan la entrada llena de periodistas<br>y se dirigen al sótano con la identificación que han obtenido."
@@ -10070,7 +10070,7 @@ $sys_game_ErrorGenericText,,Se ha producido un error.
 $sys_game_ErrorNetworkUnavailableText,,Esta función requiere conexión a internet.
 $sys_game_ErrorNotAuthenticatedText,,Se ha producido un error<br>al conectar con los servidores de Square Enix.
 $sys_game_ErrorServiceUnreachableText,,No se puede conectar<br>con los servicios de Square Enix.
-$sys_game_LinkedDescriptionText,,Su cuenta ya está<br>vinculada a<br>Square Enix Members.
+$sys_game_LinkedDescriptionText,,Tu cuenta ya está / vinculada a / Square Enix Members.
 $sys_game_eos_ErrorNetworkUnavailable,,No se puede conectar con Epic Online Services.<br>Reinicie el juego.
 $sys_game_intent_0000,,No se han podido cargar los últimos datos guardados.<br><br>Volverá a la pantalla del título.
 $sys_game_intent_0001,,El capítulo de los últimos datos guardados<br>no coincide con el capítulo especificado en la actividad.<br><br>Volverá a la pantalla del título.
@@ -10115,7 +10115,7 @@ $tk_comon_0027_0010_chd_0,,"Cloud,<br>¡gracias por su continua colaboración!"
 $tk_comon_0027_0010_chd_0,ACTOR,Chadley
 $tk_comon_0028_0010_chd_0,,He vuelto a desarrollar una nueva materia.
 $tk_comon_0028_0010_chd_0,ACTOR,Chadley
-$tk_comon_0030_0020_chd_0,,"Cloud, buenas noticias.<br>Otra persona ha presentado los datos del encargo antes que usted."
+$tk_comon_0030_0020_chd_0,,"Cloud, gracias por su trabajo. / Otra persona ha presentado los datos del encargo antes que usted."
 $tk_comon_0030_0020_chd_0,ACTOR,Chadley
 $tk_comon_0030_0030_chd_0,,"Pero, por supuesto,<br>puede comprar la nueva materia que ha nacido."
 $tk_comon_0030_0030_chd_0,ACTOR,Chadley

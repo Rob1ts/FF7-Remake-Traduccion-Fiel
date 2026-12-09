@@ -10,7 +10,7 @@ $ba_slu7p_0070_0010_0030_ren_0,,¡¿Qué demonios?!
 $ba_slu7p_0070_0010_0030_ren_0,ACTOR,
 $ba_slu7p_0070_0010_0040_lud_0,,Han tomado el último piso.
 $ba_slu7p_0070_0010_0040_lud_0,ACTOR,
-$ba_slu7p_0070_0010_0050_ren_0,,¿Eh?<br>¿Qué haces con los matones?
+$ba_slu7p_0070_0010_0050_ren_0,,¿Eh? / ¿Qué haces peleando con cuatro don nadie?
 $ba_slu7p_0070_0010_0050_ren_0,ACTOR,
 $ba_slu7p_0070_0010_0060_lud_0,,"En fin, vamos a la activación."
 $ba_slu7p_0070_0010_0060_lud_0,ACTOR,
@@ -58,13 +58,13 @@ $ba_slu7p_5010_3180_0010_ren_0,,¡Rude!
 $ba_slu7p_5010_3180_0010_ren_0,ACTOR,Reno
 $ba_slum7_0010_1130_0010_tif_0,,"Ya están aquí.<br>Cloud, demuestra lo que sabes."
 $ba_slum7_0010_1130_0010_tif_0,ACTOR,Tifa
-$ba_slum7_0010_5640_0000_tif_0,,¿No es el de siempre?
+$ba_slum7_0010_5640_0000_tif_0,,¿No es distinto del de siempre?
 $ba_slum7_0010_5640_0000_tif_0,ACTOR,Tifa
 $ba_slum7_0010_5640_0010_cld_0,,¿Un modelo nuevo? Ten cuidado.
 $ba_slum7_0010_5640_0010_cld_0,ACTOR,Tifa
 $ba_slum7_0010_5650_0000_tif_0,,Es más duro de lo que pensaba.
 $ba_slum7_0010_5650_0000_tif_0,ACTOR,Tifa
-$ba_slum7_0010_5650_0010_cld_0,,No me subestimes. Con cuidado.
+$ba_slum7_0010_5650_0010_cld_0,,No lo subestimes. Ve con cuidado.
 $ba_slum7_0010_5650_0010_cld_0,ACTOR,Tifa
 $ba_slum7_0050_1375_0010_cld_0,,"Era el hombre con un arma en el brazo derecho, ¿verdad?"
 $ba_slum7_0050_1375_0010_cld_0,ACTOR,Cloud
@@ -94,7 +94,7 @@ $ba_slum7_5010_0310_0010_cld_0,,Uno tras otro...
 $ba_slum7_5010_0310_0010_cld_0,ACTOR,Cloud
 $ba_slum7_5010_0400_0010_cld_0,,¿Le está afectando?
 $ba_slum7_5010_0400_0010_cld_0,ACTOR,Cloud
-$ba_slum7_5010_0410_0010_tif_0,,No ofrece resistencia.
+$ba_slum7_5010_0410_0010_tif_0,,No noto que le haga efecto.
 $ba_slum7_5010_0410_0010_tif_0,ACTOR,Tifa
 $ba_slum7_5015_0000_0010_cld_0,,¡Aparta!
 $ba_slum7_5015_0000_0010_cld_0,ACTOR,Cloud
@@ -212,7 +212,7 @@ $ev_slum7_0010_0200_blt_0,,En el escondite.
 $ev_slum7_0010_0200_blt_0,ACTOR,Barret
 $ev_slum7_0010_0205_cld_0,,
 $ev_slum7_0010_0205_cld_0,ACTOR,
-$ev_slum7_0010_0210_blt_0,,¿Lo habéis olvidado?
+$ev_slum7_0010_0210_blt_0,,¿Lo has olvidado?
 $ev_slum7_0010_0210_blt_0,ACTOR,Barret
 $ev_slum7_0010_0210_blt_1,,"La tienda se llama ""Séptimo Cielo""."
 $ev_slum7_0010_0210_blt_1,ACTOR,Barret
@@ -250,7 +250,7 @@ $ev_slum7_0080_0053_tif_0,,
 $ev_slum7_0080_0053_tif_0,ACTOR,
 $ev_slum7_0080_0054_mrn_0,,
 $ev_slum7_0080_0054_mrn_0,ACTOR,
-$ev_slum7_0080_0055_tif_0,,Tifa.
+$ev_slum7_0080_0055_tif_0,,Marlene.
 $ev_slum7_0080_0055_tif_0,ACTOR,Tifa
 $ev_slum7_0080_0056_mrn_0,,
 $ev_slum7_0080_0056_mrn_0,ACTOR,
@@ -472,7 +472,7 @@ $ev_slum7_1020_0048_tif_0,,¿Me escuchas?
 $ev_slum7_1020_0048_tif_0,ACTOR,Tifa
 $ev_slum7_1020_0055_cld_0,,
 $ev_slum7_1020_0055_cld_0,ACTOR,
-$ev_slum7_1020_0060_cld_0,,Perdona.
+$ev_slum7_1020_0060_cld_0,,Déjame en paz.
 $ev_slum7_1020_0060_cld_0,ACTOR,Cloud
 $ev_slum7_1020_0060_cld_1,,"Si no hay problemas, no me necesitas."
 $ev_slum7_1020_0060_cld_1,ACTOR,Cloud
@@ -488,7 +488,7 @@ $ev_slum7_1020_0080_cld_0,,Acabemos rápido.
 $ev_slum7_1020_0080_cld_0,ACTOR,Cloud
 $ev_slum7_1020_0100_tif_0,,Gracias.<br>De paso te enseño los suburbios.
 $ev_slum7_1020_0100_tif_0,ACTOR,Tifa
-$ev_slum7_1090_0010_tif_0,,Hoy estamos de servicio nosotros dos.
+$ev_slum7_1090_0010_tif_0,,Hoy los dos estáis de servicio.
 $ev_slum7_1090_0010_tif_0,ACTOR,Tifa
 $ev_slum7_1090_0015_big_0,,
 $ev_slum7_1090_0015_big_0,ACTOR,
@@ -510,7 +510,7 @@ $ev_slum7_1090_0080_wed_0,,Hay un trabajo perfecto.
 $ev_slum7_1090_0080_wed_0,ACTOR,Wedge
 $ev_slum7_1090_0090_big_0,,Es un monstruo que nosotros no podemos manejar.
 $ev_slum7_1090_0090_big_0,ACTOR,Biggs
-$ev_slum7_1090_0090_big_1,,"No podemos pagarte, pero te daremos nuestra gratitud."
+$ev_slum7_1090_0090_big_1,,"No podemos pagarte, pero te lo agradeceremos a nuestra manera."
 $ev_slum7_1090_0090_big_1,ACTOR,Biggs
 $ev_slum7_1090_0100_big_0,,"Ah, sí. Para empezar, esa espada."
 $ev_slum7_1090_0100_big_0,ACTOR,Biggs
@@ -630,7 +630,7 @@ $ev_slum7_1270_0010_cld_0,,Suelta a ese.
 $ev_slum7_1270_0010_cld_0,ACTOR,Cloud
 $ev_slum7_1270_0020_ks01_0,,
 $ev_slum7_1270_0020_ks01_0,ACTOR,Centinela
-$ev_slum7_1270_0020_ks01_1,,¿Qué pasa? ¿Sois amigos?
+$ev_slum7_1270_0020_ks01_1,,¿Qué pasa? ¿Eres de los suyos?
 $ev_slum7_1270_0020_ks01_1,ACTOR,Centinela de élite
 $ev_slum7_1270_0025_jny_0,,
 $ev_slum7_1270_0025_jny_0,ACTOR,
@@ -710,7 +710,7 @@ $ev_slum7_1300_0040_blt_0,,"Oye, todos abajo."
 $ev_slum7_1300_0040_blt_0,ACTOR,Barret
 $ev_slum7_1300_0050_tif_0,,"¿Ahora? Entonces, la próxima operación..."
 $ev_slum7_1300_0050_tif_0,ACTOR,Tifa
-$ev_slum7_1300_0060_blt_0,,"Marlene, espérame delante de la tienda<br>con Jessie."
+$ev_slum7_1300_0060_blt_0,,"Marlene, espera a Jessie delante de la tienda."
 $ev_slum7_1300_0060_blt_0,ACTOR,Barret
 $ev_slum7_1300_0070_mrn_0,,
 $ev_slum7_1300_0070_mrn_0,ACTOR,Marlene
@@ -790,7 +790,7 @@ $ev_slum7_1310_0040_jec_4,,Por eso es mejor<br>alguien competente como tú.
 $ev_slum7_1310_0040_jec_4,ACTOR,Jessie
 $ev_slum7_1320_0050_tif_0,,
 $ev_slum7_1320_0050_tif_0,ACTOR,
-$ev_slum7_1320_0060_cld_0,,Parece que no le entusiasma la operación.
+$ev_slum7_1320_0060_cld_0,,Parece que no te entusiasma la operación.
 $ev_slum7_1320_0060_cld_0,ACTOR,Cloud
 $ev_slum7_1320_0070_tif_0,,Con el mismo método de siempre no cambia nada.<br>Eso lo tengo claro.
 $ev_slum7_1320_0070_tif_0,ACTOR,Tifa
@@ -854,7 +854,7 @@ $ev_slum7_1330_0205_jec_0,,
 $ev_slum7_1330_0205_jec_0,ACTOR,
 $ev_slum7_1330_0210_jec_0,,"Entonces, luego."
 $ev_slum7_1330_0210_jec_0,ACTOR,Jessie
-$ev_slum7_1330_0220_jec_0,,"Perdona, la espera."
+$ev_slum7_1330_0220_jec_0,,Perdona por la espera.
 $ev_slum7_1330_0220_jec_0,ACTOR,Jessie
 $ev_slum7_1360_0005_cl01_0,,
 $ev_slum7_1360_0005_cl01_0,ACTOR,
@@ -908,7 +908,7 @@ $ev_slum7_1400_0050_jec_0,,Tengo algo que hablar contigo. ¿Me dejas entrar?
 $ev_slum7_1400_0050_jec_0,ACTOR,Jessie
 $ev_slum7_1400_0070_jec_0,,"Entonces, sin preámbulos."
 $ev_slum7_1400_0070_jec_0,ACTOR,Jessie
-$ev_slum7_1400_0090_cld_0,,¿Y ahora qué favor es?
+$ev_slum7_1400_0090_cld_0,,¿Y ahora por qué me das las gracias?
 $ev_slum7_1400_0090_cld_0,ACTOR,Cloud
 $ev_slum7_1400_0100_jec_0,,Una disculpa por no haberte propuesto<br>para la próxima operación.
 $ev_slum7_1400_0100_jec_0,ACTOR,Jessie
@@ -930,7 +930,7 @@ $ev_slum7_1400_0160_jec_0,,Sí. Vamos juntos al sector 7.
 $ev_slum7_1400_0160_jec_0,ACTOR,Jessie
 $ev_slum7_1400_0160_jec_1,,Ya te contaré el objetivo por el camino.
 $ev_slum7_1400_0160_jec_1,ACTOR,Jessie
-$ev_slum7_1400_0160_jec_2,,"Quiero que vayas hasta el sector 7, en la placa."
+$ev_slum7_1400_0160_jec_2,,"Quiero que vayas hasta el sector 7, en la plataforma."
 $ev_slum7_1400_0160_jec_2,ACTOR,Jessie
 $ev_slum7_1400_0170_cld_0,,Por mí no hay problema.
 $ev_slum7_1400_0170_cld_0,ACTOR,Cloud
@@ -990,7 +990,7 @@ $ev_slum7_1460_0100_wed_0,,"¡Entendido, hermano!"
 $ev_slum7_1460_0100_wed_0,ACTOR,Wedge
 $ev_slum7_1460_0110_cld_0,,Deja de llamarme...
 $ev_slum7_1460_0110_cld_0,ACTOR,Cloud
-$ev_slum7_1460_0130_wed_0,,"No tengo miedo, no tengo miedo."
+$ev_slum7_1460_0130_wed_0,,"No tengáis miedo, no tengáis miedo."
 $ev_slum7_1460_0130_wed_0,ACTOR,Wedge
 $ev_slum7_1460_0130_wed_1,,Mi hermano es muy bueno.
 $ev_slum7_1460_0130_wed_1,ACTOR,Wedge
@@ -1092,7 +1092,7 @@ $ev_slum7_1510_0110_tif_0,,El tipo de apuros que imaginaba entonces<br>no era as
 $ev_slum7_1510_0110_tif_0,ACTOR,Tifa
 $ev_slum7_1510_0120_cld_0,,"Si quieres hablar, te escucho."
 $ev_slum7_1510_0120_cld_0,ACTOR,Cloud
-$ev_slum7_1510_0130_tif_0,,Eh...<br>¿Ha cambiado algo en tu ambiente?
+$ev_slum7_1510_0130_tif_0,,Eh... / ¿Te noto algo distinto?
 $ev_slum7_1510_0130_tif_0,ACTOR,Tifa
 $ev_slum7_1510_0140_cld_0,,¿En mí?
 $ev_slum7_1510_0140_cld_0,ACTOR,Cloud
@@ -1108,7 +1108,7 @@ $ev_slum7_1510_0190_tif_0,,
 $ev_slum7_1510_0190_tif_0,ACTOR,
 $ev_slum7_1510_0200_tif_0,,
 $ev_slum7_1510_0200_tif_0,ACTOR,
-$ev_slum7_1510_0200_tif_1,,Qué somnolencia.
+$ev_slum7_1510_0200_tif_1,,Qué sueño.
 $ev_slum7_1510_0200_tif_1,ACTOR,Tifa
 $ev_slum7_1510_0200_tif_2,,"Quiero hablar de muchas cosas,<br>pero esta noche será mejor dormir."
 $ev_slum7_1510_0200_tif_2,ACTOR,Tifa
@@ -1140,7 +1140,7 @@ $ev_slum7_2010_0055_cld_0,,
 $ev_slum7_2010_0055_cld_0,ACTOR,
 $ev_slum7_2010_0060_cld_0,,
 $ev_slum7_2010_0060_cld_0,ACTOR,
-$ev_slum7_2010_0070_tif_0,,Íbamos a salir para la operación<br>y se han venido muchos de esos.
+$ev_slum7_2010_0070_tif_0,,Íbamos a salir para la operación / y se nos han venido encima muchos de esos.
 $ev_slum7_2010_0070_tif_0,ACTOR,Tifa
 $ev_slum7_2010_0080_cld_0,,¿Cuál es la situación?
 $ev_slum7_2010_0080_cld_0,ACTOR,Cloud
@@ -1294,7 +1294,7 @@ $ev_slum7_2090_0043_wed_0,,
 $ev_slum7_2090_0043_wed_0,ACTOR,
 $ev_slum7_2090_0050_blt_0,,No fuerces.
 $ev_slum7_2090_0050_blt_0,ACTOR,Barret
-$ev_slum7_2090_0060_blt_0,,Jessie se queda de guardia.
+$ev_slum7_2090_0060_blt_0,,Jessie se queda aquí.
 $ev_slum7_2090_0060_blt_0,ACTOR,Barret
 $ev_slum7_2090_0070_jec_0,,
 $ev_slum7_2090_0070_jec_0,ACTOR,Jessie
@@ -1640,7 +1640,7 @@ $ev_slum7_4110_0035_cld_0,,
 $ev_slum7_4110_0035_cld_0,ACTOR,
 $ev_slum7_4110_0040_big_0,,
 $ev_slum7_4110_0040_big_0,ACTOR,
-$ev_slum7_4110_0040_big_1,,"Vaya, no. Vaya."
+$ev_slum7_4110_0040_big_1,,"Vaya... no, estoy acabado."
 $ev_slum7_4110_0040_big_1,ACTOR,Biggs
 $ev_slum7_4110_0050_big_0,,"Oye, ¿y Wedge?"
 $ev_slum7_4110_0050_big_0,ACTOR,Biggs
@@ -1864,7 +1864,7 @@ $ev_slum7_4180_0136_art_0,,
 $ev_slum7_4180_0136_art_0,ACTOR,
 $ev_slum7_4180_0137_tif_0,,
 $ev_slum7_4180_0137_tif_0,ACTOR,
-$ev_slum7_4180_0140_tif_0,,Te pido que me guíes hasta la tienda.
+$ev_slum7_4180_0140_tif_0,,"Acompáñala hasta la tienda, por favor."
 $ev_slum7_4180_0140_tif_0,ACTOR,Tifa
 $ev_slum7_4180_0150_wed_0,,Cuenta conmigo.
 $ev_slum7_4180_0150_wed_0,ACTOR,Wedge
@@ -1904,7 +1904,7 @@ $ev_slum7_4195_0090_art_0,,"No te rindas, Wedge."
 $ev_slum7_4195_0090_art_0,ACTOR,Aeris
 $ev_slum7_4195_0100_art_0,,Creo que hay mucha gente<br>que puede salvarse con nuestra voz.
 $ev_slum7_4195_0100_art_0,ACTOR,Aeris
-$ev_slum7_4195_0110_wed_0,,"Así que tú crees<br>que la placa va a caer, ¿verdad?"
+$ev_slum7_4195_0110_wed_0,,"Así que tú crees<br>que la plataforma va a caer, ¿verdad?"
 $ev_slum7_4195_0110_wed_0,ACTOR,Wedge
 $ev_slum7_4195_0120_art_0,,
 $ev_slum7_4195_0120_art_0,ACTOR,
@@ -2004,7 +2004,7 @@ $ev_slum7_4260_0030_mar_0,,"El pilar está bien, ¿verdad?"
 $ev_slum7_4260_0030_mar_0,ACTOR,Marle
 $ev_slum7_4260_0040_art_0,,"Ahora todavía, pero..."
 $ev_slum7_4260_0040_art_0,ACTOR,Aeris
-$ev_slum7_4260_0050_mar_0,,¿Va a caer la placa?
+$ev_slum7_4260_0050_mar_0,,¿Va a caer la plataforma?
 $ev_slum7_4260_0050_mar_0,ACTOR,Marle
 $ev_slum7_4260_0058_art_0,,
 $ev_slum7_4260_0058_art_0,ACTOR,
@@ -2226,7 +2226,7 @@ $ev_slum7_4450_0020_tsu_0,,"Se acabó el escondite, Aeris."
 $ev_slum7_4450_0020_tsu_0,ACTOR,Tseng
 $ev_slum7_4450_0028_art_0,,
 $ev_slum7_4450_0028_art_0,ACTOR,
-$ev_slum7_4450_0030_art_0,,Aeris...
+$ev_slum7_4450_0030_art_0,,Tseng...
 $ev_slum7_4450_0030_art_0,ACTOR,Aeris
 $ev_slum7_4450_0042_art_0,,
 $ev_slum7_4450_0042_art_0,ACTOR,
@@ -2938,9 +2938,9 @@ $ev_slum7_8040_0151_lud_0,,
 $ev_slum7_8040_0151_lud_0,ACTOR,
 $ev_slum7_8040_0155_cld_0,,
 $ev_slum7_8040_0155_cld_0,ACTOR,
-$ev_slum7_8040_0160_waa_0,,Activación del sistema de liberación de la placa completada.
+$ev_slum7_8040_0160_waa_0,,Activación del sistema de liberación de la plataforma completada.
 $ev_slum7_8040_0160_waa_0,ACTOR,Voz digital
-$ev_slum7_8040_0160_waa_1,,Activación del sistema de liberación de la placa completada.
+$ev_slum7_8040_0160_waa_1,,Activación del sistema de liberación de la plataforma completada.
 $ev_slum7_8040_0160_waa_1,ACTOR,Voz digital
 $ev_slum7_8040_0170_waa_0,,Pasando a la secuencia final.
 $ev_slum7_8040_0170_waa_0,ACTOR,Voz digital
@@ -2948,7 +2948,7 @@ $ev_slum7_8040_0170_waa_1,,Iniciando la separación del sector 1.
 $ev_slum7_8040_0170_waa_1,ACTOR,Voz digital
 $ev_slum7_8040_0180_waa_0,,Evacúen de inmediato.
 $ev_slum7_8040_0180_waa_0,ACTOR,Voz digital
-$ev_slum7_8040_0180_waa_1,,Activación del sistema de liberación de la placa completada.
+$ev_slum7_8040_0180_waa_1,,Activación del sistema de liberación de la plataforma completada.
 $ev_slum7_8040_0180_waa_1,ACTOR,Voz digital
 $ev_slum7_8040_0190_cld_0,,
 $ev_slum7_8040_0190_cld_0,ACTOR,
@@ -2996,7 +2996,7 @@ $level_030_PV1163_Cancel,,Cancelar
 $level_030_PV1163_End,,Dormir hasta mañana
 $level_030_PV1163_Inn,,Descansar
 $level_030_PV1295_No,,No
-$level_030_PV1295_Yes,,Ya veo
+$level_030_PV1295_Yes,,"Sí, eso es."
 $level_030_PV1297_No,,No
 $level_030_PV1297_Yes,,Vale.
 $level_030_QstEndSelect,,
@@ -3083,7 +3083,7 @@ $pv_slum7_0090_0030_fan_0,,El alcalde Domino y el presidente Shinra<br>han emiti
 $pv_slum7_0090_0030_fan_0,ACTOR,Presentadora
 $pv_slum7_0090_0040_fan_0,,El ayuntamiento y la Compañía Shinra<br>están dedicando todos sus esfuerzos al rescate<br>y la asistencia de los afectados.
 $pv_slum7_0090_0040_fan_0,ACTOR,Presentadora
-$pv_slum7_0090_0050_fan_0,,"Por otra parte, no se ha reivindicado<br>el atentado de esta vez,<br>y las autoridades aceleran la identificación del grupo responsable."
+$pv_slum7_0090_0050_fan_0,,"Por otra parte, no se ha reivindicado<br>este atentado,<br>y las autoridades aceleran la identificación del grupo responsable."
 $pv_slum7_0090_0050_fan_0,ACTOR,Presentadora
 $pv_slum7_0090_0060_fan_0,,Se ofrece recompensa por información<br>que ayude a la investigación. Contacten con el<br>soldado de seguridad más cercano o con el cuartel de Shinra.
 $pv_slum7_0090_0060_fan_0,ACTOR,Presentadora
@@ -3109,7 +3109,7 @@ $pv_slum7_0125_0010_blt_0,,No asustes a Marlene.
 $pv_slum7_0125_0010_blt_0,ACTOR,Barret
 $pv_slum7_0126_0010_blt_0,,"Si quieres hablar con Marlene,<br>pon un poco de buena cara."
 $pv_slum7_0126_0010_blt_0,ACTOR,Barret
-$pv_slum7_0130_0020_tif_0,,¿Quieres saber lo del dinero primero?
+$pv_slum7_0130_0020_tif_0,,"Antes de hablar del dinero, ¿quieres oírlo?"
 $pv_slum7_0130_0020_tif_0,ACTOR,Tifa
 $pv_slum7_0130_0030_tif_0,,Aquí cerca hay<br>un edificio con una habitación libre.
 $pv_slum7_0130_0030_tif_0,ACTOR,Tifa
@@ -3289,7 +3289,7 @@ $pv_slum7_1060_0030_cld_0,,Es mi trabajo.
 $pv_slum7_1060_0030_cld_0,ACTOR,Cloud
 $pv_slum7_1060_0050_tif_0,,¡La cara!<br>Le he pedido que sea el cobrador.
 $pv_slum7_1060_0050_tif_0,ACTOR,Tifa
-$pv_slum7_1060_0060_mar_0,,"Bueno, pues que te proteja."
+$pv_slum7_1060_0060_mar_0,,"Bueno, cuídala bien."
 $pv_slum7_1060_0060_mar_0,ACTOR,Marle
 $pv_slum7_1060_0070_tif_0,,Yo soy bastante fuerte.<br>Eso no hace falta.
 $pv_slum7_1060_0070_tif_0,ACTOR,Tifa
@@ -3481,7 +3481,7 @@ $pv_slum7_1178_0020_bg7_0,,Pásate otra vez por aquí.
 $pv_slum7_1178_0020_bg7_0,ACTOR,Armero
 $pv_slum7_1180_0010_tif_0,,Ya tenemos armas nuevas.<br>Empecemos a trabajar.
 $pv_slum7_1180_0010_tif_0,ACTOR,Tifa
-$pv_slum7_1180_0015_tif_0,,¿Por qué no vamos primero a ver a la señora Wymer?
+$pv_slum7_1180_0015_tif_0,,¿Por qué no vamos primero a ver a Wymer?
 $pv_slum7_1180_0015_tif_0,ACTOR,Tifa
 $pv_slum7_1180_0020_cld_0,,¿Quién es?
 $pv_slum7_1180_0020_cld_0,ACTOR,Cloud
@@ -3713,11 +3713,11 @@ $pv_slum7_1335_0160_blt_0,,"Al final, en los momentos decisivos<br>solo puedo co
 $pv_slum7_1335_0160_blt_0,ACTOR,Barret
 $pv_slum7_1335_0170_big_0,,Desde entonces<br>todos nos hemos vuelto más fiables.
 $pv_slum7_1335_0170_big_0,ACTOR,Biggs
-$pv_slum7_1335_0180_wed_0,,¡Yo me he vuelto más fiables de barriga!
+$pv_slum7_1335_0180_wed_0,,¡A mí se me ha vuelto más fiable la barriga!
 $pv_slum7_1335_0180_wed_0,ACTOR,Wedge
 $pv_slum7_1335_0190_jec_0,,Es gracias a Tifa.
 $pv_slum7_1335_0190_jec_0,ACTOR,Jessie
-$pv_slum7_1335_0200_blt_0,,¿La crecimiento de los compañeros o la barriga?
+$pv_slum7_1335_0200_blt_0,,¿El crecimiento de los compañeros o la barriga?
 $pv_slum7_1335_0200_blt_0,ACTOR,Barret
 $pv_slum7_1335_0210_jec_0,,"¡La barriga, claro!"
 $pv_slum7_1335_0210_jec_0,ACTOR,Jessie
@@ -4191,7 +4191,7 @@ $pv_slum7_5110_0025_cld_0,,Vale.
 $pv_slum7_5110_0025_cld_0,ACTOR,Cloud
 $pv_slum7_5110_0040_is7_0,,Pues que se cargue a las ratas mutantes.
 $pv_slum7_5110_0040_is7_0,ACTOR,Dependiente
-$pv_slum7_5110_0050_is7_0,,"Esos muy cabrones, con sus ratas de cloaca,<br>están arrasando toda la ciudad."
+$pv_slum7_5110_0050_is7_0,,"Esos cabrones, con sus ratas de cloaca,<br>están arrasando toda la ciudad."
 $pv_slum7_5110_0050_is7_0,ACTOR,Dependiente
 $pv_slum7_5110_0060_is7_0,,Han atacado mi almacén y mi reputación se ha hundido.
 $pv_slum7_5110_0060_is7_0,ACTOR,Dependiente
@@ -4211,7 +4211,7 @@ $pv_slum7_5115_0020_is7_0,,"Aunque te cargues a las ratas de cloaca,<br>dicen qu
 $pv_slum7_5115_0020_is7_0,ACTOR,Dependiente
 $pv_slum7_5115_0030_is7_0,,"Joder, con las ratas mutantes la tienda se hunde.<br>Así no hay quien no llore."
 $pv_slum7_5115_0030_is7_0,ACTOR,Dependiente
-$pv_slum7_5116_0010_is7_0,,"Puedes rendirte, ¿eh? La milicia también<br>ha rechazado a varios. No te fuerces."
+$pv_slum7_5116_0010_is7_0,,"Puedes rendirte, ¿eh? La milicia también<br>ha salido malparada. No te fuerces."
 $pv_slum7_5116_0010_is7_0,ACTOR,
 $pv_slum7_5123_0020_cld_0,,Las ratas mutantes no vienen enseguida.
 $pv_slum7_5123_0020_cld_0,ACTOR,Cloud
@@ -4257,7 +4257,7 @@ $pv_slum7_5170_0005_is7_0,,Parece que te va bien.<br>Para ti tengo objetos muy e
 $pv_slum7_5170_0005_is7_0,ACTOR,Dependiente
 $pv_slum7_5170_0007_is7_0,,"Parece que estás en racha.<br>Mira con calma, desde lo habitual hasta lo raro."
 $pv_slum7_5170_0007_is7_0,ACTOR,Dependiente
-$pv_slum7_5170_0020_is7_0,,Llégate un montón.
+$pv_slum7_5170_0020_is7_0,,Llévate un montón.
 $pv_slum7_5170_0020_is7_0,ACTOR,Dependiente
 $pv_slum7_5170_0030_is7_0,,Bienvenido. Elige con calma.
 $pv_slum7_5170_0030_is7_0,ACTOR,Dependiente
@@ -4277,7 +4277,7 @@ $pv_slum7_5175_0010_is7_0,,Gracias por su compra.<br>¿Ya has visto a Wymer?
 $pv_slum7_5175_0010_is7_0,ACTOR,Dependiente
 $pv_slum7_5175_0020_is7_0,,"Si buscas trabajo, habla con Wymer."
 $pv_slum7_5175_0020_is7_0,ACTOR,Dependiente
-$pv_slum7_5175_0030_is7_0,,Le he hecho una buena publicidad a Wymer.
+$pv_slum7_5175_0030_is7_0,,Le he hablado mucho de ti a Wymer.
 $pv_slum7_5175_0030_is7_0,ACTOR,Dependiente
 $pv_slum7_5180_0010_is7_0,,"Vaya, ven. Mira lo que quieras."
 $pv_slum7_5180_0010_is7_0,ACTOR,Dependiente
@@ -4629,7 +4629,7 @@ $pv_slum7_5510_0020_tif_0,,Sí.
 $pv_slum7_5510_0020_tif_0,ACTOR,Tifa
 $pv_slum7_5510_0030_bet_0,,Ya veo...<br>Y yo que quería que me ayudaras a buscar a mi amigo.
 $pv_slum7_5510_0030_bet_0,ACTOR,Betty
-$pv_slum7_5510_0040_tif_0,,Este señor del hombre para todo<br>dice que te lo buscará.
+$pv_slum7_5510_0040_tif_0,,"Este chico, el hombre para todo, / dice que te los buscará."
 $pv_slum7_5510_0040_tif_0,ACTOR,Tifa
 $pv_slum7_5510_0050_bet_0,,¿En serio?
 $pv_slum7_5510_0050_bet_0,ACTOR,Betty
@@ -4711,7 +4711,7 @@ $pv_slum7_5560_0065_tif_0,,
 $pv_slum7_5560_0065_tif_0,ACTOR,
 $pv_slum7_5560_0070_bet_0,,Gracias.
 $pv_slum7_5560_0070_bet_0,ACTOR,Betty
-$pv_slum7_5570_0010_bet_0,,Pensaba que el hermano no daba miedo.
+$pv_slum7_5570_0010_bet_0,,"Pensaba que, si eras tú, todo iría bien."
 $pv_slum7_5570_0010_bet_0,ACTOR,Betty
 $pv_slum7_5570_0020_bet_0,,Todos te han aceptado<br>como amigo.
 $pv_slum7_5570_0020_bet_0,ACTOR,Betty
@@ -4789,7 +4789,7 @@ $pv_slum7_5691_0020_chd_0,,
 $pv_slum7_5691_0020_chd_0,ACTOR,Chadley
 $pv_slum7_5692_0010_chd_0,,
 $pv_slum7_5692_0010_chd_0,ACTOR,Chadley
-$pv_slum7_5705_0010_kyt_0,,Ya han salido los monstruos eliminados de este mes.
+$pv_slum7_5705_0010_kyt_0,,Ya han salido las cifras de monstruos eliminados de este mes.
 $pv_slum7_5705_0010_kyt_0,ACTOR,Katie
 $pv_slum7_5705_0020_kyt_0,,"Mira, mira.<br>El número de monstruos eliminados más reciente."
 $pv_slum7_5705_0020_kyt_0,ACTOR,Katie
@@ -5273,7 +5273,7 @@ $tk_slum7_5090_0040_cs06_0,,No recuerdo haberlo visto.
 $tk_slum7_5090_0040_cs06_0,ACTOR,
 $tk_slum7_5090_0050_cs41_0,,"Por favor, piénsalo bien."
 $tk_slum7_5090_0050_cs41_0,ACTOR,
-$tk_slum7_5100_0010_cs20_0,,¿Está bien tu trabajo?
+$tk_slum7_5100_0010_cs20_0,,¿Está bien tu lugar de trabajo?
 $tk_slum7_5100_0010_cs20_0,ACTOR,
 $tk_slum7_5100_0020_cs52_0,,"Mira, si el tren funciona como siempre,<br>mañana también iré a trabajar por la mañana."
 $tk_slum7_5100_0020_cs52_0,ACTOR,
@@ -5319,9 +5319,9 @@ $tk_slum7_5181_0020_cs12_0,,"No pienso cedértela, ¿eh?"
 $tk_slum7_5181_0020_cs12_0,ACTOR,
 $tk_slum7_5190_0010_ns24_0,,Ya he vuelto.
 $tk_slum7_5190_0010_ns24_0,ACTOR,
-$tk_slum7_5190_0020_ns25_0,,Esto es los suburbios.
+$tk_slum7_5190_0020_ns25_0,,Estamos en los suburbios.
 $tk_slum7_5190_0020_ns25_0,ACTOR,
-$tk_slum7_5190_0030_ns06_0,,"¿De siempre, para pedir?<br>Filete de marche recién frito."
+$tk_slum7_5190_0030_ns06_0,,¿Pides lo de siempre?<br>Filete de marche recién frito.
 $tk_slum7_5190_0030_ns06_0,ACTOR,
 $tk_slum7_5190_0040_ns24_0,,¡Sí!
 $tk_slum7_5190_0040_ns24_0,ACTOR,
@@ -5329,7 +5329,7 @@ $tk_slum7_5191_0010_ns07_0,,Ahora es el momento de la verdad.<br>Una inversión 
 $tk_slum7_5191_0010_ns07_0,ACTOR,
 $tk_slum7_5191_0020_ns08_0,,¿Te lo dijo alguien del Mercado del Muro?<br>Qué sospechoso.
 $tk_slum7_5191_0020_ns08_0,ACTOR,
-$tk_slum7_5191_0030_ns07_0,,¿No quieres hacerte rico<br>y vivir en la placa?
+$tk_slum7_5191_0030_ns07_0,,¿No quieres hacerte rico<br>y vivir en la plataforma?
 $tk_slum7_5191_0030_ns07_0,ACTOR,
 $tk_slum7_5191_0040_ns08_0,,Pues claro que quiero...
 $tk_slum7_5191_0040_ns08_0,ACTOR,
@@ -5359,7 +5359,7 @@ $tk_slum7_5203_0010_cl02_0,,Parece que Shinra sospecha de un tal Avalancha.<br>L
 $tk_slum7_5203_0010_cl02_0,ACTOR,
 $tk_slum7_5203_0020_cl04_0,,"Avalancha, el nombre sí lo conozco."
 $tk_slum7_5203_0020_cl04_0,ACTOR,
-$tk_slum7_5204_0010_cl07_0,,La diferencia entre la placa y los suburbios<br>es por culpa del reactor mako.
+$tk_slum7_5204_0010_cl07_0,,La diferencia entre la plataforma y los suburbios<br>es por culpa del reactor mako.
 $tk_slum7_5204_0010_cl07_0,ACTOR,
 $tk_slum7_5204_0020_cl16_0,,Con esto nuestra vida también cambiará.
 $tk_slum7_5204_0020_cl16_0,ACTOR,
@@ -5447,7 +5447,7 @@ $tk_slum7_5286_0020_cs42_0,,¿Cuál recomiendas?
 $tk_slum7_5286_0020_cs42_0,ACTOR,
 $tk_slum7_5286_0030_cs44_0,,Los dos son alimentos procesados y sazonados.<br>No hay diferencia.
 $tk_slum7_5286_0030_cs44_0,ACTOR,
-$tk_slum7_5287_0010_cs39_0,,Los residentes de la placa también han evacuado.<br>Me han preguntado por un alojamiento.
+$tk_slum7_5287_0010_cs39_0,,Los residentes de la plataforma también han evacuado.<br>Me han preguntado por un alojamiento.
 $tk_slum7_5287_0010_cs39_0,ACTOR,
 $tk_slum7_5287_0020_cs46_0,,¿Era cerca del puesto de la milicia?<br>Allí quizá sea seguro.
 $tk_slum7_5287_0020_cs46_0,ACTOR,
@@ -5473,11 +5473,11 @@ $tk_slum7_5363_0010_cl12_0,,Pensé que moriría.
 $tk_slum7_5363_0010_cl12_0,ACTOR,
 $tk_slum7_5364_0010_cl14_0,,El reactor mako ardía con una fuerza increíble.
 $tk_slum7_5364_0010_cl14_0,ACTOR,
-$tk_slum7_5365_0010_cl14_0,,Pensé que la placa se rompería.
+$tk_slum7_5365_0010_cl14_0,,Pensé que la plataforma se rompería.
 $tk_slum7_5365_0010_cl14_0,ACTOR,
 $tk_slum7_5366_0010_cl13_0,,En el sector 8 hay explosiones por todas partes.
 $tk_slum7_5366_0010_cl13_0,ACTOR,
-$tk_slum7_5367_0010_cl13_0,,"Después de la explosión, los rescates no llegaban..."
+$tk_slum7_5367_0010_cl13_0,,"Después de la explosión, los rescates no daban abasto..."
 $tk_slum7_5367_0010_cl13_0,ACTOR,
 $tk_slum7_5400_0010_na01_0,,¿Qué está pasando?
 $tk_slum7_5400_0010_na01_0,ACTOR,
@@ -5489,7 +5489,7 @@ $tk_slum7_5402_0020_na02_0,,Qué angustia.
 $tk_slum7_5402_0020_na02_0,ACTOR,
 $tk_slum7_5403_0010_na03_0,,¿Qué pasará si atacan el sector 7?
 $tk_slum7_5403_0010_na03_0,ACTOR,
-$tk_slum7_5403_0020_na03_0,,Los de la placa no me caen bien.<br>No puedo compadecerlos.
+$tk_slum7_5403_0020_na03_0,,Los de la plataforma no me caen bien.<br>No puedo compadecerlos.
 $tk_slum7_5403_0020_na03_0,ACTOR,
 $tk_slum7_5406_0010_ca01_0,,Hay quien dice que lo ha visto arder.
 $tk_slum7_5406_0010_ca01_0,ACTOR,
@@ -5501,7 +5501,7 @@ $tk_slum7_5409_0010_ca02_0,,¿Qué impacto tendrá en los suburbios?
 $tk_slum7_5409_0010_ca02_0,ACTOR,
 $tk_slum7_5410_0010_ca02_0,,¿También atacarán el sector 7?
 $tk_slum7_5410_0010_ca02_0,ACTOR,
-$tk_slum7_5411_0010_ca02_0,,¿No serán los de la placa los malos?
+$tk_slum7_5411_0010_ca02_0,,¿No serán los de la plataforma los malos?
 $tk_slum7_5411_0010_ca02_0,ACTOR,
 $tk_slum7_5430_0010_cc02_0,,¿Es verdad que ha sido una explosión? ¿No fue un accidente?
 $tk_slum7_5430_0010_cc02_0,ACTOR,
@@ -5537,13 +5537,13 @@ $tk_slum7_5460_0020_nc22_0,,Y eso que habíamos quedado en beber hoy.
 $tk_slum7_5460_0020_nc22_0,ACTOR,
 $tk_slum7_5470_0010_cc16_0,,No puede ser.
 $tk_slum7_5470_0010_cc16_0,ACTOR,
-$tk_slum7_5470_0020_cc16_0,,Tengo un trabajo.
+$tk_slum7_5470_0020_cc16_0,,Esa es mi oficina.
 $tk_slum7_5470_0020_cc16_0,ACTOR,
 $tk_slum7_5470_0030_cc09_0,,No me lo creo.
 $tk_slum7_5470_0030_cc09_0,ACTOR,
 $tk_slum7_5470_0040_cc09_0,,¡Apagad el fuego de una vez!
 $tk_slum7_5470_0040_cc09_0,ACTOR,
-$tk_slum7_5470_0050_cc12_0,,Fui ayer por primera vez.
+$tk_slum7_5470_0050_cc12_0,,Ayer estuve ahí.
 $tk_slum7_5470_0050_cc12_0,ACTOR,
 $tk_slum7_5475_0010_cc11_0,,Qué horror.
 $tk_slum7_5475_0010_cc11_0,ACTOR,
@@ -5667,11 +5667,11 @@ $tk_slum7_5660_0030_nc18_0,,Primero nos lo quitarán a los de los suburbios.
 $tk_slum7_5660_0030_nc18_0,ACTOR,
 $tk_slum7_5660_0040_nc17_0,,Yo también lo creo.
 $tk_slum7_5660_0040_nc17_0,ACTOR,
-$tk_slum7_5660_0050_nc16_0,,"En tiempos difíciles,<br>la placa y los suburbios deben ayudarse."
+$tk_slum7_5660_0050_nc16_0,,"En tiempos difíciles,<br>la plataforma y los suburbios deben ayudarse."
 $tk_slum7_5660_0050_nc16_0,ACTOR,
 $tk_slum7_5660_0060_nc18_0,,Eres muy ingenuo.
 $tk_slum7_5660_0060_nc18_0,ACTOR,
-$tk_slum7_5660_0070_nc17_0,,La placa recibe trato preferente<br>y los suburbios lloran.
+$tk_slum7_5660_0070_nc17_0,,La plataforma recibe trato preferente<br>y los suburbios lloran.
 $tk_slum7_5660_0070_nc17_0,ACTOR,
 $tk_slum7_5670_0040_mbn_0,,Que explote un reactor mako<br>me deja la cabeza hecha un lío.
 $tk_slum7_5670_0040_mbn_0,ACTOR,
@@ -5719,13 +5719,13 @@ $tk_slum7_5691_0020_cc38_0,,¿No lo estarás aguando?
 $tk_slum7_5691_0020_cc38_0,ACTOR,
 $tk_slum7_5691_0030_cc42_0,,Quién sabe.
 $tk_slum7_5691_0030_cc42_0,ACTOR,
-$tk_slum7_5692_0010_nc15_0,,Es que una amiga<br>casi se hace novia de un tipo de la placa.
+$tk_slum7_5692_0010_nc15_0,,Es que una amiga<br>casi se hace novia de un tipo de la plataforma.
 $tk_slum7_5692_0010_nc15_0,ACTOR,
 $tk_slum7_5692_0020_nc06_0,,Los de arriba nos consideran ratas.
 $tk_slum7_5692_0020_nc06_0,ACTOR,
 $tk_slum7_5692_0030_nc15_0,,Ya estás demasiado borracho.
 $tk_slum7_5692_0030_nc15_0,ACTOR,
-$tk_slum7_5693_0010_nc06_0,,"La placa, la placa...<br>Ojalá los de arriba desaparecieran."
+$tk_slum7_5693_0010_nc06_0,,"La plataforma, la plataforma...<br>Ojalá los de arriba desaparecieran."
 $tk_slum7_5693_0010_nc06_0,ACTOR,
 $tk_slum7_5693_0020_nc15_0,,¿Te han vuelto a rechazar el trabajo?
 $tk_slum7_5693_0020_nc15_0,ACTOR,
@@ -5981,7 +5981,7 @@ $tk_slum7_6001_0020_ds38_0,,¿Por qué está parado incluso el del sector 7?
 $tk_slum7_6001_0020_ds38_0,ACTOR,
 $tk_slum7_6002_0010_ds06_0,,¿En serio han suspendido el servicio?
 $tk_slum7_6002_0010_ds06_0,ACTOR,
-$tk_slum7_6002_0020_ds06_0,,No poder ir a la placa es un problema.
+$tk_slum7_6002_0020_ds06_0,,No poder ir a la plataforma es un problema.
 $tk_slum7_6002_0020_ds06_0,ACTOR,
 $tk_slum7_6003_0010_ds07_0,,¿También están parados los trenes<br>que no van al sector 1 ni al 8?
 $tk_slum7_6003_0010_ds07_0,ACTOR,
@@ -6029,7 +6029,7 @@ $tk_slum7_6050_0010_cs41_0,,Esa persona trabaja en el sector 8.<br>No ha vuelto 
 $tk_slum7_6050_0010_cs41_0,ACTOR,
 $tk_slum7_6050_0020_cs06_0,,"Tranquila.<br>Cuando funcione el tren, volverá."
 $tk_slum7_6050_0020_cs06_0,ACTOR,
-$tk_slum7_6050_0030_cs41_0,,¿No será que está en la casa de su amante de la placa...?
+$tk_slum7_6050_0030_cs41_0,,¿No será que está en la casa de su amante de la plataforma...?
 $tk_slum7_6050_0030_cs41_0,ACTOR,
 $tk_slum7_6050_0040_cs06_0,,¿Te preocupa eso? Qué buena pareja.
 $tk_slum7_6050_0040_cs06_0,ACTOR,
@@ -6063,7 +6063,7 @@ $tk_slum7_6090_0120_cs52_0,,¿Preparamos algo para disculparnos?
 $tk_slum7_6090_0120_cs52_0,ACTOR,
 $tk_slum7_6090_0130_cs20_0,,"Los regalos de los suburbios no gustan.<br>Como mucho, algo del Mercado del Muro."
 $tk_slum7_6090_0130_cs20_0,ACTOR,
-$tk_slum7_6100_0010_ds10_0,,El tren a la placa está suspendido<br>y desde la mañana solo nos han dado esa información.
+$tk_slum7_6100_0010_ds10_0,,El tren a la plataforma está suspendido<br>y desde la mañana solo nos han dado esa información.
 $tk_slum7_6100_0010_ds10_0,ACTOR,
 $tk_slum7_6100_0020_ds15_0,,Tengo trabajo.
 $tk_slum7_6100_0020_ds15_0,ACTOR,
@@ -6107,11 +6107,11 @@ $tk_slum7_6140_0010_ds17_0,,"Es de segunda mano, comprado arriba. Mira."
 $tk_slum7_6140_0010_ds17_0,ACTOR,
 $tk_slum7_6140_0020_ds28_0,,"Mmm, no está mal."
 $tk_slum7_6140_0020_ds28_0,ACTOR,
-$tk_slum7_6140_0110_ds17_0,,Es ropa heredada de la placa. Está limpia.
+$tk_slum7_6140_0110_ds17_0,,Es ropa heredada de la plataforma. Está limpia.
 $tk_slum7_6140_0110_ds17_0,ACTOR,
 $tk_slum7_6140_0120_ds28_0,,¿Cuál elijo?
 $tk_slum7_6140_0120_ds28_0,ACTOR,
-$tk_slum7_6142_0010_ds20_0,,Te recomiendo esa alfombra.<br>Te sentirás como si vivieras en la placa.
+$tk_slum7_6142_0010_ds20_0,,Te recomiendo esa alfombra.<br>Te sentirás como si vivieras en la plataforma.
 $tk_slum7_6142_0010_ds20_0,ACTOR,
 $tk_slum7_6142_0020_ds27_0,,¿La calidad será buena?
 $tk_slum7_6142_0020_ds27_0,ACTOR,
@@ -6119,7 +6119,7 @@ $tk_slum7_6142_0030_ds20_0,,Es una alfombra usada arriba durante 20 años.<br>Un
 $tk_slum7_6142_0030_ds20_0,ACTOR,
 $tk_slum7_6150_0010_ds35_0,,Tú pareces tener contactos arriba.<br>¿No me presentas un trabajo?
 $tk_slum7_6150_0010_ds35_0,ACTOR,
-$tk_slum7_6150_0020_ds35_0,,Quiero trabajar en la placa.
+$tk_slum7_6150_0020_ds35_0,,Quiero trabajar en la plataforma.
 $tk_slum7_6150_0020_ds35_0,ACTOR,
 $tk_slum7_6160_0010_ds37_0,,Que se paren los trenes...
 $tk_slum7_6160_0010_ds37_0,ACTOR,
@@ -6153,7 +6153,7 @@ $tk_slum7_6180_0010_ds08_0,,"Ven, que te acaricio."
 $tk_slum7_6180_0010_ds08_0,ACTOR,
 $tk_slum7_6180_0020_ds08_0,,"Gatito, no tengas miedo."
 $tk_slum7_6180_0020_ds08_0,ACTOR,
-$tk_slum7_6190_0010_ds32_0,,Celebremos la boda en la placa.
+$tk_slum7_6190_0010_ds32_0,,Celebremos la boda en la plataforma.
 $tk_slum7_6190_0010_ds32_0,ACTOR,
 $tk_slum7_6190_0020_ds19_0,,¡Sí!
 $tk_slum7_6190_0020_ds19_0,ACTOR,
@@ -6173,7 +6173,7 @@ $tk_slum7_6200_0010_ds29_0,,Ojalá el tren no funcionara nunca.
 $tk_slum7_6200_0010_ds29_0,ACTOR,
 $tk_slum7_6200_0020_ds30_0,,"No, que si no puedo ir a trabajar<br>no podré mantenerte."
 $tk_slum7_6200_0020_ds30_0,ACTOR,
-$tk_slum7_6200_0110_ds29_0,,Podríamos vivir recogiendo chatarra.<br>La placa es peligrosa.
+$tk_slum7_6200_0110_ds29_0,,Podríamos vivir recogiendo chatarra.<br>La plataforma es peligrosa.
 $tk_slum7_6200_0110_ds29_0,ACTOR,
 $tk_slum7_6200_0120_ds30_0,,No se gana mucho con eso.
 $tk_slum7_6200_0120_ds30_0,ACTOR,
@@ -6181,7 +6181,7 @@ $tk_slum7_6200_0130_ds30_0,,"Si no puedes luchar contra monstruos,<br>no encontr
 $tk_slum7_6200_0130_ds30_0,ACTOR,
 $tk_slum7_6210_0010_cs46_0,,Quiero hacer los trámites arriba cuanto antes.<br>Por fin he encontrado un trabajo con alojamiento.
 $tk_slum7_6210_0010_cs46_0,ACTOR,
-$tk_slum7_6210_0020_cs39_0,,Así que serás ciudadano de Midgar viviendo en la placa.
+$tk_slum7_6210_0020_cs39_0,,Así que serás ciudadano de Midgar viviendo en la plataforma.
 $tk_slum7_6210_0020_cs39_0,ACTOR,
 $tk_slum7_6210_0030_cs46_0,,La vida de ciudadano color de rosa.
 $tk_slum7_6210_0030_cs46_0,ACTOR,
@@ -6191,7 +6191,7 @@ $tk_slum7_6210_0050_cs39_0,,Me parece bien.<br>Hay quien discrimina a los que se
 $tk_slum7_6210_0050_cs39_0,ACTOR,
 $tk_slum7_6220_0010_cs13_0,,El puesto de la estación del sector 7 es famoso<br>entre ciertos círculos.
 $tk_slum7_6220_0010_cs13_0,ACTOR,
-$tk_slum7_6220_0020_cs14_0,,He oído que hasta gourmets de la placa<br>vienen a comer aquí.
+$tk_slum7_6220_0020_cs14_0,,He oído que hasta gourmets de la plataforma<br>vienen a comer aquí.
 $tk_slum7_6220_0020_cs14_0,ACTOR,
 $tk_slum7_6230_0010_cs43_0,,¿Hay alguna bebida que quite el olfato?<br>Mi habitación huele fatal a alcantarilla.
 $tk_slum7_6230_0010_cs43_0,ACTOR,
@@ -6209,7 +6209,7 @@ $tk_slum7_6260_0010_cs50_0,,¿Con el servicio suspendido<br>voy a tener que dorm
 $tk_slum7_6260_0010_cs50_0,ACTOR,
 $tk_slum7_6260_0020_cs22_0,,Es lo peor.<br>Ayer no paraba de estornudar.
 $tk_slum7_6260_0020_cs22_0,ACTOR,
-$tk_slum7_6260_0110_cs50_0,,"No digo el sector 8,<br>pero al menos quiero volver a la placa."
+$tk_slum7_6260_0110_cs50_0,,"No digo el sector 8,<br>pero al menos quiero volver a la plataforma."
 $tk_slum7_6260_0110_cs50_0,ACTOR,
 $tk_slum7_6260_0120_cs22_0,,"Si me quedo aquí, acabaré oliendo a suburbios."
 $tk_slum7_6260_0120_cs22_0,ACTOR,
@@ -6311,7 +6311,7 @@ $tk_slum7_6420_0010_dc07_0,,Puede que la gente del sector 8<br>evacue hacia aqu�
 $tk_slum7_6420_0010_dc07_0,ACTOR,
 $tk_slum7_6420_0020_dc75_0,,¿Podremos llevarnos bien con los que viven arriba?
 $tk_slum7_6420_0020_dc75_0,ACTOR,
-$tk_slum7_6420_0110_dc76_0,,Dicen que mucha gente de la placa<br>desprecia a los suburbios.
+$tk_slum7_6420_0110_dc76_0,,Dicen que mucha gente de la plataforma<br>desprecia a los suburbios.
 $tk_slum7_6420_0110_dc76_0,ACTOR,
 $tk_slum7_6420_0120_dc07_0,,Cuando trabajaba arriba no lo notaba.
 $tk_slum7_6420_0120_dc07_0,ACTOR,
@@ -6341,7 +6341,7 @@ $tk_slum7_6440_0110_cc06_0,,Aprende a ahorrar.
 $tk_slum7_6440_0110_cc06_0,ACTOR,
 $tk_slum7_6440_0120_cc07_0,,¿Vas a dar lecciones a los que estamos en el fondo de los suburbios?
 $tk_slum7_6440_0120_cc07_0,ACTOR,
-$tk_slum7_6460_0010_cc04_0,,Quiero que este niño vaya<br>a una escuela de la placa.
+$tk_slum7_6460_0010_cc04_0,,Quiero que este niño vaya<br>a una escuela de la plataforma.
 $tk_slum7_6460_0010_cc04_0,ACTOR,
 $tk_slum7_6460_0020_cc03_0,,"Es difícil. Además, no todos<br>pueden ser élite."
 $tk_slum7_6460_0020_cc03_0,ACTOR,
@@ -6369,7 +6369,7 @@ $tk_slum7_6470_0140_dc80_0,,Me lo pensaré.
 $tk_slum7_6470_0140_dc80_0,ACTOR,
 $tk_slum7_6470_0150_dc79_0,,¡Prométeme que me contratas!
 $tk_slum7_6470_0150_dc79_0,ACTOR,
-$tk_slum7_6480_0010_fan_0,,"En relación con la explosión del reactor mako de esta vez,"
+$tk_slum7_6480_0010_fan_0,,"En relación con la explosión del reactor mako,"
 $tk_slum7_6480_0010_fan_0,ACTOR,Presentadora
 $tk_slum7_6480_0020_fan_0,,"se ha hecho el anuncio oficial de que los ejecutores<br>son Avalancha, enemiga de la ciudadanía."
 $tk_slum7_6480_0020_fan_0,ACTOR,Presentadora
@@ -6409,7 +6409,7 @@ $tk_slum7_6500_0120_cc34_0,,"¿Un gordo o uno musculoso...?<br>En cualquier caso
 $tk_slum7_6500_0120_cc34_0,ACTOR,
 $tk_slum7_6520_0010_dc73_0,,"Mi hermana, que se mudó arriba, ha venido de visita.<br>Se ha vuelto tan elegante que me ha sorprendido."
 $tk_slum7_6520_0010_dc73_0,ACTOR,
-$tk_slum7_6520_0020_dc74_0,,Yo también quiero vivir en la placa.
+$tk_slum7_6520_0020_dc74_0,,Yo también quiero vivir en la plataforma.
 $tk_slum7_6520_0020_dc74_0,ACTOR,
 $tk_slum7_6530_0010_dp04_0,,¿Cuándo llegará la noche?
 $tk_slum7_6530_0010_dp04_0,ACTOR,
@@ -6551,17 +6551,17 @@ $tk_slum7_6660_0110_dc18_0,,Mejor la tienda de arriba.
 $tk_slum7_6660_0110_dc18_0,ACTOR,
 $tk_slum7_6660_0120_dc16_0,,"Oye, qué falta de respeto."
 $tk_slum7_6660_0120_dc16_0,ACTOR,
-$tk_slum7_6670_0010_dc19_0,,No se parece mucho a lo que se lleva<br>que se ve en la tele.
+$tk_slum7_6670_0010_dc19_0,,No se parece mucho a lo que se lleva<br>y se ve en la tele.
 $tk_slum7_6670_0010_dc19_0,ACTOR,
 $tk_slum7_6670_0020_dc17_0,,"Solo hay modelos viejos y de segunda mano.<br>Pero es barato, ¿no?"
 $tk_slum7_6670_0020_dc17_0,ACTOR,
-$tk_slum7_6680_0010_dc38_0,,Gran entrada de productos de segunda mano<br>de la placa en buen estado.
+$tk_slum7_6680_0010_dc38_0,,Gran entrada de productos de segunda mano<br>de la plataforma en buen estado.
 $tk_slum7_6680_0010_dc38_0,ACTOR,
 $tk_slum7_6680_0020_dc38_0,,Reparamos rotos y descosidos<br>a bajo precio.
 $tk_slum7_6680_0020_dc38_0,ACTOR,
 $tk_slum7_6680_0030_dc38_0,,¿Qué tal ropa bonita?
 $tk_slum7_6680_0030_dc38_0,ACTOR,
-$tk_slum7_6680_0040_dc38_0,,"Con ropa elegante, te sentirás ciudadano de la placa."
+$tk_slum7_6680_0040_dc38_0,,"Con ropa elegante, te sentirás ciudadano de la plataforma."
 $tk_slum7_6680_0040_dc38_0,ACTOR,
 $tk_slum7_6680_0050_dc38_0,,"Oye, tú.<br>¿No te pones un color más alegre?"
 $tk_slum7_6680_0050_dc38_0,ACTOR,
@@ -6593,7 +6593,7 @@ $tk_slum7_6720_0020_dc37_0,,"Creo que si me asocio contigo, Tifa,<br>podemos cre
 $tk_slum7_6720_0020_dc37_0,ACTOR,
 $tk_slum7_6730_0010_dh41_0,,En la milicia hay un experto<br>en hacer amigos de los gatos.
 $tk_slum7_6730_0010_dh41_0,ACTOR,
-$tk_slum7_6730_0020_dh41_0,,Yo también quiero hacer el gorroneo.
+$tk_slum7_6730_0020_dh41_0,,Yo también quiero hacer eso de los gatos.
 $tk_slum7_6730_0020_dh41_0,ACTOR,
 $tk_slum7_6740_0010_da08_0,,El surtido de comida es escaso.<br>A saber cuánto durarán los artículos de primera necesidad.
 $tk_slum7_6740_0010_da08_0,ACTOR,
@@ -6611,7 +6611,7 @@ $tk_slum7_6750_0110_ch14_0,,Últimamente vuelven a aumentar los gatos.
 $tk_slum7_6750_0110_ch14_0,ACTOR,
 $tk_slum7_6750_0120_ch14_0,,Hay cada vez más gatos que piden comida y es un problema.
 $tk_slum7_6750_0120_ch14_0,ACTOR,
-$tk_slum7_6760_0010_cc39_0,,El suministro del sector 1 y del 8 será desesperado.
+$tk_slum7_6760_0010_cc39_0,,El suministro del sector 1 y del 8 está prácticamente perdido.
 $tk_slum7_6760_0010_cc39_0,ACTOR,
 $tk_slum7_6760_0020_dc56_0,,"Habrá que negociar con la tienda del sector 3.<br>Si no, pediremos ayuda a Shinra..."
 $tk_slum7_6760_0020_dc56_0,ACTOR,
@@ -6659,11 +6659,11 @@ $tk_slum7_6790_0120_cc45_0,,¿Estará de moda en el Mercado del Muro?
 $tk_slum7_6790_0120_cc45_0,ACTOR,
 $tk_slum7_6790_0130_cc46_0,,Parece que no tiene reparo.
 $tk_slum7_6790_0130_cc46_0,ACTOR,
-$tk_slum7_6800_0010_dc71_0,,No poder subir hoy y encima descansar del trabajo.<br>Qué fastidio de verdad.
+$tk_slum7_6800_0010_dc71_0,,"No puedo subir, así que hoy descanso del trabajo. / Qué fastidio de verdad."
 $tk_slum7_6800_0010_dc71_0,ACTOR,
 $tk_slum7_6800_0020_dc58_0,,Así que por eso hay más ambiente que de costumbre.
 $tk_slum7_6800_0020_dc58_0,ACTOR,
-$tk_slum7_6800_0110_dc71_0,,¿Los trenes no funcionan?<br>Luego volveré a comprobarlo.
+$tk_slum7_6800_0110_dc71_0,,Pienso volver luego a comprobar si los trenes funcionan o no.
 $tk_slum7_6800_0110_dc71_0,ACTOR,
 $tk_slum7_6800_0120_dc58_0,,El sueldo que he perdido por no poder ir a trabajar.<br>Ojalá lo pagara Avalancha.
 $tk_slum7_6800_0120_dc58_0,ACTOR,
@@ -6701,7 +6701,7 @@ $tk_slum7_6840_0110_da31_0,,Dicen que los culpables de la explosión son de Aval
 $tk_slum7_6840_0110_da31_0,ACTOR,
 $tk_slum7_6840_0120_da30_0,,Ya habían causado problemas antes.<br>Lo vi en las noticias.
 $tk_slum7_6840_0120_da30_0,ACTOR,
-$tk_slum7_6850_0010_da36_0,,"Sin novedad, informando.<br>Ah, no tengo nada que reportar."
+$tk_slum7_6850_0010_da36_0,,"Sin novedad, informando. / Ah, he podido reportar algo."
 $tk_slum7_6850_0010_da36_0,ACTOR,
 $tk_slum7_6850_0020_da36_0,,"Espero hasta la noche.<br>Ah, rápido, informe, informe."
 $tk_slum7_6850_0020_da36_0,ACTOR,
@@ -6723,7 +6723,7 @@ $tk_slum7_6870_0010_da34_0,,Permitir medidas tan contundentes significa<br>que S
 $tk_slum7_6870_0010_da34_0,ACTOR,
 $tk_slum7_6870_0020_da18_0,,¿Cuánta gente se ha quedado sin trabajo?<br>Shinra tiene que protegernos bien o estamos perdidos.
 $tk_slum7_6870_0020_da18_0,ACTOR,
-$tk_slum7_6870_0030_da29_0,,Shinra al fin y al cabo es una empresa.<br>No va a protegernos todo.
+$tk_slum7_6870_0030_da29_0,,Shinra al fin y al cabo es una empresa.<br>No va a protegernos de todo.
 $tk_slum7_6870_0030_da29_0,ACTOR,
 $tk_slum7_6870_0110_da34_0,,"Si empieza de verdad la guerra contra Avalancha,<br>¿qué hacemos?"
 $tk_slum7_6870_0110_da34_0,ACTOR,
@@ -6815,7 +6815,7 @@ $tk_slum7_7000_0020_da15_0,,Tú también dijiste<br>que tenías una entrevista e
 $tk_slum7_7000_0020_da15_0,ACTOR,
 $tk_slum7_7000_0030_da14_0,,Y en el sector 4 una cita con otro hombre.
 $tk_slum7_7000_0030_da14_0,ACTOR,
-$tk_slum7_7000_0040_da15_0,,Y en el Mercado del Muro<br>el cumpleaños de otra.
+$tk_slum7_7000_0040_da15_0,,Y en el Mercado del Muro / una cita de cumpleaños con otra.
 $tk_slum7_7000_0040_da15_0,ACTOR,
 $tk_slum7_7000_0110_da14_0,,"Bueno, me alegro de que estés bien."
 $tk_slum7_7000_0110_da14_0,ACTOR,
@@ -6869,11 +6869,11 @@ $tk_slum7_7090_0220_dh38_0,,¿Cómo era?
 $tk_slum7_7090_0220_dh38_0,ACTOR,
 $tk_slum7_7090_0230_dh36_0,,Guapo.
 $tk_slum7_7090_0230_dh36_0,ACTOR,
-$tk_slum7_7120_0010_dh07_0,,El trabajo en la placa también es todo por jornadas.<br>Todos los días preocupado por el dinero.
+$tk_slum7_7120_0010_dh07_0,,El trabajo en la plataforma también es todo por jornadas.<br>Todos los días preocupado por el dinero.
 $tk_slum7_7120_0010_dh07_0,ACTOR,
 $tk_slum7_7120_0020_dh05_0,,"Aunque no sea por jornada,<br>el sueldo es bajo. Es igual."
 $tk_slum7_7120_0020_dh05_0,ACTOR,
-$tk_slum7_7120_0030_dh05_0,,"Vivir en la placa y vivir en los suburbios,<br>solo eso ya marca la diferencia."
+$tk_slum7_7120_0030_dh05_0,,"Vivir en la plataforma y vivir en los suburbios,<br>solo eso ya marca la diferencia."
 $tk_slum7_7120_0030_dh05_0,ACTOR,
 $tk_slum7_7120_0110_dh06_0,,Pensaba que si venía a Midgar<br>me haría rico.
 $tk_slum7_7120_0110_dh06_0,ACTOR,
@@ -7077,7 +7077,7 @@ $tk_slum7_7291_0020_drm1_0,,Dicen que eres bueno en los negocios.
 $tk_slum7_7291_0020_drm1_0,ACTOR,
 $tk_slum7_7292_0010_dbk1_0,,"Vaya, un hombre para todo habilidoso."
 $tk_slum7_7292_0010_dbk1_0,ACTOR,
-$tk_slum7_7292_0020_dbk1_0,,Un conocido me ha alabado.
+$tk_slum7_7292_0020_dbk1_0,,Un conocido te ha alabado.
 $tk_slum7_7292_0020_dbk1_0,ACTOR,
 $tk_slum7_7293_0010_dbl1_0,,El famoso hombre para todo.
 $tk_slum7_7293_0010_dbl1_0,ACTOR,
@@ -7117,7 +7117,7 @@ $tk_slum7_7301_0020_drm1_0,,Te llamo si tengo problemas.
 $tk_slum7_7301_0020_drm1_0,ACTOR,
 $tk_slum7_7302_0010_dbk1_0,,"¡Vaya, el mejor hombre para todo de la ciudad!"
 $tk_slum7_7302_0010_dbk1_0,ACTOR,
-$tk_slum7_7302_0020_dbk1_0,,Quédese en esta ciudad mucho tiempo.
+$tk_slum7_7302_0020_dbk1_0,,Quédate en esta ciudad mucho tiempo.
 $tk_slum7_7302_0020_dbk1_0,ACTOR,
 $tk_slum7_7303_0010_dbl1_0,,He oído hablar de tu trabajo.
 $tk_slum7_7303_0010_dbl1_0,ACTOR,
@@ -7165,7 +7165,7 @@ $tk_slum7_7313_0020_drm4_0,,"Hombre para todo,<br>¡la próxima jugamos juntos!"
 $tk_slum7_7313_0020_drm4_0,ACTOR,
 $tk_slum7_7320_0010_cce1_0,,Ese es el que se cargó a la rata mutante...
 $tk_slum7_7320_0010_cce1_0,ACTOR,
-$tk_slum7_7321_0010_dcd1_0,,El dueño de la tienda. Con esto te recuperarás.
+$tk_slum7_7321_0010_dcd1_0,,El dueño de la tienda se animará con esto.
 $tk_slum7_7321_0010_dcd1_0,ACTOR,
 $tk_slum7_7322_0010_cpg1_0,,Yo también le tenía rencor a la rata mutante.
 $tk_slum7_7322_0010_cpg1_0,ACTOR,
@@ -7279,7 +7279,7 @@ $tk_slum7_7471_0030_dl04_0,,El otro día casi me come por la cabeza.<br>Me salv�
 $tk_slum7_7471_0030_dl04_0,ACTOR,
 $tk_slum7_7471_0040_dl06_0,,Voy a ahorrar para contratar a un hombre para todo<br>por mi hermano.
 $tk_slum7_7471_0040_dl06_0,ACTOR,
-$tk_slum7_7472_0010_dl06_0,,¿También hay monstruos en la placa?
+$tk_slum7_7472_0010_dl06_0,,¿También hay monstruos en la plataforma?
 $tk_slum7_7472_0010_dl06_0,ACTOR,
 $tk_slum7_7472_0020_dl04_0,,No hay.
 $tk_slum7_7472_0020_dl04_0,ACTOR,
@@ -7373,7 +7373,7 @@ $tk_slum7_7538_0040_jdd_0,,Puedes considerarme<br>un tío pariente lejano.
 $tk_slum7_7538_0040_jdd_0,ACTOR,Padre de Johnny
 $tk_slum7_7538_0110_jdd_0,,"Ah, sí. ¿A ti te interesa<br>un carrete de cable para descender rápidamente<br>desde lo alto?"
 $tk_slum7_7538_0110_jdd_0,ACTOR,Padre de Johnny
-$tk_slum7_7538_0120_jdd_0,,"Se lo compré a un cliente que me lo pidió,<br>pero me equivoqué en una cifra."
+$tk_slum7_7538_0120_jdd_0,,"Lo pedí porque me lo encargó un cliente, / pero me equivoqué en un dígito."
 $tk_slum7_7538_0120_jdd_0,ACTOR,Padre de Johnny
 $tk_slum7_7538_0130_jdd_0,,"Incluso planeé un ""¡Tour emocionante<br>de salto desde la azotea del edificio Shinra!"","
 $tk_slum7_7538_0130_jdd_0,ACTOR,Padre de Johnny
@@ -7529,7 +7529,7 @@ $tk_slum7_7640_0120_dc47_0,,La gente empieza a darse cuenta<br>de que la explosi
 $tk_slum7_7640_0120_dc47_0,ACTOR,
 $tk_slum7_7640_0130_dc46_0,,Pongamos un límite por persona<br>a los alimentos.<br>Hay que tomar medidas pronto.
 $tk_slum7_7640_0130_dc46_0,ACTOR,
-$tk_slum7_7650_0010_cc31_0,,¿La cena de hoy la hago en el Séptimo Cielo?
+$tk_slum7_7650_0010_cc31_0,,¿Ceno hoy en el Séptimo Cielo?
 $tk_slum7_7650_0010_cc31_0,ACTOR,
 $tk_slum7_7650_0020_cc31_0,,"A veces como con Barret.<br>Parece que da miedo, pero es muy buena persona."
 $tk_slum7_7650_0020_cc31_0,ACTOR,
@@ -7721,7 +7721,7 @@ $tk_slum7_7880_0110_ch12_0,,¿Tienes medios para adoptar huérfanos?
 $tk_slum7_7880_0110_ch12_0,ACTOR,
 $tk_slum7_7880_0120_ch10_0,,Me van a contratar en una tienda del sector 7.<br>El dueño también perdió<br>a un ser querido en la guerra.
 $tk_slum7_7880_0120_ch10_0,ACTOR,
-$tk_slum7_7880_0130_ch12_0,,Hay gente que sufrió por la guerra<br>tanto en la placa como en los suburbios.
+$tk_slum7_7880_0130_ch12_0,,Hay gente que sufrió por la guerra<br>tanto en la plataforma como en los suburbios.
 $tk_slum7_7880_0130_ch12_0,ACTOR,
 $tk_slum7_7890_0010_dc20_0,,"Rosa... No, mejor blanco.<br>Pero el rojo también..."
 $tk_slum7_7890_0010_dc20_0,ACTOR,
@@ -8055,7 +8055,7 @@ $tk_slum7_8082_0010_snf_0,,Me alegro de haberme hecho amigo del jefe de sección
 $tk_slum7_8082_0010_snf_0,ACTOR,Amigo de gerente de Shinra
 $tk_slum7_8082_0020_snf_0,,"Desde que coincidimos en aquella tienda<br>del Mercado del Muro, ¿eh?"
 $tk_slum7_8082_0020_snf_0,ACTOR,Amigo de gerente de Shinra
-$tk_slum7_8082_0030_snk_0,,Eso que quede entre mi mujer y nosotros.
+$tk_slum7_8082_0030_snk_0,,Eso no se lo cuentes a mi mujer.
 $tk_slum7_8082_0030_snk_0,ACTOR,Gerente de Shinra
 $tk_slum7_8082_0040_snf_0,,Cuenta conmigo.
 $tk_slum7_8082_0040_snf_0,ACTOR,Amigo de gerente de Shinra
@@ -8135,9 +8135,9 @@ $tk_slum7_8103_0050_mbn_0,,Decía algo de experimentos.<br>Las cosas difíciles 
 $tk_slum7_8103_0050_mbn_0,ACTOR,
 $tk_slum7_8104_0010_mbn_0,,¿Mañana abrirá el Séptimo Cielo?
 $tk_slum7_8104_0010_mbn_0,ACTOR,
-$tk_slum7_8104_0020_mbn_0,,La comida de Tifa<br>me dan ganas irreprimibles de comerla.
+$tk_slum7_8104_0020_mbn_0,,La comida de Tifa / me da ganas irreprimibles de comerla.
 $tk_slum7_8104_0020_mbn_0,ACTOR,
-$tk_slum7_8110_0010_mbn_0,,¿Debería ir a la placa...?
+$tk_slum7_8110_0010_mbn_0,,¿Debería ir a la plataforma...?
 $tk_slum7_8110_0010_mbn_0,ACTOR,
 $tk_slum7_8110_0020_mbn_0,,"Quiero ir arriba, pero no quiero ir."
 $tk_slum7_8110_0020_mbn_0,ACTOR,
@@ -8147,7 +8147,7 @@ $tk_slum7_8111_0020_mbn_0,,"Por fin ha funcionado el tren, pero..."
 $tk_slum7_8111_0020_mbn_0,ACTOR,
 $tk_slum7_8112_0010_mbn_0,,Quiero preguntar a alguien que venga de arriba.
 $tk_slum7_8112_0010_mbn_0,ACTOR,
-$tk_slum7_8112_0020_mbn_0,,Puede que los de la placa huyan hacia aquí.
+$tk_slum7_8112_0020_mbn_0,,Puede que los de la plataforma huyan hacia aquí.
 $tk_slum7_8112_0020_mbn_0,ACTOR,
 $tk_slum7_8113_0010_mbn_0,,¿Debería subir o no?
 $tk_slum7_8113_0010_mbn_0,ACTOR,
@@ -8219,9 +8219,9 @@ $tk_slum7_8124_0030_mbn_0,,Ojalá vuelva sano y salvo.
 $tk_slum7_8124_0030_mbn_0,ACTOR,
 $tk_slum7_8125_0010_mbn_0,,"Pase lo que pase,<br>los empleados de Shinra van a la empresa."
 $tk_slum7_8125_0010_mbn_0,ACTOR,
-$tk_slum7_8125_0020_mbn_0,,Así que vas a la placa.
+$tk_slum7_8125_0020_mbn_0,,Así que vas a la plataforma.
 $tk_slum7_8125_0020_mbn_0,ACTOR,
-$tk_slum7_8125_0030_mbn_0,,"Cuando llegue el tren al sector 2, tengo que cogerlo."
+$tk_slum7_8125_0030_mbn_0,,"Cuando llegue el tren que va al sector 2, tengo que cogerlo."
 $tk_slum7_8125_0030_mbn_0,ACTOR,
 $tk_slum7_8126_0010_mbn_0,,"Si no vuelvo,<br>consulta con Biggs.<br>Él te llevará a la Casa de las Hojas."
 $tk_slum7_8126_0010_mbn_0,ACTOR,
@@ -8237,13 +8237,13 @@ $tk_slum7_8127_0030_mbn_0,,"Y si Shinra atrapa a Avalancha<br>y detiene las expl
 $tk_slum7_8127_0030_mbn_0,ACTOR,
 $tk_slum7_8128_0010_mbn_0,,Qué rica la comida del puesto.
 $tk_slum7_8128_0010_mbn_0,ACTOR,
-$tk_slum7_8128_0020_mbn_0,,¿Puedo volver a la placa mañana?
+$tk_slum7_8128_0020_mbn_0,,¿Puedo volver a la plataforma mañana?
 $tk_slum7_8128_0020_mbn_0,ACTOR,
 $tk_slum7_8129_0010_mbn_0,,Shinra impedirá la explosión.
 $tk_slum7_8129_0010_mbn_0,ACTOR,
 $tk_slum7_8129_0020_mbn_0,,Claro. Mañana vuelvo al sector 8.
 $tk_slum7_8129_0020_mbn_0,ACTOR,
-$tk_slum7_8130_0010_mbn_0,,¿Vas a la placa?
+$tk_slum7_8130_0010_mbn_0,,¿Vas a la plataforma?
 $tk_slum7_8130_0010_mbn_0,ACTOR,
 $tk_slum7_8130_0020_mbn_0,,Me lo pensaré un poco más.
 $tk_slum7_8130_0020_mbn_0,ACTOR,
@@ -8357,7 +8357,7 @@ $tk_slum7_8150_0020_mbn_0,,"No lo sé bien, pero da miedo."
 $tk_slum7_8150_0020_mbn_0,ACTOR,
 $tk_slum7_8151_0010_mbn_0,,"En la tele decían algo de una guerra, ¿no?"
 $tk_slum7_8151_0010_mbn_0,ACTOR,
-$tk_slum7_8151_0020_mbn_0,,No quiero ir a la placa.
+$tk_slum7_8151_0020_mbn_0,,No quiero ir a la plataforma.
 $tk_slum7_8151_0020_mbn_0,ACTOR,
 $tk_slum7_8152_0010_mbn_0,,Avalancha era nuestro enemigo.
 $tk_slum7_8152_0010_mbn_0,ACTOR,
@@ -8389,7 +8389,7 @@ $tk_slum7_8158_0020_mbn_0,,Parece que arriba el ambiente es malísimo.
 $tk_slum7_8158_0020_mbn_0,ACTOR,
 $tk_slum7_8159_0010_mbn_0,,Otra vez va a pasar algo terrible.
 $tk_slum7_8159_0010_mbn_0,ACTOR,
-$tk_slum7_8159_0020_mbn_0,,Los de la placa seguro que están aterrados.
+$tk_slum7_8159_0020_mbn_0,,Los de la plataforma seguro que están aterrados.
 $tk_slum7_8159_0020_mbn_0,ACTOR,
 $tk_slum7_8160_0010_mbn_0,,"Todos saben lo del aviso de explosión, ¿eh?"
 $tk_slum7_8160_0010_mbn_0,ACTOR,
@@ -8401,7 +8401,7 @@ $tk_slum7_8161_0020_mbn_0,,Quizá Shinra debería replantearse muchas cosas.
 $tk_slum7_8161_0020_mbn_0,ACTOR,
 $tk_slum7_8162_0010_mbn_0,,Puede que aumente la gente que quiera vivir en los suburbios.
 $tk_slum7_8162_0010_mbn_0,ACTOR,
-$tk_slum7_8162_0020_mbn_0,,"No, no.<br>No renunciarán al estatus de residente de la placa."
+$tk_slum7_8162_0020_mbn_0,,"No, no.<br>No renunciarán al estatus de residente de la plataforma."
 $tk_slum7_8162_0020_mbn_0,ACTOR,
 $tk_slum7_8162_0030_mbn_0,,¿Dónde la volarán?
 $tk_slum7_8162_0030_mbn_0,ACTOR,
@@ -8447,9 +8447,9 @@ $tk_slum7_8181_0020_mbn_0,,Gracias.
 $tk_slum7_8181_0020_mbn_0,ACTOR,
 $tk_slum7_8182_0010_mbn_0,,¿Cuándo vuelve la moto?
 $tk_slum7_8182_0010_mbn_0,ACTOR,
-$tk_slum7_8182_0020_mbn_0,,"La han llevado a la placa,<br>así que parece que mañana o después."
+$tk_slum7_8182_0020_mbn_0,,"La han llevado a la plataforma,<br>así que parece que mañana o después."
 $tk_slum7_8182_0020_mbn_0,ACTOR,
-$tk_slum7_8182_0030_mbn_0,,¿A la placa?<br>¿Cómo la habrán llevado?
+$tk_slum7_8182_0030_mbn_0,,¿A la plataforma?<br>¿Cómo la habrán llevado?
 $tk_slum7_8182_0030_mbn_0,ACTOR,
 $tk_slum7_8190_0010_mbn_0,,De repente Barret y los demás se han puesto a luchar.<br>Qué susto.
 $tk_slum7_8190_0010_mbn_0,ACTOR,
@@ -8547,7 +8547,7 @@ $tk_slum7_8217_0020_mbn_0,,Mientras usemos mako.
 $tk_slum7_8217_0020_mbn_0,ACTOR,
 $tk_slum7_8217_0030_mbn_0,,No se puede vivir sin mako.
 $tk_slum7_8217_0030_mbn_0,ACTOR,
-$tk_slum7_8218_0010_mbn_0,,Puede que todos empiecen a pensar<br>que los suburbios son más seguros que la placa.
+$tk_slum7_8218_0010_mbn_0,,Puede que todos empiecen a pensar<br>que los suburbios son más seguros que la plataforma.
 $tk_slum7_8218_0010_mbn_0,ACTOR,
 $tk_slum7_8218_0020_mbn_0,,"Si las empresas y fábricas se trasladan aquí,<br>los suburbios subirán de categoría."
 $tk_slum7_8218_0020_mbn_0,ACTOR,
@@ -8561,7 +8561,7 @@ $tk_slum7_8221_0010_mbn_0,,La entrevista en la empresa del sector 1<br>me la rec
 $tk_slum7_8221_0010_mbn_0,ACTOR,
 $tk_slum7_8221_0020_mbn_0,,A mí también me salió mal el trabajo del sector 8.
 $tk_slum7_8221_0020_mbn_0,ACTOR,
-$tk_slum7_8221_0030_mbn_0,,Dicen que cubrieron las plazas con los de la placa.
+$tk_slum7_8221_0030_mbn_0,,Dicen que cubrieron las plazas con los de la plataforma.
 $tk_slum7_8221_0030_mbn_0,ACTOR,
 $tk_slum7_8221_0040_mbn_0,,Es el mismo motivo.
 $tk_slum7_8221_0040_mbn_0,ACTOR,
@@ -8593,7 +8593,7 @@ $tk_slum7_8231_0010_mbn_0,,¿Es verdad que han salido monstruos<br>junto al Sép
 $tk_slum7_8231_0010_mbn_0,ACTOR,
 $tk_slum7_8231_0020_mbn_0,,Quería ver a Barret y los demás<br>luchando.
 $tk_slum7_8231_0020_mbn_0,ACTOR,
-$tk_slum7_8232_0010_mbn_0,,Hoy es el día de las elecciones.
+$tk_slum7_8232_0010_mbn_0,,Hoy toca quedarse a la espera.
 $tk_slum7_8232_0010_mbn_0,ACTOR,
 $tk_slum7_8232_0020_mbn_0,,"Si la vuelan,<br>tendremos que evacuar, ¿no?"
 $tk_slum7_8232_0020_mbn_0,ACTOR,
@@ -8615,5 +8615,5 @@ $tk_slum7_8236_0020_mbn_0,,El trabajo de correr la voz<br>de la noticia del avis
 $tk_slum7_8236_0020_mbn_0,ACTOR,
 $tk_slum7_8236_0030_mbn_0,,¿Tú también lo has hecho?
 $tk_slum7_8236_0030_mbn_0,ACTOR,
-$tk_slum7_8236_0040_mbn_0,,"Claro.<br>Estaba rico, pero era un trabajo raro."
+$tk_slum7_8236_0040_mbn_0,,"Claro. / Pagaban bien, pero era un trabajo raro."
 $tk_slum7_8236_0040_mbn_0,ACTOR,

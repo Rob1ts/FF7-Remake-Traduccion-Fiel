@@ -552,7 +552,7 @@ $ev_psbl0_0220_0140_scr_0,,Os enseñaré algo<br>mucho más divertido que un hol
 $ev_psbl0_0220_0140_scr_0,ACTOR,Escarlata
 $ev_psbl0_0220_0150_snn_0,,¿Qué pretendes?
 $ev_psbl0_0220_0150_snn_0,ACTOR,Sonon
-$ev_psbl0_0220_0160_scr_0,,"Vaya, no pongáis esa cara de miedo."
+$ev_psbl0_0220_0160_scr_0,,"Vaya, no pongáis esa cara tan feroz."
 $ev_psbl0_0220_0160_scr_0,ACTOR,Escarlata
 $ev_psbl0_0220_0162_snn_0,,
 $ev_psbl0_0220_0162_snn_0,ACTOR,
@@ -574,7 +574,7 @@ $ev_psbl0_0220_0210_yfi_0,,"Pero no nos queda otra, ¿no?"
 $ev_psbl0_0220_0210_yfi_0,ACTOR,Yuffie
 $ev_psbl0_0220_0220_snn_0,,Me alegra que opinemos lo mismo.
 $ev_psbl0_0220_0220_snn_0,ACTOR,Sonon
-$ev_psbl0_0310_0010_yfi_0,,¿Aquí?
+$ev_psbl0_0310_0010_yfi_0,,¿Dónde estamos?
 $ev_psbl0_0310_0010_yfi_0,ACTOR,Yuffie
 $ev_psbl0_0310_0020_yfi_0,,"Eso parece inacabado, ¿no?"
 $ev_psbl0_0310_0020_yfi_0,ACTOR,Yuffie
@@ -696,7 +696,7 @@ $ev_psbl0_0430_0030_snn_0,,
 $ev_psbl0_0430_0030_snn_0,ACTOR,
 $ev_psbl0_0430_0040_yfi_0,,"Sonon, ya basta."
 $ev_psbl0_0430_0040_yfi_0,ACTOR,Yuffie
-$ev_psbl0_0430_0050_yfi_0,,"Más importante, señora..."
+$ev_psbl0_0430_0050_yfi_0,,"Es más, señora..."
 $ev_psbl0_0430_0050_yfi_0,ACTOR,Yuffie
 $ev_psbl0_0430_0060_yfi_0,,¿Dónde está la materia suprema?
 $ev_psbl0_0430_0060_yfi_0,ACTOR,Yuffie
@@ -714,7 +714,7 @@ $ev_psbl0_0430_0110_snn_0,,Voy a echar un vistazo.
 $ev_psbl0_0430_0110_snn_0,ACTOR,Sonon
 $ev_psbl0_0430_0120_yfi_0,,Vuelve enseguida.
 $ev_psbl0_0430_0120_yfi_0,ACTOR,Yuffie
-$ev_psbl0_0430_0130_scr_0,,Es cierto que hemos preparado<br>una materia magnífica.
+$ev_psbl0_0430_0130_scr_0,,Es cierto que hemos estado preparando / una materia magnífica.
 $ev_psbl0_0430_0130_scr_0,ACTOR,Escarlata
 $ev_psbl0_0430_0140_scr_0,,Pero aún no está terminada.
 $ev_psbl0_0430_0140_scr_0,ACTOR,Escarlata
@@ -722,7 +722,7 @@ $ev_psbl0_0430_0150_yfi_0,,Mentira. No me lo creo.
 $ev_psbl0_0430_0150_yfi_0,ACTOR,Yuffie
 $ev_psbl0_0430_0160_scr_0,,Es verdad.
 $ev_psbl0_0430_0160_scr_0,ACTOR,Escarlata
-$ev_psbl0_0430_0170_scr_0,,Nos ocupamos en otros asuntos<br>y aplazamos el experimento.
+$ev_psbl0_0430_0170_scr_0,,Estuvimos ocupados con otros asuntos<br>y aplazamos el experimento.
 $ev_psbl0_0430_0170_scr_0,ACTOR,Escarlata
 $ev_psbl0_0430_0180_yfi_0,,¿Otros asuntos?
 $ev_psbl0_0430_0180_yfi_0,ACTOR,Yuffie
@@ -1471,7 +1471,7 @@ $pv_psbl0_1200_0100_yfi_0,,"Sí, tienes razón.<br>Dejemos este tema."
 $pv_psbl0_1200_0100_yfi_0,ACTOR,Yuffie
 $pv_psbl0_1200_0110_yfi_0,,Solo consigo cabrearme.
 $pv_psbl0_1200_0110_yfi_0,ACTOR,Yuffie
-$pv_psbl0_1200_0120_yfi_0,,Más importante...
+$pv_psbl0_1200_0120_yfi_0,,Es más...
 $pv_psbl0_1200_0120_yfi_0,ACTOR,Yuffie
 $pv_psbl0_1300_0010_scr_0,,Qué aburridas son las conversaciones de provincianos.
 $pv_psbl0_1300_0010_scr_0,ACTOR,Escarlata

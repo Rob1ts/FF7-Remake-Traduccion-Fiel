@@ -298,7 +298,7 @@ $ba_mako1_5010_3050_0020_blt_0,,¿No hay más remedio que esconderse?
 $ba_mako1_5010_3050_0020_blt_0,ACTOR,Barret
 $ba_mako1_5010_3050_0030_cld_0,,"Si quieres que te dé, allá tú."
 $ba_mako1_5010_3050_0030_cld_0,ACTOR,Cloud
-$ba_mako1_5010_3060_0010_cld_0,,Está preparando el disparo. No falles al escapar.
+$ba_mako1_5010_3060_0010_cld_0,,Está preparando el disparo. No te quedes sin escapar.
 $ba_mako1_5010_3060_0010_cld_0,ACTOR,Cloud
 $ba_mako1_5010_3060_0020_blt_0,,Preocúpate por ti.
 $ba_mako1_5010_3060_0020_blt_0,ACTOR,Barret
@@ -360,7 +360,7 @@ $ba_mako1_5010_4010_0010_blt_0,,"Eh, algo le pasa."
 $ba_mako1_5010_4010_0010_blt_0,ACTOR,Barret
 $ba_mako1_5010_4010_0020_cld_0,,"¿Se autorrepara?<br>Date prisa, acabemos antes de que se cure."
 $ba_mako1_5010_4010_0020_cld_0,ACTOR,Cloud
-$ba_mako1_5010_4010_0030_blt_0,,¡Eso es! ¡Me estoy encendiendo!
+$ba_mako1_5010_4010_0030_blt_0,,¡Eso es! ¡Me estoy viniendo arriba!
 $ba_mako1_5010_4010_0030_blt_0,ACTOR,Barret
 $ba_mako1_5010_4020_0010_cld_0,,"La oportunidad llega cuando muestra un hueco.<br>Hasta entonces, aguanta."
 $ba_mako1_5010_4020_0010_cld_0,ACTOR,Cloud
@@ -766,7 +766,7 @@ $ev_mako1_0250_0081_blt_0,,
 $ev_mako1_0250_0081_blt_0,ACTOR,
 $ev_mako1_0250_0090_cld_0,,Preocúpate menos por el futuro del planeta<br>y más por los próximos cinco segundos.
 $ev_mako1_0250_0090_cld_0,ACTOR,Cloud
-$ev_mako1_0250_0090_cld_1,,Me encantaría oírte gritar.
+$ev_mako1_0250_0090_cld_1,,Me daría escalofríos oírte gritar.
 $ev_mako1_0250_0090_cld_1,ACTOR,Cloud
 $ev_mako1_0250_0100_jec_0,,
 $ev_mako1_0250_0100_jec_0,ACTOR,
@@ -818,7 +818,7 @@ $ev_mako1_0340_0040_blt_1,,Si quieres ser de los nuestros...
 $ev_mako1_0340_0040_blt_1,ACTOR,Barret
 $ev_mako1_0340_0040_blt_2,,Que seas amigo de Tifa no basta para confiar en ti.
 $ev_mako1_0340_0040_blt_2,ACTOR,Barret
-$ev_mako1_0340_0050_cld_0,,No me lo repitas.<br>Solo me han contratado.
+$ev_mako1_0340_0050_cld_0,,No me hagas repetirlo. / Solo me han contratado.
 $ev_mako1_0340_0050_cld_0,ACTOR,Cloud
 $ev_mako1_0340_0060_blt_0,,Entonces hazlo y cállate.
 $ev_mako1_0340_0060_blt_0,ACTOR,Barret
@@ -1102,7 +1102,7 @@ $pv_mako1_0993_0060_sys_0,,
 $pv_mako1_0993_0060_sys_0,ACTOR,
 $pv_mako1_8010_0010_jec_0,,"Eso, eso. Así."
 $pv_mako1_8010_0010_jec_0,ACTOR,Jessie
-$pv_mako1_8011_0010_jec_0,,Tienes margen.
+$pv_mako1_8011_0010_jec_0,,Vas sobrado.
 $pv_mako1_8011_0010_jec_0,ACTOR,Jessie
 $pv_mako1_8012_0010_jec_0,,Como era de esperar de un ex-SOLDIER.
 $pv_mako1_8012_0010_jec_0,ACTOR,Jessie

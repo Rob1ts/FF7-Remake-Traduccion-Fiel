@@ -324,7 +324,7 @@ $ev_town7_1240_0040_jec_0,,"Bueno, aprobado, pero por los pelos."
 $ev_town7_1240_0040_jec_0,ACTOR,Jessie
 $ev_town7_1240_0050_cld_0,,Me da igual.
 $ev_town7_1240_0050_cld_0,ACTOR,Cloud
-$ev_town7_1240_0060_jec_0,,Podrías haber ido más rápido.
+$ev_town7_1240_0060_jec_0,,Podrías haberle dado más caña.
 $ev_town7_1240_0060_jec_0,ACTOR,Jessie
 $ev_town7_1240_0070_cld_0,,Te caerías.
 $ev_town7_1240_0070_cld_0,ACTOR,Cloud
@@ -338,7 +338,7 @@ $ev_town7_1240_0100_jec_0,,
 $ev_town7_1240_0100_jec_0,ACTOR,
 $ev_town7_1240_0110_cld_0,,¿Qué?
 $ev_town7_1240_0110_cld_0,ACTOR,Cloud
-$ev_town7_1240_0120_jec_0,,Creo que se me ha escapado algo.
+$ev_town7_1240_0120_jec_0,,Creo que casi me caigo.
 $ev_town7_1240_0120_jec_0,ACTOR,Jessie
 $ev_town7_1240_0130_cld_0,,
 $ev_town7_1240_0130_cld_0,ACTOR,
@@ -510,7 +510,7 @@ $ev_town7_2180_0130_jec_0,,"¡Eso, eso! ¡Como buen SOLDIER!"
 $ev_town7_2180_0130_jec_0,ACTOR,Jessie
 $ev_town7_2180_0140_wed_0,,Eh... ¿entonces esta vez comemos pizza con los de Shinra?
 $ev_town7_2180_0140_wed_0,ACTOR,Wedge
-$ev_town7_2180_0150_big_0,,Que te muevas según lo que has comido.
+$ev_town7_2180_0150_big_0,,Que te muevas para bajar lo que has comido.
 $ev_town7_2180_0150_big_0,ACTOR,Biggs
 $ev_town7_2180_0155_wed_0,,
 $ev_town7_2180_0155_wed_0,ACTOR,
@@ -526,7 +526,7 @@ $ev_town7_2180_0190_big_0,,Confiar en el SOLDIER es jugársela a la fuerza bruta
 $ev_town7_2180_0190_big_0,ACTOR,Biggs
 $ev_town7_2180_0200_cld_0,,¿Cuánto tiempo necesitas?
 $ev_town7_2180_0200_cld_0,ACTOR,Cloud
-$ev_town7_2180_0210_jec_0,,No creo que mucho.
+$ev_town7_2180_0210_jec_0,,No creo que tarde mucho.
 $ev_town7_2180_0210_jec_0,ACTOR,Jessie
 $ev_town7_2180_0220_jec_0,,"Cuando termine, lanzaré otra bengala. Nos vemos en el descampado de más adelante."
 $ev_town7_2180_0220_jec_0,ACTOR,Jessie
@@ -768,7 +768,7 @@ $ev_town7_2370_0060_cld_0,,¿Podéis?
 $ev_town7_2370_0060_cld_0,ACTOR,Cloud
 $ev_town7_2370_0070_big_0,,¡Claro!
 $ev_town7_2370_0070_big_0,ACTOR,Biggs
-$ev_town7_2370_0080_wed_0,,¡Deja que nosotros!
+$ev_town7_2370_0080_wed_0,,¡Deja que nos encarguemos nosotros!
 $ev_town7_2370_0080_wed_0,ACTOR,Wedge
 $ev_town7_2370_0090_wed_0,,Mira lo que he encontrado. ¡Esto va a hacer boom!
 $ev_town7_2370_0090_wed_0,ACTOR,Wedge
@@ -1090,7 +1090,7 @@ $ev_town7_2420_0170_cld_0,,No.
 $ev_town7_2420_0170_cld_0,ACTOR,Cloud
 $ev_town7_2420_0180_wed_0,,"Qué duro eres, hermano."
 $ev_town7_2420_0180_wed_0,ACTOR,Wedge
-$ev_town7_2420_0190_cld_0,,¿Quién es tu hermano?
+$ev_town7_2420_0190_cld_0,,¿A quién llamas hermano?
 $ev_town7_2420_0190_cld_0,ACTOR,Cloud
 $ev_town7_2420_0200_wed_0,,
 $ev_town7_2420_0200_wed_0,ACTOR,
@@ -1272,7 +1272,7 @@ $ev_town7_8030_0108_wed_0,,
 $ev_town7_8030_0108_wed_0,ACTOR,
 $ev_town7_8030_0110_cld_0,,Esto pinta mal.
 $ev_town7_8030_0110_cld_0,ACTOR,Cloud
-$level_town7_sys_putback,,Dejarlo donde estaba.
+$level_town7_sys_putback,,Dejarla donde estaba.
 $level_town7_sys_putback,ACTOR,
 $level_town7_sys_read,,Leer la carta.
 $level_town7_sys_read,ACTOR,
@@ -1718,7 +1718,7 @@ $pv_town7_bike0b0232_0020_big_0,,¿Y tú qué eres de Cloud?
 $pv_town7_bike0b0232_0020_big_0,ACTOR,Biggs
 $pv_town7_bike0b0232_0030_jec_0,,¿Que qué soy? No me digas que tienes celos.
 $pv_town7_bike0b0232_0030_jec_0,ACTOR,Jessie
-$pv_town7_bike0b0232_0040_big_0,,No tengo nada.
+$pv_town7_bike0b0232_0040_big_0,,No estoy celoso.
 $pv_town7_bike0b0232_0040_big_0,ACTOR,Biggs
 $pv_town7_bike0b0233_0010_wed_0,,Uf... creo que ya no puedo más.
 $pv_town7_bike0b0233_0010_wed_0,ACTOR,Wedge
@@ -2242,7 +2242,7 @@ $tk_town7_0190_0030_big_0,,¿Para qué volvemos?
 $tk_town7_0190_0030_big_0,ACTOR,Biggs
 $tk_town7_0192_0010_big_0,,"Oye, ¿adónde vas?"
 $tk_town7_0192_0010_big_0,ACTOR,Biggs
-$tk_town7_0192_0030_big_0,,"No te metas por ahí, ¿eh?"
+$tk_town7_0192_0030_big_0,,"No andes merodeando, ¿eh?"
 $tk_town7_0192_0030_big_0,ACTOR,Biggs
 $tk_town7_0195_0010_wed_0,,Por ahí es peligroso.
 $tk_town7_0195_0010_wed_0,ACTOR,Wedge

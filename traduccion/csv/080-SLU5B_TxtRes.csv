@@ -354,7 +354,7 @@ $ev_slu5b_0070_0210_cld_0,,Si le damos a eso...
 $ev_slu5b_0070_0210_cld_0,ACTOR,Cloud
 $ev_slu5b_0210_0010_kb02_0,,
 $ev_slu5b_0210_0010_kb02_0,ACTOR,
-$ev_slu5b_0210_0010_kb02_1,,Se ha escapado al tejado. ¿Lo perseguimos?
+$ev_slu5b_0210_0010_kb02_1,,Se ha escapado al desván. ¿Lo perseguimos?
 $ev_slu5b_0210_0010_kb02_1,ACTOR,Centinela
 $ev_slu5b_0210_0015_ren_0,,
 $ev_slu5b_0210_0015_ren_0,ACTOR,
@@ -764,7 +764,7 @@ $ev_slu5b_1390_0095_cld_0,,
 $ev_slu5b_1390_0095_cld_0,ACTOR,
 $ev_slu5b_1390_0100_ir2_0,,A... u... aaah.
 $ev_slu5b_1390_0100_ir2_0,ACTOR,
-$ev_slu5b_1390_0110_art_0,,"Cloud, anímate. Anímate."
+$ev_slu5b_1390_0110_art_0,,"¡Cloud, aguanta, aguanta!"
 $ev_slu5b_1390_0110_art_0,ACTOR,Aeris
 $ev_slu5b_1390_0120_cld_0,,Aeris... ¿conoces a Sefirot?
 $ev_slu5b_1390_0120_cld_0,ACTOR,Cloud
@@ -1206,7 +1206,7 @@ $ev_slu5b_2520_0120_cld_0,,¿Y eso qué importa?
 $ev_slu5b_2520_0120_cld_0,ACTOR,Cloud
 $ev_slu5b_2520_0130_art_0,,Nada. Pensaba que erais iguales.
 $ev_slu5b_2520_0130_art_0,ACTOR,Aeris
-$ev_slu5b_2520_0140_cld_0,,¿Iguales? ¿A quién?
+$ev_slu5b_2520_0140_cld_0,,¿Iguales? ¿Con quién?
 $ev_slu5b_2520_0140_cld_0,ACTOR,Cloud
 $ev_slu5b_2520_0150_art_0,,A la primera persona de la que me enamoré.
 $ev_slu5b_2520_0150_art_0,ACTOR,Aeris
@@ -1524,7 +1524,7 @@ $ev_slu5b_3170_0090_cld_0,,No somos clientes.
 $ev_slu5b_3170_0090_cld_0,ACTOR,Cloud
 $ev_slu5b_3170_0100_mom_0,,"¿Ah, no?"
 $ev_slu5b_3170_0100_mom_0,ACTOR,Madame M
-$ev_slu5b_3170_0110_art_0,,Queríamos que recomendara a...<br>a la señorita para la audición de Corneo.
+$ev_slu5b_3170_0110_art_0,,Queríamos que me recomendara / para la audición de Corneo.
 $ev_slu5b_3170_0110_art_0,ACTOR,Aeris
 $ev_slu5b_3170_0120_mom_0,,"Espera, espera. Cállate un momento.<br>¡No abras la boca sin permiso!"
 $ev_slu5b_3170_0120_mom_0,ACTOR,Madame M
@@ -1546,7 +1546,7 @@ $ev_slu5b_3170_0190_mom_0,,Esto es una casa de masajes manuales.<br>Aquí se viv
 $ev_slu5b_3170_0190_mom_0,ACTOR,Madame M
 $ev_slu5b_3170_0200_mom_0,,¿No habéis venido como clientes?
 $ev_slu5b_3170_0200_mom_0,ACTOR,Madame M
-$ev_slu5b_3170_0200_mom_1,,¡Sois unos...!
+$ev_slu5b_3170_0200_mom_1,,¡¿Pero qué os habéis creído?!
 $ev_slu5b_3170_0200_mom_1,ACTOR,Madame M
 $ev_slu5b_3170_0200_mom_2,,"Si tenéis un favor que pedir, primero<br>dejaros masajear como clientes, ¿no?"
 $ev_slu5b_3170_0200_mom_2,ACTOR,Madame M
@@ -1726,7 +1726,7 @@ $ev_slu5b_3290_0080_soc_0,,"En el coliseo subterráneo, sin duda."
 $ev_slu5b_3290_0080_soc_0,ACTOR,Scotch
 $ev_slu5b_3290_0090_koc_0,,El premio del campeón es nada menos que 1.000.000 de guiles.<br>La única regla: ¡derribar al adversario!
 $ev_slu5b_3290_0090_koc_0,ACTOR,Kotch
-$ev_slu5b_3290_0100_soc_0,,Hasta no dejarle ni un rasguño.
+$ev_slu5b_3290_0100_soc_0,,Hasta no dejarle ni un trozo de piel intacta.
 $ev_slu5b_3290_0100_soc_0,ACTOR,Scotch
 $ev_slu5b_3290_0110_koc_0,,Machacarlo.
 $ev_slu5b_3290_0110_koc_0,ACTOR,Kotch
@@ -1748,7 +1748,7 @@ $ev_slu5b_3290_0190_soc_0,,¡Damos comienzo a la Copa Corneo!
 $ev_slu5b_3290_0190_soc_0,ACTOR,Scotch
 $ev_slu5b_3310_0010_soc_0,,"Y ahora, ¡nada menos que una pareja!"
 $ev_slu5b_3310_0010_soc_0,ACTOR,Scotch
-$ev_slu5b_3310_0020_koc_0,,Qué falta de respeto.
+$ev_slu5b_3310_0020_koc_0,,¡Qué fuera de lugar!
 $ev_slu5b_3310_0020_koc_0,ACTOR,Kotch
 $ev_slu5b_3310_0030_soc_0,,"Y además, su primera participación."
 $ev_slu5b_3310_0030_soc_0,ACTOR,Scotch
@@ -1918,7 +1918,7 @@ $ev_slu5b_3340_0010_sum_0,,No lo haces mal.
 $ev_slu5b_3340_0010_sum_0,ACTOR,"Sam, el experto en chocobos"
 $ev_slu5b_3340_0020_mom_0,,Claro. Yo lo he masajeado.
 $ev_slu5b_3340_0020_mom_0,ACTOR,Madame M
-$ev_slu5b_3340_0020_mom_1,,"Y además, esas manos<br>han cruzado una o dos líneas de la muerte."
+$ev_slu5b_3340_0020_mom_1,,"Y además, esas manos<br>ha rozado la muerte en más de una ocasión."
 $ev_slu5b_3340_0020_mom_1,ACTOR,Madame M
 $ev_slu5b_3340_0030_sum_0,,En esta ciudad no es nada raro.
 $ev_slu5b_3340_0030_sum_0,ACTOR,"Sam, el experto en chocobos"
@@ -1962,7 +1962,7 @@ $ev_slu5b_3360_0050_soc_0,,"Primero, la pareja sorpresa que, aunque menuda,<br>h
 $ev_slu5b_3360_0050_soc_0,ACTOR,Scotch
 $ev_slu5b_3360_0060_soc_0,,¡Nos han hecho disfrutar de lo lindo!<br>Una pareja asombrosa.
 $ev_slu5b_3360_0060_soc_0,ACTOR,Scotch
-$ev_slu5b_3360_0060_soc_1,,Recomendada por la señora Mam:<br>¡entran Cloud y Aeris!
+$ev_slu5b_3360_0060_soc_1,,Recomendada por la Madame M:<br>¡entran Cloud y Aeris!
 $ev_slu5b_3360_0060_soc_1,ACTOR,Scotch
 $ev_slu5b_3360_0062_cld_0,,
 $ev_slu5b_3360_0062_cld_0,ACTOR,
@@ -2020,7 +2020,7 @@ $ev_slu5b_3370_0054_sum_0,,
 $ev_slu5b_3370_0054_sum_0,ACTOR,"Sam, el experto en chocobos"
 $ev_slu5b_3370_0060_mom_0,,"Bueno, voy a cobrar el premio."
 $ev_slu5b_3370_0060_mom_0,ACTOR,Madame M
-$ev_slu5b_3370_0070_rez_0,,"Sobre eso, Mam. Lo siento."
+$ev_slu5b_3370_0070_rez_0,,"Sobre eso, Madame M. Lo siento."
 $ev_slu5b_3370_0070_rez_0,ACTOR,Leslie
 $ev_slu5b_3370_0080_rez_0,,"Por orden de Corneo,<br>hay que hacer otro combate."
 $ev_slu5b_3370_0080_rez_0,ACTOR,Leslie
@@ -2252,7 +2252,7 @@ $ev_slu5b_3563_0236_sum_0,,
 $ev_slu5b_3563_0236_sum_0,ACTOR,
 $ev_slu5b_3563_0237_mom_0,,
 $ev_slu5b_3563_0237_mom_0,ACTOR,
-$ev_slu5b_3563_0240_ani_0,,Bien. Me has llegado.
+$ev_slu5b_3563_0240_ani_0,,Bien. Me has conquistado.
 $ev_slu5b_3563_0240_ani_0,ACTOR,Andreas
 $ev_slu5b_3563_0250_ani_0,,Está bien.
 $ev_slu5b_3563_0250_ani_0,ACTOR,Andreas
@@ -2304,7 +2304,7 @@ $ev_slu5b_3700_0008_cld_0,,
 $ev_slu5b_3700_0008_cld_0,ACTOR,
 $ev_slu5b_3700_0010_art_0,,¿Qué es este olor tan dulce?
 $ev_slu5b_3700_0010_art_0,ACTOR,Aeris
-$ev_slu5b_3700_0010_art_1,,Como si mareara.
+$ev_slu5b_3700_0010_art_1,,Como si me fuera a marear.
 $ev_slu5b_3700_0010_art_1,ACTOR,Aeris
 $ev_slu5b_3700_0020_cld_0,,¡Es gas!
 $ev_slu5b_3700_0020_cld_0,ACTOR,Cloud
@@ -2462,7 +2462,7 @@ $ev_slu5b_3710_0380_tif_0,,"Pero Aeris,<br>no puedo meterte en esto."
 $ev_slu5b_3710_0380_tif_0,ACTOR,Tifa
 $ev_slu5b_3710_0390_cld_0,,Esa clase de miramientos seguramente sea inútil.
 $ev_slu5b_3710_0390_cld_0,ACTOR,Cloud
-$ev_slu5b_3710_0400_art_0,,"Ah, Cloud.<br>Empiezo a entenderte."
+$ev_slu5b_3710_0400_art_0,,"Ah, Cloud. / Vas empezando a entenderme."
 $ev_slu5b_3710_0400_art_0,ACTOR,Aeris
 $ev_slu5b_3710_0410_cld_0,,
 $ev_slu5b_3710_0410_cld_0,ACTOR,
@@ -2754,15 +2754,15 @@ $ev_slu5b_3780_0200_cln_0,,"Shinra quiere destruir a esa banda, Avalancha,<br>qu
 $ev_slu5b_3780_0200_cln_0,ACTOR,Don Corneo
 $ev_slu5b_3780_0210_cln_0,,"Literalmente, destruirlos."
 $ev_slu5b_3780_0210_cln_0,ACTOR,Don Corneo
-$ev_slu5b_3780_0210_cln_1,,Rompiendo el pilar que sostiene la placa.
+$ev_slu5b_3780_0210_cln_1,,Rompiendo el pilar que sostiene la plataforma.
 $ev_slu5b_3780_0210_cln_1,ACTOR,Don Corneo
 $ev_slu5b_3780_0220_tif_0,,¿Qué quieres decir?
 $ev_slu5b_3780_0220_tif_0,ACTOR,Tifa
 $ev_slu5b_3780_0230_cln_0,,¿No lo entiendes?
 $ev_slu5b_3780_0230_cln_0,ACTOR,Don Corneo
-$ev_slu5b_3780_0230_cln_1,,¡La placa hace fiuuu y luego dodo...!
+$ev_slu5b_3780_0230_cln_1,,¡La plataforma hace fiuuu y luego dodo...!
 $ev_slu5b_3780_0230_cln_1,ACTOR,Don Corneo
-$ev_slu5b_3780_0240_cln_0,,Como el accidente de la placa del sector 6.
+$ev_slu5b_3780_0240_cln_0,,Como el accidente de la plataforma del sector 6.
 $ev_slu5b_3780_0240_cln_0,ACTOR,Don Corneo
 $ev_slu5b_3780_0250_cln_0,,¿Habéis visto los escombros del suburbio del sector 6?
 $ev_slu5b_3780_0250_cln_0,ACTOR,Don Corneo
@@ -2986,7 +2986,7 @@ $ev_slu5b_4040_0150_sep_0,,La pérdida te hará más fuerte.
 $ev_slu5b_4040_0150_sep_0,ACTOR,Sefirot
 $ev_slu5b_4040_0155_cld_0,,
 $ev_slu5b_4040_0155_cld_0,ACTOR,
-$ev_slu5b_4040_0160_sep_0,,¿Eso es lo que quieres?
+$ev_slu5b_4040_0160_sep_0,,¿Te parece bien?
 $ev_slu5b_4040_0160_sep_0,ACTOR,Sefirot
 $ev_slu5b_4040_0165_cld_0,,
 $ev_slu5b_4040_0165_cld_0,ACTOR,
@@ -3098,7 +3098,7 @@ $ev_slu5b_4100_0040_elm_0,,Y allí la conocí a ella.
 $ev_slu5b_4100_0040_elm_0,ACTOR,Elmyra
 $ev_slu5b_4100_0050_elm_0,,¿Habría huido del Mercado del Muro?
 $ev_slu5b_4100_0050_elm_0,ACTOR,Elmyra
-$ev_slu5b_4100_0050_elm_1,,¿O ya no podía estar en la placa?
+$ev_slu5b_4100_0050_elm_1,,¿O ya no podía estar en la plataforma?
 $ev_slu5b_4100_0050_elm_1,ACTOR,Elmyra
 $ev_slu5b_4100_0060_elm_0,,Era una escena que veía de vez en cuando.
 $ev_slu5b_4100_0060_elm_0,ACTOR,Elmyra
@@ -3218,7 +3218,7 @@ $ev_slu5b_4130_0040_elm_0,,"Cuando terminen,<br>la devolverán enseguida."
 $ev_slu5b_4130_0040_elm_0,ACTOR,Elmyra
 $ev_slu5b_4130_0045_cld_0,,
 $ev_slu5b_4130_0045_cld_0,ACTOR,
-$ev_slu5b_4130_0050_cld_0,,Eso espero.
+$ev_slu5b_4130_0050_cld_0,,No sé yo.
 $ev_slu5b_4130_0050_cld_0,ACTOR,Cloud
 $ev_slu5b_4130_0060_elm_0,,¿Qué pretendes hacer?
 $ev_slu5b_4130_0060_elm_0,ACTOR,Elmyra
@@ -3713,7 +3713,7 @@ $ev_slu5b_4600_0050_kre_1,ACTOR,Kyrie
 $ev_slu5b_4600_0060_kre_0,,¡La última noticia<br>que acabo de conseguir arriba!
 $ev_slu5b_4600_0060_kre_0,ACTOR,Kyrie
 $ev_slu5b_4600_0060_kre_1,,"¡Venga, 5 guiles, 5 guiles!"
-$ev_slu5b_4600_0060_kre_1,ACTOR,Kylie
+$ev_slu5b_4600_0060_kre_1,ACTOR,Kyrie
 $ev_slu5b_4600_0070_7m01_0,,¿En serio?<br>Con Wutai no se puede bajar la guardia.
 $ev_slu5b_4600_0070_7m01_0,ACTOR,Joven de la barriada
 $ev_slu5b_4600_0080_7m02_0,,Al final lo que les da envidia es el mako.
@@ -3770,7 +3770,7 @@ $ev_slu5b_4610_0020_rez_0,,¿Qué queréis?
 $ev_slu5b_4610_0020_rez_0,ACTOR,Leslie
 $ev_slu5b_4610_0025_tif_0,,
 $ev_slu5b_4610_0025_tif_0,ACTOR,
-$ev_slu5b_4610_0030_tif_0,,Buscamos una forma de subir a la placa.<br>Pensamos que Corneo sabría algo.
+$ev_slu5b_4610_0030_tif_0,,Buscamos una forma de subir a la plataforma.<br>Pensamos que Corneo sabría algo.
 $ev_slu5b_4610_0030_tif_0,ACTOR,Tifa
 $ev_slu5b_4610_0040_rez_0,,Ya veo.
 $ev_slu5b_4610_0040_rez_0,ACTOR,Leslie
@@ -4597,7 +4597,7 @@ $pv_slu5b_0030_0010_art_0,,Justo había terminado<br>de cuidar las flores.
 $pv_slu5b_0030_0010_art_0,ACTOR,Aeris
 $pv_slu5b_0030_0020_art_0,,Tendré que empezar de nuevo.
 $pv_slu5b_0030_0020_art_0,ACTOR,Aeris
-$pv_slu5b_0030_0030_art_0,,Quiero con quien hablar.
+$pv_slu5b_0030_0030_art_0,,Quiero a alguien con quien hablar.
 $pv_slu5b_0030_0030_art_0,ACTOR,Aeris
 $pv_slu5b_0040_0010_cld_0,,¿Qué pasa?
 $pv_slu5b_0040_0010_cld_0,ACTOR,Cloud
@@ -5513,7 +5513,7 @@ $pv_slu5b_3070_0190_rez_0,,En el Mercado del Muro hay tres agentes<br>que conoce
 $pv_slu5b_3070_0190_rez_0,ACTOR,Leslie
 $pv_slu5b_3070_0200_rez_0,,"Primero, Sam, el del establo de chocobos."
 $pv_slu5b_3070_0200_rez_0,ACTOR,Leslie
-$pv_slu5b_3070_0210_rez_0,,"Luego, la señora Mam, la de la casa de masajes."
+$pv_slu5b_3070_0210_rez_0,,"Luego, Madame M, la de la casa de masajes."
 $pv_slu5b_3070_0210_rez_0,ACTOR,Leslie
 $pv_slu5b_3070_0220_rez_0,,"Y por último, Aniyan Kunyan, de la Casa de las Abejas."
 $pv_slu5b_3070_0220_rez_0,ACTOR,Leslie
@@ -5579,7 +5579,7 @@ $pv_slu5b_3132_0030_jny_0,,Si hubiera elegido cruz...
 $pv_slu5b_3132_0030_jny_0,ACTOR,Johnny
 $pv_slu5b_3140_0010_sum_0,,"¿Otra vez vosotros?<br>Por muchas veces que vengáis, es igual. ¡Fuera!"
 $pv_slu5b_3140_0010_sum_0,ACTOR,"Sam, el experto en chocobos"
-$pv_slu5b_3140_0020_art_0,,No. Quiero que recomiendes<br>a la señorita para la audición de Corneo.
+$pv_slu5b_3140_0020_art_0,,No. Quiero que me recomiendes / a mí para la audición de Corneo.
 $pv_slu5b_3140_0020_art_0,ACTOR,Aeris
 $pv_slu5b_3140_0030_sum_0,,¿Ah?
 $pv_slu5b_3140_0030_sum_0,ACTOR,"Sam, el experto en chocobos"
@@ -5765,7 +5765,7 @@ $pv_slu5b_3356_0010_uv3_0,,¿Ya no hace falta hacerse el muerto?
 $pv_slu5b_3356_0010_uv3_0,ACTOR,El Pardi
 $pv_slu5b_3380_0030_art_0,,Con esto podremos salvar a Tifa.
 $pv_slu5b_3380_0030_art_0,ACTOR,Aeris
-$pv_slu5b_3380_0040_cld_0,,Antes hay que ir a ver a la señora Mam.<br>Tenemos que preparar el vestido.
+$pv_slu5b_3380_0040_cld_0,,Antes hay que ir a ver a la Madame M.<br>Tenemos que preparar el vestido.
 $pv_slu5b_3380_0040_cld_0,ACTOR,Cloud
 $pv_slu5b_3380_0050_art_0,,Sí.
 $pv_slu5b_3380_0050_art_0,ACTOR,Aeris
@@ -5803,7 +5803,7 @@ $pv_slu5b_3380_0210_mom_0,,Eso espero.
 $pv_slu5b_3380_0210_mom_0,ACTOR,Madame M
 $pv_slu5b_3382_0010_6m11_0,,Ahí estabas. Te he buscado.
 $pv_slu5b_3382_0010_6m11_0,ACTOR,Vigilante
-$pv_slu5b_3382_0040_6m11_0,,"Mam me ha pedido que os dé un recado:<br>""Bien hecho. Pasaos luego por mi casa""."
+$pv_slu5b_3382_0040_6m11_0,,"Madame M me ha pedido que os dé un recado:<br>""Bien hecho. Pasaos luego por mi casa""."
 $pv_slu5b_3382_0040_6m11_0,ACTOR,Vigilante
 $pv_slu5b_3382_0050_6m11_0,,"Oye, si queréis,<br>¿volveréis a participar en combates?"
 $pv_slu5b_3382_0050_6m11_0,ACTOR,Vigilante
@@ -5853,7 +5853,7 @@ $pv_slu5b_3395_1007_mom_0,,Estás en esta ciudad<br>y tienes cara de no saber di
 $pv_slu5b_3395_1007_mom_0,ACTOR,Madame M
 $pv_slu5b_3395_1010_cld_0,,No me interesa.
 $pv_slu5b_3395_1010_cld_0,ACTOR,Cloud
-$pv_slu5b_3395_1040_mom_0,,"Bueno, los como tú<br>vivís para mover el cuerpo."
+$pv_slu5b_3395_1040_mom_0,,"Bueno, los tipos como tú / vivís para mover el cuerpo."
 $pv_slu5b_3395_1040_mom_0,ACTOR,Madame M
 $pv_slu5b_3395_1050_mom_0,,Demuestra tu habilidad de hombre para todo<br>también en el Mercado del Muro.
 $pv_slu5b_3395_1050_mom_0,ACTOR,Madame M
@@ -5933,7 +5933,7 @@ $pv_slu5b_3420_0115_rez_0,,O puede que sea<br>alguien sin ninguna relación.
 $pv_slu5b_3420_0115_rez_0,ACTOR,Leslie
 $pv_slu5b_3420_0120_rez_0,,¿Lo entiendes?
 $pv_slu5b_3420_0120_rez_0,ACTOR,Leslie
-$pv_slu5b_3420_0130_rez_0,,Este es ese mundo.
+$pv_slu5b_3420_0130_rez_0,,Así funciona este mundo.
 $pv_slu5b_3420_0130_rez_0,ACTOR,Leslie
 $pv_slu5b_3420_0140_rez_0,,Todavía queda un poco<br>para que empiece la audición.
 $pv_slu5b_3420_0140_rez_0,ACTOR,Leslie
@@ -5961,7 +5961,7 @@ $pv_slu5b_3470_0080_art_0,,"Venga, por aquí, por aquí."
 $pv_slu5b_3470_0080_art_0,ACTOR,Aeris
 $pv_slu5b_3470_0090_cld_0,,¿Adónde piensas ir?
 $pv_slu5b_3470_0090_cld_0,ACTOR,Cloud
-$pv_slu5b_3470_0100_art_0,,"Mam me ha contado algo bueno.<br>Que hay alguien interesado en ti, Cloud."
+$pv_slu5b_3470_0100_art_0,,"Madame M me ha contado algo bueno.<br>Que hay alguien interesado en ti, Cloud."
 $pv_slu5b_3470_0100_art_0,ACTOR,Aeris
 $pv_slu5b_3470_0110_cld_0,,
 $pv_slu5b_3470_0110_cld_0,ACTOR,Cloud
@@ -5981,7 +5981,7 @@ $pv_slu5b_3490_0050_art_0,,"Cloud, creo que la ropa de chica también te quedar�
 $pv_slu5b_3490_0050_art_0,ACTOR,Aeris
 $pv_slu5b_3490_0060_cld_0,,Oye.
 $pv_slu5b_3490_0060_cld_0,ACTOR,Cloud
-$pv_slu5b_3490_0070_art_0,,Mam decía que es rarísimo<br>que Aniyan se fije en alguien.
+$pv_slu5b_3490_0070_art_0,,Madame M decía que es rarísimo<br>que Aniyan se fije en alguien.
 $pv_slu5b_3490_0070_art_0,ACTOR,Aeris
 $pv_slu5b_3490_0080_art_0,,Así que seguro que podemos.
 $pv_slu5b_3490_0080_art_0,ACTOR,Aeris
@@ -5995,7 +5995,7 @@ $pv_slu5b_3490_0120_art_0,,"¿Vale? La conversación de ""sí o no""<br>termina 
 $pv_slu5b_3490_0120_art_0,ACTOR,Aeris
 $pv_slu5b_3490_0125_art_0,,"Hablemos de ""cómo""."
 $pv_slu5b_3490_0125_art_0,ACTOR,Aeris
-$pv_slu5b_3490_0130_art_0,,Decía que Aniyan es una persona íntegra.<br>¡Y lo decía Mam!
+$pv_slu5b_3490_0130_art_0,,Decía que Aniyan es una persona íntegra.<br>¡Y lo decía Madame M!
 $pv_slu5b_3490_0130_art_0,ACTOR,Aeris
 $pv_slu5b_3490_0140_art_0,,Así que contémosle la verdad sin rodeos.<br>¡A por todas!
 $pv_slu5b_3490_0140_art_0,ACTOR,Aeris
@@ -6147,7 +6147,7 @@ $pv_slu5b_3650_0010_6w05_0,,Shhh.
 $pv_slu5b_3650_0010_6w05_0,ACTOR,
 $pv_slu5b_3650_1010_jdd_0,,Grrr...
 $pv_slu5b_3650_1010_jdd_0,ACTOR,
-$pv_slu5b_3660_0010_6m18_0,,¡Hic...!
+$pv_slu5b_3660_0010_6m18_0,,¡Qué gustito...!
 $pv_slu5b_3660_0010_6m18_0,ACTOR,Cliente
 $pv_slu5b_3660_0011_6m18_0,,¡Uuuh...!
 $pv_slu5b_3660_0011_6m18_0,ACTOR,
@@ -6163,7 +6163,7 @@ $pv_slu5b_3670_1010_6w06_0,,
 $pv_slu5b_3670_1010_6w06_0,ACTOR,
 $pv_slu5b_3680_0010_rez_0,,Tú eres...
 $pv_slu5b_3680_0010_rez_0,ACTOR,Leslie
-$pv_slu5b_3680_0020_art_0,,Tengo recomendaciones de Madame Mam y de Aniyan Kunyan.<br>¿Nos dejas entrar?
+$pv_slu5b_3680_0020_art_0,,Tengo recomendaciones de Madame M y de Aniyan Kunyan.<br>¿Nos dejas entrar?
 $pv_slu5b_3680_0020_art_0,ACTOR,Aeris
 $pv_slu5b_3680_0030_rez_0,,¿Estás en tus cabales?
 $pv_slu5b_3680_0030_rez_0,ACTOR,Leslie
@@ -6207,7 +6207,7 @@ $pv_slu5b_8220_0010_cld_0,,※【Cut scene: prevista al final del 9】<br>▼Al 
 $pv_slu5b_8220_0010_cld_0,ACTOR,
 $pv_slu5b_8220_0020_cld_0,,※En el palco VIP
 $pv_slu5b_8220_0020_cld_0,ACTOR,
-$pv_slu5b_8220_0030_cld_0,,"Mam: ""¿? Vaya, ha sido más fácil de lo esperado"""
+$pv_slu5b_8220_0030_cld_0,,"Madame M: ""¿? Vaya, ha sido más fácil de lo esperado"""
 $pv_slu5b_8220_0030_cld_0,ACTOR,
 $pv_slu5b_8220_0040_cld_0,,"Aniyan: ""No, ahora empieza"""
 $pv_slu5b_8220_0040_cld_0,ACTOR,
@@ -6235,7 +6235,7 @@ $pv_slu5b_8230_0060_cld_0,,"Kocchi: ""¡La Copa Corneo...!"""
 $pv_slu5b_8230_0060_cld_0,ACTOR,
 $pv_slu5b_8230_0070_cld_0,,"Socchi: ""¡La ganadora es...!"""
 $pv_slu5b_8230_0070_cld_0,ACTOR,Cloud
-$pv_slu5b_8230_0080_cld_0,,"※En el VIP, escena en la que Mam suelta un alarido y hace un gesto de victoria"
+$pv_slu5b_8230_0080_cld_0,,"※En el VIP, escena en la que Madame M suelta un alarido y hace un gesto de victoria"
 $pv_slu5b_8230_0080_cld_0,ACTOR,
 $pv_slu5b_8240_0010_cld_0,,"※En el ring, entre vítores y confeti,<br>Cloud se vuelve a colocar la espada a la espalda y Aeris se sacude el polvo de la ropa"
 $pv_slu5b_8240_0010_cld_0,ACTOR,
@@ -6245,11 +6245,11 @@ $pv_slu5b_8240_0030_cld_0,,"※En la sala VIP, alrededor de Aniyan, las emociona
 $pv_slu5b_8240_0030_cld_0,ACTOR,
 $pv_slu5b_8240_0040_cld_0,,"Aniyan: ""Ese hombre..."""
 $pv_slu5b_8240_0040_cld_0,ACTOR,
-$pv_slu5b_8240_0050_mom_0,,"Mam: ""Qué raro. Que tú te fijes en alguien.<br>¿Te interesa?"""
+$pv_slu5b_8240_0050_mom_0,,"Madame M: ""Qué raro. Que tú te fijes en alguien.<br>¿Te interesa?"""
 $pv_slu5b_8240_0050_mom_0,ACTOR,
-$pv_slu5b_8240_mom_0,,"※【Cut scene: prevista al final del 9】<br>Mam: ""¡Yeeeah! ¡Toma!"""
+$pv_slu5b_8240_mom_0,,"※【Cut scene: prevista al final del 9】<br>Madame M: ""¡Yeeeah! ¡Toma!"""
 $pv_slu5b_8240_mom_0,ACTOR,
-$tk_slu5a_45_0071_0010_mbn_0,,De verdad que no hay placa.
+$tk_slu5a_45_0071_0010_mbn_0,,De verdad que no hay plataforma.
 $tk_slu5a_45_0071_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0071_0020_mbn_0,,"Papá, aguanta."
 $tk_slu5a_45_0071_0020_mbn_0,ACTOR,
@@ -6303,7 +6303,7 @@ $tk_slu5a_45_0151_0010_mbn_0,,"Aquí ya estamos a salvo, ¿verdad?"
 $tk_slu5a_45_0151_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0152_0010_mbn_0,,Me he torcido el tobillo.<br>No creo que pueda andar más.
 $tk_slu5a_45_0152_0010_mbn_0,ACTOR,
-$tk_slu5a_45_0161_0010_8m03_0,,Que desaparezca la placa...
+$tk_slu5a_45_0161_0010_8m03_0,,Que desaparezca la plataforma...
 $tk_slu5a_45_0161_0010_8m03_0,ACTOR,
 $tk_slu5a_45_0161_0020_8m02_0,,Esto no es una película.
 $tk_slu5a_45_0161_0020_8m02_0,ACTOR,
@@ -6313,9 +6313,9 @@ $tk_slu5a_45_0162_0010_8m03_0,,¿Habrá sido un accidente?
 $tk_slu5a_45_0162_0010_8m03_0,ACTOR,
 $tk_slu5a_45_0162_0020_8m02_0,,He oído que ha habido un tiroteo.
 $tk_slu5a_45_0162_0020_8m02_0,ACTOR,
-$tk_slu5a_45_0171_0010_mbn_0,,Que caiga una placa...<br>es imposible.
+$tk_slu5a_45_0171_0010_mbn_0,,Que caiga una plataforma...<br>es imposible.
 $tk_slu5a_45_0171_0010_mbn_0,ACTOR,
-$tk_slu5a_45_0172_0010_mbn_0,,La placa que construimos...<br>¿Cómo ha podido pasar?
+$tk_slu5a_45_0172_0010_mbn_0,,La plataforma que construimos...<br>¿Cómo ha podido pasar?
 $tk_slu5a_45_0172_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0191_0010_mbn_0,,"El cliente que vino a casa el otro día<br>era del sector 7, ¿verdad?"
 $tk_slu5a_45_0191_0010_mbn_0,ACTOR,
@@ -6365,7 +6365,7 @@ $tk_slu5a_45_0242_0010_mbn_0,,¿Cuánto tardarán<br>en reconstruirlo?
 $tk_slu5a_45_0242_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0251_0010_mbn_0,,La gente de arriba ha perdido el suelo.
 $tk_slu5a_45_0251_0010_mbn_0,ACTOR,
-$tk_slu5a_45_0251_0020_mbn_0,,A la gente de abajo<br>le ha caído la placa encima.
+$tk_slu5a_45_0251_0020_mbn_0,,A la gente de abajo<br>le ha caído la plataforma encima.
 $tk_slu5a_45_0251_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0251_0030_mbn_0,,Qué miedo habrán pasado.
 $tk_slu5a_45_0251_0030_mbn_0,ACTOR,
@@ -6373,11 +6373,11 @@ $tk_slu5a_45_0252_0010_mbn_0,,Da miedo que falte algo que debería estar ahí.
 $tk_slu5a_45_0252_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0252_0020_mbn_0,,¿Qué será de nosotros ahora?
 $tk_slu5a_45_0252_0020_mbn_0,ACTOR,
-$tk_slu5a_45_0261_0010_mbn_0,,"Las otras placas están bien, ¿verdad?"
+$tk_slu5a_45_0261_0010_mbn_0,,"Las otras plataformas están bien, ¿verdad?"
 $tk_slu5a_45_0261_0010_mbn_0,ACTOR,
-$tk_slu5a_45_0261_0020_mbn_0,,No te preocupes. Las placas<br>se sostienen por sectores.
+$tk_slu5a_45_0261_0020_mbn_0,,No te preocupes. Las plataformas<br>se sostienen por sectores.
 $tk_slu5a_45_0261_0020_mbn_0,ACTOR,
-$tk_slu5a_45_0262_0010_mbn_0,,"Las otras placas tienen<br>la misma estructura que la del sector 7, ¿no?"
+$tk_slu5a_45_0262_0010_mbn_0,,"Las otras plataformas tienen<br>la misma estructura que la del sector 7, ¿no?"
 $tk_slu5a_45_0262_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0262_0020_mbn_0,,Eso parece.
 $tk_slu5a_45_0262_0020_mbn_0,ACTOR,
@@ -6385,9 +6385,9 @@ $tk_slu5a_45_0262_0030_mbn_0,,Entonces puede que pase algo parecido.
 $tk_slu5a_45_0262_0030_mbn_0,ACTOR,
 $tk_slu5a_45_0262_0040_mbn_0,,No. Lo de esta vez no ha sido un accidente.<br>Alguien la ha hecho caer.
 $tk_slu5a_45_0262_0040_mbn_0,ACTOR,
-$tk_slu5a_45_0271_0010_mbn_0,,"¡Eh, no hay placa!"
+$tk_slu5a_45_0271_0010_mbn_0,,"¡Eh, no hay plataforma!"
 $tk_slu5a_45_0271_0010_mbn_0,ACTOR,
-$tk_slu5a_45_0271_0020_mbn_0,,No puede no haber placa.<br>Has bebido demasiado.
+$tk_slu5a_45_0271_0020_mbn_0,,No puede no haber plataforma.<br>Has bebido demasiado.
 $tk_slu5a_45_0271_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0271_0030_mbn_0,,Pero el temblor de antes...
 $tk_slu5a_45_0271_0030_mbn_0,ACTOR,
@@ -6395,7 +6395,7 @@ $tk_slu5a_45_0271_0040_mbn_0,,Los temblores también<br>son cosa de la borracher
 $tk_slu5a_45_0271_0040_mbn_0,ACTOR,
 $tk_slu5a_45_0272_0010_mbn_0,,Desde el sector 7 se ve el cielo.<br>¿Es un sueño?
 $tk_slu5a_45_0272_0010_mbn_0,ACTOR,
-$tk_slu5a_45_0272_0020_mbn_0,,Ya te digo que has bebido demasiado.<br>Yo veo la placa como siempre.
+$tk_slu5a_45_0272_0020_mbn_0,,Ya te digo que has bebido demasiado.<br>Yo veo la plataforma como siempre.
 $tk_slu5a_45_0272_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0272_0030_mbn_0,,A mí se me ha pasado la borrachera.<br>Esto es real.
 $tk_slu5a_45_0272_0030_mbn_0,ACTOR,
@@ -6407,7 +6407,7 @@ $tk_slu5a_45_0281_0030_mbn_0,,Ojalá los atrapen pronto.
 $tk_slu5a_45_0281_0030_mbn_0,ACTOR,
 $tk_slu5a_45_0281_0040_mbn_0,,Sí. Deberían darles su merecido.
 $tk_slu5a_45_0281_0040_mbn_0,ACTOR,
-$tk_slu5a_45_0282_0010_mbn_0,,Hacer caer una placa...<br>¿Qué clase de mente hace eso?
+$tk_slu5a_45_0282_0010_mbn_0,,Hacer caer una plataforma...<br>¿Qué clase de mente hace eso?
 $tk_slu5a_45_0282_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0282_0020_mbn_0,,"Desde luego, no es normal."
 $tk_slu5a_45_0282_0020_mbn_0,ACTOR,
@@ -6431,13 +6431,13 @@ $tk_slu5a_45_0302_0010_mbn_0,,¿Deberíamos preparar algo?
 $tk_slu5a_45_0302_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0302_0020_mbn_0,,"Por lo pronto, llevemos<br>todas las pociones de curación que podamos."
 $tk_slu5a_45_0302_0020_mbn_0,ACTOR,
-$tk_slu5a_45_0311_0010_mbn_0,,La placa que construimos...<br>ha caído.
+$tk_slu5a_45_0311_0010_mbn_0,,La plataforma que construimos...<br>ha caído.
 $tk_slu5a_45_0311_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0311_0020_mbn_0,,¿Habría algún defecto?
 $tk_slu5a_45_0311_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0311_0030_mbn_0,,"Aunque lo hubiera,<br>nosotros solo seguíamos las instrucciones del capataz."
 $tk_slu5a_45_0311_0030_mbn_0,ACTOR,
-$tk_slu5a_45_0312_0010_mbn_0,,¿Tendremos que construir<br>una placa nueva?
+$tk_slu5a_45_0312_0010_mbn_0,,¿Tendremos que construir<br>una plataforma nueva?
 $tk_slu5a_45_0312_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0312_0020_mbn_0,,O puede que acabe<br>como el Mercado del Muro.
 $tk_slu5a_45_0312_0020_mbn_0,ACTOR,
@@ -6489,13 +6489,13 @@ $tk_slu5a_45_0382_0020_mbn_0,,Normal.
 $tk_slu5a_45_0382_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0382_0030_mbn_0,,¿No hay nada<br>que podamos hacer?
 $tk_slu5a_45_0382_0030_mbn_0,ACTOR,
-$tk_slu5a_45_0391_0010_mbn_0,,"Si no hubiera venido aquí contigo,<br>ahora estaría bajo la placa."
+$tk_slu5a_45_0391_0010_mbn_0,,"Si no hubiera venido aquí contigo,<br>ahora estaría bajo la plataforma."
 $tk_slu5a_45_0391_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0391_0020_mbn_0,,Menos mal que te invité.
 $tk_slu5a_45_0391_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0391_0030_mbn_0,,Me has salvado la vida.
 $tk_slu5a_45_0391_0030_mbn_0,ACTOR,
-$tk_slu5a_45_0392_0010_mbn_0,,La placa me lo ha destrozado<br>todo.
+$tk_slu5a_45_0392_0010_mbn_0,,La plataforma me lo ha destrozado<br>todo.
 $tk_slu5a_45_0392_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0392_0020_mbn_0,,Puedes quedarte en mi casa.
 $tk_slu5a_45_0392_0020_mbn_0,ACTOR,
@@ -6531,7 +6531,7 @@ $tk_slu5a_45_0432_0040_mbn_0,,¿Para protegerte del polvo?
 $tk_slu5a_45_0432_0040_mbn_0,ACTOR,
 $tk_slu5a_45_0432_0050_mbn_0,,"Eso también,<br>pero lo principal es el olor."
 $tk_slu5a_45_0432_0050_mbn_0,ACTOR,
-$tk_slu5a_45_0441_0010_mbn_0,,Que caiga una placa...
+$tk_slu5a_45_0441_0010_mbn_0,,Que caiga una plataforma...
 $tk_slu5a_45_0441_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0441_0020_mbn_0,,Huimos de noche. Menos mal que lo hicimos.
 $tk_slu5a_45_0441_0020_mbn_0,ACTOR,
@@ -6557,7 +6557,7 @@ $tk_slu5a_45_0462_0010_mbn_0,,"Si me hubiera tomado el día libre,<br>habría po
 $tk_slu5a_45_0462_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0462_0020_mbn_0,,"No te culpes, por favor."
 $tk_slu5a_45_0462_0020_mbn_0,ACTOR,
-$tk_slu5a_45_0491_0010_mbn_0,,De verdad que no hay placa.<br>Pensé que era una broma.
+$tk_slu5a_45_0491_0010_mbn_0,,De verdad que no hay plataforma.<br>Pensé que era una broma.
 $tk_slu5a_45_0491_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0491_0020_mbn_0,,Últimamente pasan cosas muy violentas.
 $tk_slu5a_45_0491_0020_mbn_0,ACTOR,
@@ -6571,7 +6571,7 @@ $tk_slu5a_45_0492_0030_mbn_0,,Eso sí que no sería gracioso.
 $tk_slu5a_45_0492_0030_mbn_0,ACTOR,
 $tk_slu5a_45_0510_0010_nca_0,,Les ofrecemos una noticia de última hora.
 $tk_slu5a_45_0510_0010_nca_0,ACTOR,Presentadora
-$tk_slu5a_45_0510_0020_nca_0,,Parece que la placa del sector 7<br>acaba de derrumbarse.
+$tk_slu5a_45_0510_0020_nca_0,,Parece que la plataforma del sector 7<br>acaba de derrumbarse.
 $tk_slu5a_45_0510_0020_nca_0,ACTOR,Presentadora
 $tk_slu5a_45_0510_0030_nca_0,,"En estos momentos, las zonas adyacentes<br>han sido designadas como áreas de acceso restringido"
 $tk_slu5a_45_0510_0030_nca_0,ACTOR,Presentadora
@@ -6589,7 +6589,7 @@ $tk_slu5a_45_0520_0010_mbn_0,,"Esto no es una serie, ¿verdad?"
 $tk_slu5a_45_0520_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0530_0010_mbn_0,,He oído que ha habido un combate.
 $tk_slu5a_45_0530_0010_mbn_0,ACTOR,
-$tk_slu5a_45_0540_0010_mbn_0,,"La placa del sector 5 está bien, ¿verdad?"
+$tk_slu5a_45_0540_0010_mbn_0,,"La plataforma del sector 5 está bien, ¿verdad?"
 $tk_slu5a_45_0540_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0550_0010_mbn_0,,¿Es verdad que ha sido Avalancha?
 $tk_slu5a_45_0550_0010_mbn_0,ACTOR,
@@ -6615,7 +6615,7 @@ $tk_slu5a_45_0611_0010_5m35_0,,¿Dicen que ha habido un accidente en el sector 7
 $tk_slu5a_45_0611_0010_5m35_0,ACTOR,Vendedor de materias
 $tk_slu5a_45_0612_0010_5m35_0,,Las materias también son útiles en los desastres.
 $tk_slu5a_45_0612_0010_5m35_0,ACTOR,Vendedor de materias
-$tk_slu5a_45_0621_0010_5m34_0,,¿Es verdad que ha caído la placa?
+$tk_slu5a_45_0621_0010_5m34_0,,¿Es verdad que ha caído la plataforma?
 $tk_slu5a_45_0621_0010_5m34_0,ACTOR,Armero
 $tk_slu5a_45_0622_0010_5m34_0,,"Cuanto más peligroso está el mundo,<br>mejor arma hay que llevar."
 $tk_slu5a_45_0622_0010_5m34_0,ACTOR,Armero
@@ -6657,13 +6657,13 @@ $tk_slu5a_45_0672_0030_mbn_0,,Y yo que lo decía con toda mi buena intención...
 $tk_slu5a_45_0672_0030_mbn_0,ACTOR,
 $tk_slu5a_45_0672_0040_mbn_0,,"Bueno, en ese caso<br>yo te salvaré a ti."
 $tk_slu5a_45_0672_0040_mbn_0,ACTOR,
-$tk_slu5a_45_0681_0010_mbn_0,,La placa del sector 7 ha desaparecido.
+$tk_slu5a_45_0681_0010_mbn_0,,La plataforma del sector 7 ha desaparecido.
 $tk_slu5a_45_0681_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0681_0020_mbn_0,,¡Es el cielo!
 $tk_slu5a_45_0681_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0681_0030_mbn_0,,Puede que veamos el amanecer.
 $tk_slu5a_45_0681_0030_mbn_0,ACTOR,
-$tk_slu5a_45_0682_0010_mbn_0,,"Oye, ¿también caerá<br>la placa de aquí?"
+$tk_slu5a_45_0682_0010_mbn_0,,"Oye, ¿también caerá<br>la plataforma de aquí?"
 $tk_slu5a_45_0682_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0682_0020_mbn_0,,¿Tú crees?
 $tk_slu5a_45_0682_0020_mbn_0,ACTOR,
@@ -6683,11 +6683,11 @@ $tk_slu5a_45_0702_0020_mbn_0,,"Como tembló tanto,<br>todos se habrán llevado u
 $tk_slu5a_45_0702_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0702_0030_mbn_0,,Parece que está pasando<br>algo malo.
 $tk_slu5a_45_0702_0030_mbn_0,ACTOR,
-$tk_slu5a_45_0711_0010_mbn_0,,¿Y si la placa de aquí<br>también se cae?
+$tk_slu5a_45_0711_0010_mbn_0,,¿Y si la plataforma de aquí<br>también se cae?
 $tk_slu5a_45_0711_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0711_0020_mbn_0,,"Yo estoy contigo, no tienes de qué preocuparte."
 $tk_slu5a_45_0711_0020_mbn_0,ACTOR,
-$tk_slu5a_45_0711_0030_mbn_0,,"Aunque estés conmigo,<br>si cae la placa, se acabó."
+$tk_slu5a_45_0711_0030_mbn_0,,"Aunque estés conmigo,<br>si cae la plataforma, se acabó."
 $tk_slu5a_45_0711_0030_mbn_0,ACTOR,
 $tk_slu5a_45_0711_0040_mbn_0,,Los escombros que caigan sobre ti<br>los detendré yo.
 $tk_slu5a_45_0711_0040_mbn_0,ACTOR,
@@ -6695,7 +6695,7 @@ $tk_slu5a_45_0712_0010_mbn_0,,"Oye, ¿y si nos vamos de Midgar?"
 $tk_slu5a_45_0712_0010_mbn_0,ACTOR,
 $tk_slu5a_45_0712_0020_mbn_0,,"Que yo estoy contigo, que no te preocupes."
 $tk_slu5a_45_0712_0020_mbn_0,ACTOR,
-$tk_slu5a_45_0712_0030_mbn_0,,"Tú no piensas nada, ¿verdad?"
+$tk_slu5a_45_0712_0030_mbn_0,,"Tú no piensas en nada, ¿verdad?"
 $tk_slu5a_45_0712_0030_mbn_0,ACTOR,
 $tk_slu5a_45_0712_0040_mbn_0,,"Si estoy contigo, puedo con todo."
 $tk_slu5a_45_0712_0040_mbn_0,ACTOR,
@@ -6835,7 +6835,7 @@ $tk_slu5a_45_0962_0020_mbn_0,,Yo he dicho que estoy de visita en mi pueblo.
 $tk_slu5a_45_0962_0020_mbn_0,ACTOR,
 $tk_slu5a_45_0962_0030_mbn_0,,¿Qué dices? Qué morro.
 $tk_slu5a_45_0962_0030_mbn_0,ACTOR,
-$tk_slu5a_45_0971_0010_nca_0,,Les ofrecemos la continuación<br>del derrumbe de la placa del sector 7<br>ocurrido anoche.
+$tk_slu5a_45_0971_0010_nca_0,,Les ofrecemos la continuación de la información / sobre el derrumbe de la plataforma del sector 7 / ocurrido anoche.
 $tk_slu5a_45_0971_0010_nca_0,ACTOR,Presentadora
 $tk_slu5a_45_0971_0020_nca_0,,En la rueda de prensa del cuartel de emergencia<br>de la Compañía Shinra...
 $tk_slu5a_45_0971_0020_nca_0,ACTOR,Presentadora
@@ -6853,7 +6853,7 @@ $tk_slu5a_45_0972_0010_nca_0,,"A continuación,<br>informamos sobre la situació
 $tk_slu5a_45_0972_0010_nca_0,ACTOR,Presentadora
 $tk_slu5a_45_0972_0020_nca_0,,"Todo el sector 7, que se ha derrumbado,<br>ha sido designado como área de acceso restringido."
 $tk_slu5a_45_0972_0020_nca_0,ACTOR,Presentadora
-$tk_slu5a_45_0972_0030_nca_0,,"Además, al haberse confirmado la seguridad de la placa,<br>se ha levantado la prohibición de salir en las zonas cercanas."
+$tk_slu5a_45_0972_0030_nca_0,,"Además, al haberse confirmado la seguridad de la plataforma,<br>se ha levantado la prohibición de salir en las zonas cercanas."
 $tk_slu5a_45_0972_0030_nca_0,ACTOR,Presentadora
 $tk_slu5a_45_0972_0040_nca_0,,Los trenes han suspendido el servicio en todas las líneas.<br>Se están llevando a cabo comprobaciones de seguridad<br>para reanudar la circulación.
 $tk_slu5a_45_0972_0040_nca_0,ACTOR,Presentadora
@@ -7081,7 +7081,7 @@ $tk_slu5a_45_1432_0010_clos_0,,Queremos ofrecer ropa<br>a los evacuados.
 $tk_slu5a_45_1432_0010_clos_0,ACTOR,Hijo del sastre
 $tk_slu5a_45_1481_0010_mbn_0,,Los soldados de Shinra han entrado en la mansión del Don.<br>¿Qué está pasando?
 $tk_slu5a_45_1481_0010_mbn_0,ACTOR,
-$tk_slu5a_45_1482_0010_mbn_0,,¿Tendrá relación<br>con el accidente de la placa?
+$tk_slu5a_45_1482_0010_mbn_0,,¿Tendrá relación<br>con el accidente de la plataforma?
 $tk_slu5a_45_1482_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1511_0010_mbn_0,,Dicen que la mansión del Don está vacía.
 $tk_slu5a_45_1511_0010_mbn_0,ACTOR,
@@ -7181,13 +7181,13 @@ $tk_slu5a_45_1662_0010_mbn_0,,"Entonces, ¿han atrapado a Avalancha?"
 $tk_slu5a_45_1662_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1662_0020_mbn_0,,"Todavía no, pero es cuestión de tiempo."
 $tk_slu5a_45_1662_0020_mbn_0,ACTOR,
-$tk_slu5a_45_1671_0010_mbn_0,,"Después del reactor mako, la placa."
+$tk_slu5a_45_1671_0010_mbn_0,,"Después del reactor mako, la plataforma."
 $tk_slu5a_45_1671_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1671_0020_mbn_0,,La gente de Shinra también lo pasa mal.<br>No paran de surgir problemas.
 $tk_slu5a_45_1671_0020_mbn_0,ACTOR,
 $tk_slu5a_45_1671_0030_mbn_0,,"Si no se deshacen de Avalancha,<br>puede que haya más."
 $tk_slu5a_45_1671_0030_mbn_0,ACTOR,
-$tk_slu5a_45_1672_0010_mbn_0,,"La placa del sector 5 está bien, ¿verdad?"
+$tk_slu5a_45_1672_0010_mbn_0,,"La plataforma del sector 5 está bien, ¿verdad?"
 $tk_slu5a_45_1672_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1672_0020_mbn_0,,Imagino que habrán reforzado la seguridad.
 $tk_slu5a_45_1672_0020_mbn_0,ACTOR,
@@ -7213,7 +7213,7 @@ $tk_slu5a_45_1701_0010_mbn_0,,Parece que los trenes siguen parados.
 $tk_slu5a_45_1701_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1702_0010_mbn_0,,"Si otra vez no puedo ir a trabajar,<br>este mes puede que sea crítico."
 $tk_slu5a_45_1702_0010_mbn_0,ACTOR,
-$tk_slu5a_45_1711_0010_mbn_0,,¿Qué hacemos? ¿Volvemos una vez?
+$tk_slu5a_45_1711_0010_mbn_0,,¿Qué hacemos? ¿Volvemos un momento?
 $tk_slu5a_45_1711_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1711_0020_mbn_0,,Sí. Puede que<br>este sitio también se convierta en refugio.
 $tk_slu5a_45_1711_0020_mbn_0,ACTOR,
@@ -7235,7 +7235,7 @@ $tk_slu5a_45_1741_0020_mbn_0,,Está claro: ir al edificio Shinra.<br>Allí es do
 $tk_slu5a_45_1741_0020_mbn_0,ACTOR,
 $tk_slu5a_45_1742_0010_mbn_0,,¿Y si el tren no funciona<br>y nos quedamos aquí?
 $tk_slu5a_45_1742_0010_mbn_0,ACTOR,
-$tk_slu5a_45_1742_0020_mbn_0,,Entonces iremos al Mercado del Muro.<br>Allí no hay placa.
+$tk_slu5a_45_1742_0020_mbn_0,,Entonces iremos al Mercado del Muro.<br>Allí no hay plataforma.
 $tk_slu5a_45_1742_0020_mbn_0,ACTOR,
 $tk_slu5a_45_1751_0010_mbn_0,,"Por favor, estad bien."
 $tk_slu5a_45_1751_0010_mbn_0,ACTOR,
@@ -7249,13 +7249,13 @@ $tk_slu5a_45_1771_0010_mbn_0,,Qué tragedia.
 $tk_slu5a_45_1771_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1772_0010_mbn_0,,Y eso que tenía conocidos<br>en el suburbio del sector 7.
 $tk_slu5a_45_1772_0010_mbn_0,ACTOR,
-$tk_slu5a_45_1781_0010_mbn_0,,¿Volverán a construir una placa?
+$tk_slu5a_45_1781_0010_mbn_0,,¿Volverán a construir una plataforma?
 $tk_slu5a_45_1781_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1781_0020_mbn_0,,"Si es así,<br>los antiguos trabajadores como nosotros haremos falta."
 $tk_slu5a_45_1781_0020_mbn_0,ACTOR,
 $tk_slu5a_45_1781_0030_mbn_0,,"El trabajo físico no podremos, pero tenemos conocimientos."
 $tk_slu5a_45_1781_0030_mbn_0,ACTOR,
-$tk_slu5a_45_1782_0010_mbn_0,,Pero que me pase esto<br>dos veces con la caída de una placa...
+$tk_slu5a_45_1782_0010_mbn_0,,Pero que me pase esto<br>dos veces con la caída de una plataforma...
 $tk_slu5a_45_1782_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1782_0020_mbn_0,,No es bueno vivir tanto.<br>Solo crece la tristeza.
 $tk_slu5a_45_1782_0020_mbn_0,ACTOR,
@@ -7283,7 +7283,7 @@ $tk_slu5a_45_1821_0010_mbn_0,,Mi hermana vive<br>en la ciudadela del sector 7.
 $tk_slu5a_45_1821_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1822_0010_mbn_0,,Que el sector 7 haya desaparecido...<br>No me lo creeré hasta verlo con mis propios ojos.
 $tk_slu5a_45_1822_0010_mbn_0,ACTOR,
-$tk_slu5a_45_1831_0010_mbn_0,,"Pensé que lo del reactor mako ya estaba controlado,<br>y ahora la placa..."
+$tk_slu5a_45_1831_0010_mbn_0,,"Pensé que lo del reactor mako ya estaba controlado,<br>y ahora la plataforma..."
 $tk_slu5a_45_1831_0010_mbn_0,ACTOR,
 $tk_slu5a_45_1832_0010_mbn_0,,"Maldita Avalancha.<br>¿Pretenden destruir Midgar, que construimos nosotros?"
 $tk_slu5a_45_1832_0010_mbn_0,ACTOR,
@@ -7421,7 +7421,7 @@ $tk_slu5a_45_2081_0010_mbn_0,,¿Has podido dormir un poco?
 $tk_slu5a_45_2081_0010_mbn_0,ACTOR,
 $tk_slu5a_45_2081_0020_mbn_0,,"Cariño, hablabas en sueños."
 $tk_slu5a_45_2081_0020_mbn_0,ACTOR,
-$tk_slu5a_45_2082_0010_mbn_0,,Hasta en sueños caía la placa.
+$tk_slu5a_45_2082_0010_mbn_0,,Hasta en sueños caía la plataforma.
 $tk_slu5a_45_2082_0010_mbn_0,ACTOR,
 $tk_slu5a_45_2082_0020_mbn_0,,Hoy ojalá podamos dormir<br>en una cama.
 $tk_slu5a_45_2082_0020_mbn_0,ACTOR,
@@ -7501,7 +7501,7 @@ $tk_slu5a_80_0103_0120_5w21_0,,"Por favor, volved sanos y salvos."
 $tk_slu5a_80_0103_0120_5w21_0,ACTOR,Profesora Folie
 $tk_slu5a_80_0103_0220_5w21_0,,"Por favor, cuento con vosotros."
 $tk_slu5a_80_0103_0220_5w21_0,ACTOR,Profesora Folie
-$tk_slu5a_80_0103_0320_5w21_0,,Que caiga la placa...<br>¿Estará bien lo de arriba?
+$tk_slu5a_80_0103_0320_5w21_0,,Que caiga la plataforma...<br>¿Estará bien lo de arriba?
 $tk_slu5a_80_0103_0320_5w21_0,ACTOR,Profesora Folie
 $tk_slu5a_80_0104_0020_5m03_0,,Cloud.
 $tk_slu5a_80_0104_0020_5m03_0,ACTOR,Oates
@@ -7581,7 +7581,7 @@ $tk_slu5a_80_0201_0030_gyo01_0,,"Dicen que es un hombre para todo, un ex-SOLDIER
 $tk_slu5a_80_0201_0030_gyo01_0,ACTOR,Mozo de cuadra
 $tk_slu5a_80_0201_0040_gyo01_0,,Así que quería consultarle algo.<br>¿Podría buscar a nuestros chocobos?
 $tk_slu5a_80_0201_0040_gyo01_0,ACTOR,Mozo de cuadra
-$tk_slu5a_80_0201_0045_gyo01_0,,Es que se asustaron con el impacto<br>de la caída de la placa y se escaparon.
+$tk_slu5a_80_0201_0045_gyo01_0,,Es que se asustaron con el impacto<br>de la caída de la plataforma y se escaparon.
 $tk_slu5a_80_0201_0045_gyo01_0,ACTOR,Mozo de cuadra
 $tk_slu5a_80_0201_0060_gyo01_0,,Seguro que ahora<br>están asustados y con hambre.
 $tk_slu5a_80_0201_0060_gyo01_0,ACTOR,Mozo de cuadra
@@ -7751,7 +7751,7 @@ $tk_slu5a_80_0270_0011_gyo05_0,,¡Vamos!
 $tk_slu5a_80_0270_0011_gyo05_0,ACTOR,Cochero
 $tk_slu5a_80_0501_0010_mom_0,,"Vaya, Cloud."
 $tk_slu5a_80_0501_0010_mom_0,ACTOR,Madame M
-$tk_slu5a_80_0501_0020_cld_0,,¿Sabes cómo subir a la placa?
+$tk_slu5a_80_0501_0020_cld_0,,¿Sabes cómo subir a la plataforma?
 $tk_slu5a_80_0501_0020_cld_0,ACTOR,Cloud
 $tk_slu5a_80_0501_0030_mom_0,,Ahora todo está en estado de alerta máxima.<br>No pasa ni un ratón.
 $tk_slu5a_80_0501_0030_mom_0,ACTOR,Madame M
@@ -7887,7 +7887,7 @@ $tk_slu5a_80_0604_0030_jnan_0,,¿Qué hacemos?
 $tk_slu5a_80_0604_0030_jnan_0,ACTOR,Jules
 $tk_slu5a_80_0605_0020_ani_0,,¿Cloud? ¿Qué pasa?
 $tk_slu5a_80_0605_0020_ani_0,ACTOR,Andreas
-$tk_slu5a_80_0605_0030_cld_0,,¿Sabes cómo subir a la placa?
+$tk_slu5a_80_0605_0030_cld_0,,¿Sabes cómo subir a la plataforma?
 $tk_slu5a_80_0605_0030_cld_0,ACTOR,Cloud
 $tk_slu5a_80_0605_0040_ani_0,,"Con la situación actual, será imposible."
 $tk_slu5a_80_0605_0040_ani_0,ACTOR,Andreas
@@ -7921,7 +7921,7 @@ $tk_slu5a_80_0608_0020_jnan_0,,Cuida de Aniyan.
 $tk_slu5a_80_0608_0020_jnan_0,ACTOR,Jules
 $tk_slu5a_80_0608_0030_jnan_0,,Disfruta del entrenamiento con calma.
 $tk_slu5a_80_0608_0030_jnan_0,ACTOR,Jules
-$tk_slu5a_80_0609_0020_ani_0,,"Has venido. Entonces, ¡compitamos en ""flexiones""!"
+$tk_slu5a_80_0609_0020_ani_0,,"Has venido. Entonces, ¡compitamos en dominadas!"
 $tk_slu5a_80_0609_0020_ani_0,ACTOR,Andreas
 $tk_slu5a_80_0609_0030_tif_0,,¿Competir con Aniyan?
 $tk_slu5a_80_0609_0030_tif_0,ACTOR,Tifa
@@ -8133,7 +8133,7 @@ $tk_slu5a_80_0902_0020_blt_0,,Wymer. ¿Estás bien?
 $tk_slu5a_80_0902_0020_blt_0,ACTOR,Barret
 $tk_slu5a_80_0902_0030_ald_0,,"La patrulla se ha dividido para<br>rescatar a los heridos, los que pueden moverse."
 $tk_slu5a_80_0902_0030_ald_0,ACTOR,Wymer
-$tk_slu5a_80_0902_0040_ald_0,,"Me gustaría decir que lo dejo en vuestras manos,<br>pero hay un gran problema."
+$tk_slu5a_80_0902_0040_ald_0,,"Me gustaría decir que me encargo yo, / pero hay un gran problema."
 $tk_slu5a_80_0902_0040_ald_0,ACTOR,Wymer
 $tk_slu5a_80_0902_0050_ald_0,,El rumor era cierto.
 $tk_slu5a_80_0902_0050_ald_0,ACTOR,Wymer
@@ -8383,7 +8383,7 @@ $tk_slu5a_80_1230_0020_cld_0,,Eres Kyrie.
 $tk_slu5a_80_1230_0020_cld_0,ACTOR,Cloud
 $tk_slu5a_80_1230_0030_kre_0,,¿Quién es Kyrie?<br>Qué nombre tan mono.
 $tk_slu5a_80_1230_0030_kre_0,ACTOR,Kyrie
-$tk_slu5a_80_1230_0040_tif_0,,Una amiga tuya está preocupada porque le has quitado todos sus bienes.
+$tk_slu5a_80_1230_0040_tif_0,,Nuestro amigo está preocupado porque le has quitado todo lo que tenía.
 $tk_slu5a_80_1230_0040_tif_0,ACTOR,Tifa
 $tk_slu5a_80_1230_0050_kre_0,,"Ah, ¿por eso?<br>No me asustes."
 $tk_slu5a_80_1230_0050_kre_0,ACTOR,Kyrie
@@ -8993,7 +8993,7 @@ $tk_slu5b_11_0071_0020_mbn_0,,Disculpe. En este momento todos los implicados<br>
 $tk_slu5b_11_0071_0020_mbn_0,ACTOR,
 $tk_slu5b_11_0071_0030_mbn_0,,"Venga ya, dense prisa.<br>Tengo trabajo esperándome arriba."
 $tk_slu5b_11_0071_0030_mbn_0,ACTOR,
-$tk_slu5b_11_0071_0040_mbn_0,,"Oye, vosotros.<br>Si os vais a quejar, hacedlo a Avalancha."
+$tk_slu5b_11_0071_0040_mbn_0,,"Oye, vosotros.<br>Si os vais a quejar, quejaros a Avalancha."
 $tk_slu5b_11_0071_0040_mbn_0,ACTOR,
 $tk_slu5b_11_0071_0050_mbn_0,,Eso es. Culpar al jefe de estación<br>es equivocarse de blanco.
 $tk_slu5b_11_0071_0050_mbn_0,ACTOR,
@@ -9071,11 +9071,11 @@ $tk_slu5b_11_0153_0010_mbn_0,,¿No te llevas un estofado?
 $tk_slu5b_11_0153_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0160_0010_mbn_0,,Este aroma...<br>Me recuerda al suburbio del sector 5.
 $tk_slu5b_11_0160_0010_mbn_0,ACTOR,
-$tk_slu5b_11_0160_0020_mbn_0,,A veces me entra una nostalgia tremenda.<br>Es lo único que echo de menos de la placa.
+$tk_slu5b_11_0160_0020_mbn_0,,A veces me entra una nostalgia tremenda.<br>Es lo único que echo de menos de la plataforma.
 $tk_slu5b_11_0160_0020_mbn_0,ACTOR,
 $tk_slu5b_11_0171_0010_mbn_0,,Especialidad del suburbio del sector 5.<br>¿Unas albóndigas?
 $tk_slu5b_11_0171_0010_mbn_0,ACTOR,
-$tk_slu5b_11_0172_0010_mbn_0,,Es una salsa agridulce secreta.
+$tk_slu5b_11_0172_0010_mbn_0,,Es una salsa secreta dulce y picante.
 $tk_slu5b_11_0172_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0173_0010_mbn_0,,Lleva especias cultivadas en los suburbios.
 $tk_slu5b_11_0173_0010_mbn_0,ACTOR,
@@ -9167,7 +9167,7 @@ $tk_slu5b_11_0266_0010_mbn_0,,Más adelante está el suburbio del sector 5. Qué
 $tk_slu5b_11_0266_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0267_0010_mbn_0,,El suburbio de noche. Qué nervios.
 $tk_slu5b_11_0267_0010_mbn_0,ACTOR,
-$tk_slu5b_11_0271_0010_mbn_0,,"Nací en la placa,<br>pero el suburbio del sector 5 es mi favorito."
+$tk_slu5b_11_0271_0010_mbn_0,,"Nací en la plataforma,<br>pero el suburbio del sector 5 es mi favorito."
 $tk_slu5b_11_0271_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0272_0010_mbn_0,,"Que me gusten los suburbios, ¿es raro?"
 $tk_slu5b_11_0272_0010_mbn_0,ACTOR,
@@ -9489,7 +9489,7 @@ $tk_slu5b_11_0732_0010_mbn_0,,¿Volverán a poner bombas?
 $tk_slu5b_11_0732_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0733_0010_mbn_0,,Estoy muy angustiada.
 $tk_slu5b_11_0733_0010_mbn_0,ACTOR,
-$tk_slu5b_11_0737_0010_mbn_0,,Wutai es una necia.
+$tk_slu5b_11_0737_0010_mbn_0,,Qué necios son los de Wutai.
 $tk_slu5b_11_0737_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0738_0010_mbn_0,,¿Y si hay guerra?
 $tk_slu5b_11_0738_0010_mbn_0,ACTOR,
@@ -9653,7 +9653,7 @@ $tk_slu5b_11_0882_0010_5m02_0,,Aeris es una buena chica.
 $tk_slu5b_11_0882_0010_5m02_0,ACTOR,Propietario del restaurante
 $tk_slu5b_11_0883_0010_5m02_0,,¿Qué? ¿Te quedas a comer?
 $tk_slu5b_11_0883_0010_5m02_0,ACTOR,Propietario del restaurante
-$tk_slu5b_11_0884_0010_5m02_0,,"Aeris, cuenta conmigo otra vez."
+$tk_slu5b_11_0884_0010_5m02_0,,"Aeris, volveré a pedirte ayuda."
 $tk_slu5b_11_0884_0010_5m02_0,ACTOR,Propietario del restaurante
 $tk_slu5b_11_0891_0010_mbn_0,,¿Quieres un arma?
 $tk_slu5b_11_0891_0010_mbn_0,ACTOR,
@@ -9685,13 +9685,13 @@ $tk_slu5b_11_0952_0010_mbn_0,,Me gustaría repetirlo.
 $tk_slu5b_11_0952_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0952_0020_mbn_0,,"Tú solo quieres salir en la tele, ¿no?"
 $tk_slu5b_11_0952_0020_mbn_0,ACTOR,
-$tk_slu5b_11_0960_0010_mbn_0,,He decidido acoger y criar<br>al de la placa del sector 7 y al niño de la Casa de las Hojas.
+$tk_slu5b_11_0960_0010_mbn_0,,He decidido acoger y criar<br>al de la plataforma del sector 7 y al niño de la Casa de las Hojas.
 $tk_slu5b_11_0960_0010_mbn_0,ACTOR,
 $tk_slu5b_11_0960_0020_mbn_0,,¿Te vas?
 $tk_slu5b_11_0960_0020_mbn_0,ACTOR,
 $tk_slu5b_11_0960_0030_mbn_0,,"Sí. Lo he pensado mucho, pero..."
 $tk_slu5b_11_0960_0030_mbn_0,ACTOR,
-$tk_slu5b_11_0960_0040_mbn_0,,Qué soledad.
+$tk_slu5b_11_0960_0040_mbn_0,,Vamos a echarte de menos.
 $tk_slu5b_11_0960_0040_mbn_0,ACTOR,
 $tk_slu5b_11_0960_0050_mbn_0,,"Cuando me establezca, vendré de visita.<br>Para mí, mi hogar está aquí."
 $tk_slu5b_11_0960_0050_mbn_0,ACTOR,
@@ -9819,15 +9819,15 @@ $tk_slu5b_11_1123_0010_mbn_0,,Mmm... Actuar es difícil.
 $tk_slu5b_11_1123_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1124_0010_mbn_0,,Ojalá volviera la señorita Jessie.
 $tk_slu5b_11_1124_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1131_0010_mbn_0,,¡Salto hasta la placa!
+$tk_slu5b_11_1131_0010_mbn_0,,¡Salto hasta la plataforma!
 $tk_slu5b_11_1131_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1131_0020_mbn_0,,¡Salto!
 $tk_slu5b_11_1131_0020_mbn_0,ACTOR,
-$tk_slu5b_11_1131_0030_mbn_0,,¿Sabes? La placa<br>la construyeron los abuelos.
+$tk_slu5b_11_1131_0030_mbn_0,,¿Sabes? La plataforma<br>la construyeron los abuelos.
 $tk_slu5b_11_1131_0030_mbn_0,ACTOR,
 $tk_slu5b_11_1131_0040_mbn_0,,"Es increíble, ¿eh?"
 $tk_slu5b_11_1131_0040_mbn_0,ACTOR,
-$tk_slu5b_11_1132_0010_mbn_0,,Yo también quería construir la placa.
+$tk_slu5b_11_1132_0010_mbn_0,,Yo también quería construir la plataforma.
 $tk_slu5b_11_1132_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1132_0020_mbn_0,,Yo también.
 $tk_slu5b_11_1132_0020_mbn_0,ACTOR,
@@ -9845,11 +9845,11 @@ $tk_slu5b_11_1152_0010_mbn_0,,"El profesor dice que me haga comerciante,<br>pero
 $tk_slu5b_11_1152_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1153_0010_mbn_0,,Tú sí que tienes suerte. Pareces tan tranquilo.
 $tk_slu5b_11_1153_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1161_0010_mbn_0,,"Cuando cayó la placa del sector 6,<br>fue un jaleo enorme."
+$tk_slu5b_11_1161_0010_mbn_0,,"Cuando cayó la plataforma del sector 6,<br>fue un jaleo enorme."
 $tk_slu5b_11_1161_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1161_0020_mbn_0,,¿La placa se cae?
+$tk_slu5b_11_1161_0020_mbn_0,,¿La plataforma se cae?
 $tk_slu5b_11_1161_0020_mbn_0,ACTOR,
-$tk_slu5b_11_1161_0030_mbn_0,,Solo fue aquella vez. Ahora estoy bien.
+$tk_slu5b_11_1161_0030_mbn_0,,Solo pasó aquella vez. Ahora la plataforma está bien.
 $tk_slu5b_11_1161_0030_mbn_0,ACTOR,
 $tk_slu5b_11_1162_0010_mbn_0,,Pero después...<br>la ciudad se volvió peligrosa.
 $tk_slu5b_11_1162_0010_mbn_0,ACTOR,
@@ -9857,7 +9857,7 @@ $tk_slu5b_11_1162_0020_mbn_0,,"Lo sé.<br>Se llama Mercado del Muro, ¿verdad?"
 $tk_slu5b_11_1162_0020_mbn_0,ACTOR,
 $tk_slu5b_11_1162_0030_mbn_0,,"Escucha, no te acerques nunca."
 $tk_slu5b_11_1162_0030_mbn_0,ACTOR,
-$tk_slu5b_11_1171_0010_mbn_0,,"Cuando llegué a Midgar,<br>solo había la mitad de la placa."
+$tk_slu5b_11_1171_0010_mbn_0,,"Cuando llegué a Midgar,<br>solo había la mitad de la plataforma."
 $tk_slu5b_11_1171_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1171_0020_mbn_0,,¿De verdad?
 $tk_slu5b_11_1171_0020_mbn_0,ACTOR,
@@ -9869,9 +9869,9 @@ $tk_slu5b_11_1172_0020_mbn_0,,Claro que se veía.
 $tk_slu5b_11_1172_0020_mbn_0,ACTOR,
 $tk_slu5b_11_1176_0010_mbn_0,,"Al contarles viejas historias a los niños,<br>me puse sentimental."
 $tk_slu5b_11_1176_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1177_0010_mbn_0,,Me quedo mirando la placa.
+$tk_slu5b_11_1177_0010_mbn_0,,Me quedo mirando la plataforma.
 $tk_slu5b_11_1177_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1178_0010_mbn_0,,La placa es el cielo que construimos nosotros.
+$tk_slu5b_11_1178_0010_mbn_0,,La plataforma es el cielo que construimos nosotros.
 $tk_slu5b_11_1178_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1181_0010_mbn_0,,Ojalá se haga de noche pronto.
 $tk_slu5b_11_1181_0010_mbn_0,ACTOR,
@@ -9905,7 +9905,7 @@ $tk_slu5b_11_1213_0010_mbn_0,,"Está rico, ¿verdad?"
 $tk_slu5b_11_1213_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1214_0010_mbn_0,,"¡Je, je!"
 $tk_slu5b_11_1214_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1221_0010_mbn_0,,"Hazte rico, hazte rico."
+$tk_slu5b_11_1221_0010_mbn_0,,"Ponte rico, ponte rico."
 $tk_slu5b_11_1221_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1222_0010_mbn_0,,"Crece, crece."
 $tk_slu5b_11_1222_0010_mbn_0,ACTOR,
@@ -9913,7 +9913,7 @@ $tk_slu5b_11_1223_0010_mbn_0,,A las plantas hay que hablarles.
 $tk_slu5b_11_1223_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1224_0010_mbn_0,,"¿Quieres verduras, hermano?"
 $tk_slu5b_11_1224_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1225_0010_mbn_0,,"Cuando las recoja, te llevaré a Aeris."
+$tk_slu5b_11_1225_0010_mbn_0,,"Cuando las recoja, también le llevaré a Aeris."
 $tk_slu5b_11_1225_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1231_0010_mbn_0,,"Señor verdura, crece sano."
 $tk_slu5b_11_1231_0010_mbn_0,ACTOR,
@@ -9983,7 +9983,7 @@ $tk_slu5b_11_1341_0010_mbn_0,,¿Eres SOLDIER?
 $tk_slu5b_11_1341_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1342_0010_mbn_0,,"Si eres SOLDIER,<br>acaba con Avalancha."
 $tk_slu5b_11_1342_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1351_0010_mbn_0,,De joven vine a Midgar<br>y participé en la construcción de la placa.
+$tk_slu5b_11_1351_0010_mbn_0,,De joven vine a Midgar<br>y participé en la construcción de la plataforma.
 $tk_slu5b_11_1351_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1352_0010_mbn_0,,Qué recuerdos.
 $tk_slu5b_11_1352_0010_mbn_0,ACTOR,
@@ -9991,7 +9991,7 @@ $tk_slu5b_11_1361_0010_mbn_0,,"Aeris, hola."
 $tk_slu5b_11_1361_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1362_0010_mbn_0,,"Hazme otro ramo, ¿vale?"
 $tk_slu5b_11_1362_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1371_0010_mbn_0,,La placa y el reactor mako<br>son necesarios para Midgar.
+$tk_slu5b_11_1371_0010_mbn_0,,La plataforma y el reactor mako<br>son necesarios para Midgar.
 $tk_slu5b_11_1371_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1372_0010_mbn_0,,Avalancha...<br>¿en qué estará pensando?
 $tk_slu5b_11_1372_0010_mbn_0,ACTOR,
@@ -10011,7 +10011,7 @@ $tk_slu5b_11_1402_0010_mbn_0,,El sueldo no está nada mal.
 $tk_slu5b_11_1402_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1403_0010_mbn_0,,Es divertido acompañar a los abuelos.
 $tk_slu5b_11_1403_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1411_0010_mbn_0,,"Si tienes tiempo, ¿podrías<br>hacerle compañía a las abuelas?"
+$tk_slu5b_11_1411_0010_mbn_0,,"Si tienes tiempo, ¿podrías / hacerles compañía a las abuelas?"
 $tk_slu5b_11_1411_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1412_0010_mbn_0,,Ya me he cansado de oír historias antiguas.
 $tk_slu5b_11_1412_0010_mbn_0,ACTOR,
@@ -10163,7 +10163,7 @@ $tk_slu5b_11_1583_0010_mbn_0,,Se asustaron con el hombre de la capa negra.
 $tk_slu5b_11_1583_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1586_0010_mbn_0,,¡Aaah!
 $tk_slu5b_11_1586_0010_mbn_0,ACTOR,
-$tk_slu5b_11_1587_0010_mbn_0,,No los pillaré.
+$tk_slu5b_11_1587_0010_mbn_0,,No me pillaréis.
 $tk_slu5b_11_1587_0010_mbn_0,ACTOR,
 $tk_slu5b_11_1588_0010_mbn_0,,"¡Tú la llevas, ven aquí!"
 $tk_slu5b_11_1588_0010_mbn_0,ACTOR,
@@ -11223,7 +11223,7 @@ $tk_slu5b_20_5406_0010_5m36_0,,¡Toma!
 $tk_slu5b_20_5406_0010_5m36_0,ACTOR,
 $tk_slu5b_20_5406_0020_5m36_0,,¡Kuh!
 $tk_slu5b_20_5406_0020_5m36_0,ACTOR,
-$tk_slu5b_20_5407_0010_5w26_0,,¡Sí!
+$tk_slu5b_20_5407_0010_5w26_0,,¡Ja!
 $tk_slu5b_20_5407_0010_5w26_0,ACTOR,
 $tk_slu5b_20_5407_0020_5w26_0,,¡Fuh!
 $tk_slu5b_20_5407_0020_5w26_0,ACTOR,
@@ -11261,7 +11261,7 @@ $tk_slu5b_20_5480_0020_5m28_0,,"Para mejorar solo queda practicar, ¿verdad?"
 $tk_slu5b_20_5480_0020_5m28_0,ACTOR,Sara
 $tk_slu5b_20_5480_0030_5m28_0,,¡Vamos a dominar el Crash Box juntos!
 $tk_slu5b_20_5480_0030_5m28_0,ACTOR,Sara
-$tk_slu5b_20_5480_0040_5m28_0,,Enséñame otra vez cómo se hace. Prometido.
+$tk_slu5b_20_5480_0040_5m28_0,,Enséñame otra vez cómo se hace. ¿Me lo prometes?
 $tk_slu5b_20_5480_0040_5m28_0,ACTOR,Sara
 $tk_slu5b_20_5510_0010_5m30_0,,"Disculpe, ¿es usted<br>el famoso hombre para todo?"
 $tk_slu5b_20_5510_0010_5m30_0,ACTOR,Damon
@@ -11671,7 +11671,7 @@ $tk_slu5b_25_5310_0040_5m27_0,,"Yo abrí la tienda porque admiro a ese Mog, kupo
 $tk_slu5b_25_5310_0040_5m27_0,ACTOR,Moguya
 $tk_slu5b_25_5310_0060_5m27_0,,"Se cambia por ""medallas moguri"", kupo."
 $tk_slu5b_25_5310_0060_5m27_0,ACTOR,Moguya
-$tk_slu5b_25_5310_0110_5m27_0,,"Que caiga una placa es una emergencia, kupo."
+$tk_slu5b_25_5310_0110_5m27_0,,"Que caiga una plataforma es una emergencia, kupo."
 $tk_slu5b_25_5310_0110_5m27_0,ACTOR,Moguya
 $tk_slu5b_25_5310_0120_5m27_0,,"Voy a abrir la tienda también a los no socios, kupo."
 $tk_slu5b_25_5310_0120_5m27_0,ACTOR,Moguya
@@ -11683,7 +11683,7 @@ $tk_slu5b_30_2000_0010_cld_0,,Se ve el cielo.
 $tk_slu5b_30_2000_0010_cld_0,ACTOR,Cloud
 $tk_slu5b_30_2000_0020_art_0,,"Arriba están en obras.<br>Da un poco de miedo, ¿eh?"
 $tk_slu5b_30_2000_0020_art_0,ACTOR,Aeris
-$tk_slu5b_30_2001_0020_art_0,,Dicen que durante la construcción de Midgar<br>se cayó una placa.
+$tk_slu5b_30_2001_0020_art_0,,Dicen que durante la construcción de Midgar<br>se cayó una plataforma.
 $tk_slu5b_30_2001_0020_art_0,ACTOR,Aeris
 $tk_slu5b_30_2001_0030_art_0,,"Fue antes de que la gente empezara a vivir allí,<br>así que no fue grave."
 $tk_slu5b_30_2001_0030_art_0,ACTOR,Aeris
@@ -11691,7 +11691,7 @@ $tk_slu5b_30_2012_0010__0,,
 $tk_slu5b_30_2012_0010__0,ACTOR,
 $tk_slu5b_30_2012_0020__0,,
 $tk_slu5b_30_2012_0020__0,ACTOR,
-$tk_slu5b_30_2020_0010_art_0,,La placa que cayó se quedó tal cual.
+$tk_slu5b_30_2020_0010_art_0,,La plataforma que cayó se quedó tal cual.
 $tk_slu5b_30_2020_0010_art_0,ACTOR,Aeris
 $tk_slu5b_30_2020_0020_cld_0,,¿Vamos a pasar por aquí?
 $tk_slu5b_30_2020_0020_cld_0,ACTOR,Cloud
@@ -12061,13 +12061,13 @@ $tk_slu5b_40_3402_1020_mom_0,,Tienes mucho valor.
 $tk_slu5b_40_3402_1020_mom_0,ACTOR,Madame M
 $tk_slu5b_40_3402_2020_mom_0,,"Oye, eres muy pesado."
 $tk_slu5b_40_3402_2020_mom_0,ACTOR,Madame M
-$tk_slu5b_40_3404_0014_sum_0,,"Eh, Mam me ha contado lo tuyo."
+$tk_slu5b_40_3404_0014_sum_0,,"Eh, Madame M me ha contado lo tuyo."
 $tk_slu5b_40_3404_0014_sum_0,ACTOR,"Sam, el experto en chocobos"
 $tk_slu5b_40_3404_0020_sum_0,,Te haces campeón acompañado de una mujer<br>y ahora sales de juerga mientras ella no está.
 $tk_slu5b_40_3404_0020_sum_0,ACTOR,"Sam, el experto en chocobos"
 $tk_slu5b_40_3404_0030_cld_0,,¿Qué?
 $tk_slu5b_40_3404_0030_cld_0,ACTOR,Cloud
-$tk_slu5b_40_3404_0040_sum_0,,No te enfades.<br>Seguro que Mam te ha dado un azote.
+$tk_slu5b_40_3404_0040_sum_0,,No te enfades.<br>Seguro que Madame M te ha dado un azote.
 $tk_slu5b_40_3404_0040_sum_0,ACTOR,"Sam, el experto en chocobos"
 $tk_slu5b_40_3404_0050_sum_0,,"El chaval es fuerte, eso está claro,<br>pero por lo demás..."
 $tk_slu5b_40_3404_0050_sum_0,ACTOR,"Sam, el experto en chocobos"
@@ -12123,7 +12123,7 @@ $tk_slu5b_40_3414_0010_jny_0,,"Bueno, yo me quedo aquí."
 $tk_slu5b_40_3414_0010_jny_0,ACTOR,Johnny
 $tk_slu5b_40_3414_0020_jny_0,,No quiero ser un estorbo.
 $tk_slu5b_40_3414_0020_jny_0,ACTOR,Johnny
-$tk_slu5b_40_3414_0030_cld_0,,"Vuelve a la tienda de Mam. Si sale Aeris,<br>dile que espere hasta que yo vuelva."
+$tk_slu5b_40_3414_0030_cld_0,,"Vuelve a la tienda de Madame M. Si sale Aeris,<br>dile que espere hasta que yo vuelva."
 $tk_slu5b_40_3414_0030_cld_0,ACTOR,Cloud
 $tk_slu5b_40_3414_0040_jny_0,,Entendido.
 $tk_slu5b_40_3414_0040_jny_0,ACTOR,Johnny
@@ -12205,7 +12205,7 @@ $tk_slu5b_40_3677_0010_6m02_0,,"¡Señoritas de ahí!<br>Comed, bebed y divertí
 $tk_slu5b_40_3677_0010_6m02_0,ACTOR,Relaciones
 $tk_slu5b_40_3677_0015_6m02_0,,Hay un trabajo en el que también podéis ganar dinero.<br>¿Qué os parece?
 $tk_slu5b_40_3677_0015_6m02_0,ACTOR,Relaciones
-$tk_slu5b_40_3679_0010_plm_0,,"¡Genial, genial!<br>Bien, ahora voy a donde Mam..."
+$tk_slu5b_40_3679_0010_plm_0,,"¡Genial, genial!<br>Bien, ahora voy a donde Madame M..."
 $tk_slu5b_40_3679_0010_plm_0,ACTOR,Palmer
 $tk_slu5b_40_3679_0020_6w09_0,,"Director, ya es la hora."
 $tk_slu5b_40_3679_0020_6w09_0,ACTOR,Secretaria
@@ -12231,7 +12231,7 @@ $tk_slu5b_40_3695_0010_cl02_0,,"Hay objetos muy caros, tenga cuidado."
 $tk_slu5b_40_3695_0010_cl02_0,ACTOR,Lacayo de Corneo
 $tk_slu5b_40_3696_0010_cl02_0,,Espere tranquilamente en la habitación.
 $tk_slu5b_40_3696_0010_cl02_0,ACTOR,Lacayo de Corneo
-$tk_slu5b_40_3701_0010_cl02_0,,¿Recomendada por Mam? Qué mona.
+$tk_slu5b_40_3701_0010_cl02_0,,¿Recomendada por Madame M? Qué mona.
 $tk_slu5b_40_3701_0010_cl02_0,ACTOR,Lacayo de Corneo
 $tk_slu5b_40_3702_0010_cl03_0,,¿Recomendada por Aniyan? Nada mal.
 $tk_slu5b_40_3702_0010_cl03_0,ACTOR,Lacayo de Corneo
@@ -12317,7 +12317,7 @@ $tk_slu5b_40_5001_0070_mry_0,,¡Eso digo yo!
 $tk_slu5b_40_5001_0070_mry_0,ACTOR,Mireia
 $tk_slu5b_40_5010_0020_mry_0,,"Vaya, así que tú eres<br>el hombre para todo."
 $tk_slu5b_40_5010_0020_mry_0,ACTOR,Mireia
-$tk_slu5b_40_5010_0030_mry_0,,¿Eres el hombre para todo del que hablaba Mam?
+$tk_slu5b_40_5010_0030_mry_0,,¿Eres el hombre para todo del que hablaba Madame M?
 $tk_slu5b_40_5010_0030_mry_0,ACTOR,Mireia
 $tk_slu5b_40_5010_0040_mry_0,,Es lo de hace un momento.
 $tk_slu5b_40_5010_0040_mry_0,ACTOR,Mireia
@@ -12473,7 +12473,7 @@ $tk_slu5b_40_5220_0010_6m11_0,,"Te esperaba, campeón."
 $tk_slu5b_40_5220_0010_6m11_0,ACTOR,Vigilante
 $tk_slu5b_40_5220_0012_6m11_0,,Las gradas están llenas.<br>¡Haz que se emocionen!
 $tk_slu5b_40_5220_0012_6m11_0,ACTOR,Vigilante
-$tk_slu5b_40_5220_0020_cld_0,,¿Qué curso quieres empezar?
+$tk_slu5b_40_5220_0020_cld_0,,¿Qué combate quieres empezar?
 $tk_slu5b_40_5220_0020_cld_0,ACTOR,Cloud
 $tk_slu5b_40_5223_0010_6m11_0,,
 $tk_slu5b_40_5223_0010_6m11_0,ACTOR,Vigilante
@@ -12965,7 +12965,7 @@ $tk_slu5b_40_5713_0060_jny_0,,"¡""Inspiración""!"
 $tk_slu5b_40_5713_0060_jny_0,ACTOR,Johnny
 $tk_slu5b_40_5713_0070_kusu_0,,¡Exacto!<br>Los dueños de las tiendas de por aquí somos viejos conocidos.
 $tk_slu5b_40_5713_0070_kusu_0,ACTOR,Farmacéutico
-$tk_slu5b_40_5713_0072_kusu_0,,Nos reunimos cada noche y jugamos a las prendas.
+$tk_slu5b_40_5713_0072_kusu_0,,Nos reunimos cada noche y apostamos objetos.
 $tk_slu5b_40_5713_0072_kusu_0,ACTOR,Farmacéutico
 $tk_slu5b_40_5713_0080_kusu_0,,"Tras ir y venir, acabó en mis manos.<br>Aquí tienes, ahora es tuyo."
 $tk_slu5b_40_5713_0080_kusu_0,ACTOR,Farmacéutico
@@ -13135,7 +13135,7 @@ $tk_slu5b_40_5787_2010_sngm_0,,"Por favor, ven también a mis conciertos."
 $tk_slu5b_40_5787_2010_sngm_0,ACTOR,Cantante
 $tk_slu5b_40_5800_0010_6m11_0,,"Eh, campeón."
 $tk_slu5b_40_5800_0010_6m11_0,ACTOR,Vigilante
-$tk_slu5b_40_5800_0012_6m11_0,,Un mensaje de Mam.<br>Parece que Aeris tardará todavía en cambiarse.
+$tk_slu5b_40_5800_0012_6m11_0,,Un mensaje de Madame M.<br>Parece que Aeris tardará todavía en cambiarse.
 $tk_slu5b_40_5800_0012_6m11_0,ACTOR,Vigilante
 $tk_slu5b_40_5800_0020_6m11_0,,"Y mientras esperas,<br>¿no podrías hacer otro trabajito?"
 $tk_slu5b_40_5800_0020_6m11_0,ACTOR,Vigilante
@@ -13151,7 +13151,7 @@ $tk_slu5b_40_5801_0010_cld_0,,¿Marcar todas las misiones secundarias como compl
 $tk_slu5b_40_5801_0010_cld_0,ACTOR,
 $tk_slu5b_40_5802_0010_cld_0,,Provisional: con esto hemos terminado.
 $tk_slu5b_40_5802_0010_cld_0,ACTOR,
-$tk_slu5b_40_5803_0010_cld_0,,El encargo está resuelto.<br>¿Volvemos con Mam?
+$tk_slu5b_40_5803_0010_cld_0,,El encargo está resuelto.<br>¿Volvemos con Madame M?
 $tk_slu5b_40_5803_0010_cld_0,ACTOR,Cloud
 $tk_slu5b_40_5804_0010_cld_0,,Ya va siendo hora de volver con Sam.
 $tk_slu5b_40_5804_0010_cld_0,ACTOR,Cloud
@@ -13181,7 +13181,7 @@ $tk_slu5b_40_5822_0022_6m11_0,,¡La venganza de la Máquina Cortadora<br>ha sido
 $tk_slu5b_40_5822_0022_6m11_0,ACTOR,Vigilante
 $tk_slu5b_40_5824_0010_mom_0,,Buen trabajo.<br>Esto es tu parte. Tómala.
 $tk_slu5b_40_5824_0010_mom_0,ACTOR,Madame M
-$tk_slu5b_40_5824_0030_cld_0,,"Mam, Aeris..."
+$tk_slu5b_40_5824_0030_cld_0,,"Madame M, Aeris..."
 $tk_slu5b_40_5824_0030_cld_0,ACTOR,Cloud
 $tk_slu5b_40_5824_0040_mom_0,,Todavía se está peinando.<br>He pensado que había tiempo para ver un combate.
 $tk_slu5b_40_5824_0040_mom_0,ACTOR,Madame M
@@ -13273,7 +13273,7 @@ $tk_slu5b_40_9040_0045_cld_0,,※Previsto para uso futuro (no ocurre nada)
 $tk_slu5b_40_9040_0045_cld_0,ACTOR,
 $tk_slu5b_40_9040_0055_cld_0,,※Se ha desbloqueado la ruta de Sam
 $tk_slu5b_40_9040_0055_cld_0,ACTOR,
-$tk_slu5b_40_9040_0065_cld_0,,※Se ha desbloqueado la ruta de Mam
+$tk_slu5b_40_9040_0065_cld_0,,※Se ha desbloqueado la ruta de Madame M
 $tk_slu5b_40_9040_0065_cld_0,ACTOR,
 $tk_slu5b_41_1000_0010_teis_0,,"Mmm, no sale mucho fuego."
 $tk_slu5b_41_1000_0010_teis_0,ACTOR,Cocinero
@@ -13705,7 +13705,7 @@ $tk_slu5b_41_5729_0010_clof_0,,¿Eliges tú también?<br>¿Qué tal este tan sua
 $tk_slu5b_41_5729_0010_clof_0,ACTOR,Sastre
 $tk_slu5b_41_5729_0020_jny_0,,Este tan brillante también parece bueno.
 $tk_slu5b_41_5729_0020_jny_0,ACTOR,Johnny
-$tk_slu5b_41_5730_0010_6qd1_0,,¡Adelante!
+$tk_slu5b_41_5730_0010_6qd1_0,,¡Está ocupado!
 $tk_slu5b_41_5730_0010_6qd1_0,ACTOR,Cliente de la farmacia
 $tk_slu5b_41_5740_0010_6qd2_0,,"No puedo, solo con este olor..."
 $tk_slu5b_41_5740_0010_6qd2_0,ACTOR,Cliente de la farmacia
@@ -13919,7 +13919,7 @@ $tk_slu5b_45_0271_0030_mbn_0,,El nuestro usa hojas distintas.
 $tk_slu5b_45_0271_0030_mbn_0,ACTOR,
 $tk_slu5b_45_0272_0010_mbn_0,,"Patrón, ¡otra taza bien cargada!"
 $tk_slu5b_45_0272_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0272_0020_mbn_0,,¡Y a mí una de las agotadas!
+$tk_slu5b_45_0272_0020_mbn_0,,¡Y a mí una bien cargada!
 $tk_slu5b_45_0272_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0272_0030_mbn_0,,"No me importa, pero es caro.<br>Al fin y al cabo, las hojas son distintas."
 $tk_slu5b_45_0272_0030_mbn_0,ACTOR,
@@ -14077,7 +14077,7 @@ $tk_slu5b_45_0394_0020_mbn_0,,¡Cómpratela tú!
 $tk_slu5b_45_0394_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0401_0010_mbn_0,,No entiendo a los de arriba.<br>Pagar por hacer turismo por los suburbios...
 $tk_slu5b_45_0401_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0401_0020_mbn_0,,Debe de ser muy aburrido vivir en la placa.
+$tk_slu5b_45_0401_0020_mbn_0,,Debe de ser muy aburrido vivir en la plataforma.
 $tk_slu5b_45_0401_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0402_0010_mbn_0,,Los turistas quieren divertirse.<br>La emoción de ver a una fiera enjaulada.
 $tk_slu5b_45_0402_0010_mbn_0,ACTOR,
@@ -14119,7 +14119,7 @@ $tk_slu5b_45_0446_0020_mbn_0,,Este torneo a mí también me ha emocionado.
 $tk_slu5b_45_0446_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0447_0010_mbn_0,,"Camarada, ¡la próxima vez apuesta también toda tu fortuna!"
 $tk_slu5b_45_0447_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0447_0020_mbn_0,,Eso me lo pienso.
+$tk_slu5b_45_0447_0020_mbn_0,,Eso lo rechazo.
 $tk_slu5b_45_0447_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0451_0010_mbn_0,,"Oye, ¿tienes planes después?<br>¿Te apetece divertirte un poco?"
 $tk_slu5b_45_0451_0010_mbn_0,ACTOR,
@@ -14191,7 +14191,7 @@ $tk_slu5b_45_0522_0010_mbn_0,,Solo 10 guiles la hora.
 $tk_slu5b_45_0522_0010_mbn_0,ACTOR,
 $tk_slu5b_45_0523_0010_mbn_0,,Te pongo buenas chicas.
 $tk_slu5b_45_0523_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0531_0010_mbn_0,,"Si pudieras vivir en la placa, ¿qué harías?"
+$tk_slu5b_45_0531_0010_mbn_0,,"Si pudieras vivir en la plataforma, ¿qué harías?"
 $tk_slu5b_45_0531_0010_mbn_0,ACTOR,
 $tk_slu5b_45_0531_0020_mbn_0,,"Aunque me lo pidieran, no."
 $tk_slu5b_45_0531_0020_mbn_0,ACTOR,
@@ -14203,7 +14203,7 @@ $tk_slu5b_45_0532_0020_mbn_0,,"A cambio, la libertad y las oportunidades depende
 $tk_slu5b_45_0532_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0532_0030_mbn_0,,Y mira el incidente del reactor mako de estos días.
 $tk_slu5b_45_0532_0030_mbn_0,ACTOR,
-$tk_slu5b_45_0532_0040_mbn_0,,Sí. Ya no se puede decir que estar<br>encima de la placa sea seguro.
+$tk_slu5b_45_0532_0040_mbn_0,,Sí. Ya no se puede decir que estar<br>encima de la plataforma sea seguro.
 $tk_slu5b_45_0532_0040_mbn_0,ACTOR,
 $tk_slu5b_45_0541_0010_mbn_0,,Hamburguesa monstruo...<br>¿Es carne de monstruo?
 $tk_slu5b_45_0541_0010_mbn_0,ACTOR,
@@ -14279,13 +14279,13 @@ $tk_slu5b_45_0621_0010_mbn_0,,"Últimamente insistes mucho con los bollos de mie
 $tk_slu5b_45_0621_0010_mbn_0,ACTOR,
 $tk_slu5b_45_0621_0020_mbn_0,,Es para los clientes de arriba.<br>Lo dulce gusta.
 $tk_slu5b_45_0621_0020_mbn_0,ACTOR,
-$tk_slu5b_45_0622_0010_mbn_0,,"Lo estrella de esta tienda es el clásico ""nio bao"", ¿no?"
+$tk_slu5b_45_0622_0010_mbn_0,,"La estrella de esta tienda es el clásico ""bao de carne"", ¿no?"
 $tk_slu5b_45_0622_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0622_0020_mbn_0,,"El nio bao usa carne de eso.<br>No le gustará a la gente de la placa, ¿verdad?"
+$tk_slu5b_45_0622_0020_mbn_0,,"El nio bao usa carne de eso.<br>No le gustará a la gente de la plataforma, ¿verdad?"
 $tk_slu5b_45_0622_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0631_0010_mbn_0,,"De vez en cuando, probemos algo distinto."
 $tk_slu5b_45_0631_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0631_0020_mbn_0,,"Vaya, qué raro.<br>Ojalá no se caiga de la placa."
+$tk_slu5b_45_0631_0020_mbn_0,,"Vaya, qué raro.<br>Ojalá no se caiga de la plataforma."
 $tk_slu5b_45_0631_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0632_0010_mbn_0,,"¿No quieres probar lo nuevo?<br>Se llama ""tempura bao""."
 $tk_slu5b_45_0632_0010_mbn_0,ACTOR,
@@ -14311,13 +14311,13 @@ $tk_slu5b_45_0662_0010_mbn_0,,El baño después de beber esto...<br>¿cómo ser�
 $tk_slu5b_45_0662_0010_mbn_0,ACTOR,
 $tk_slu5b_45_0671_0010_mbn_0,,Ya entiendo por qué hay tanta comida<br>exclusiva del Mercado del Muro.
 $tk_slu5b_45_0671_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0671_0011_mbn_0,,"Es que en la placa no dan permiso de venta<br>por los ingredientes, los aditivos y todo eso."
+$tk_slu5b_45_0671_0011_mbn_0,,"Es que en la plataforma no dan permiso de venta<br>por los ingredientes, los aditivos y todo eso."
 $tk_slu5b_45_0671_0011_mbn_0,ACTOR,
 $tk_slu5b_45_0672_0010_mbn_0,,"Y encima está delicioso, qué pecado..."
 $tk_slu5b_45_0672_0010_mbn_0,ACTOR,
 $tk_slu5b_45_0681_0010_mbn_0,,"¿Señorita, de turismo?<br>Puedo hacer de guía."
 $tk_slu5b_45_0681_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0681_0020_mbn_0,,¿También quieres guardaespaldas?<br>Una sola persona es peligroso.
+$tk_slu5b_45_0681_0020_mbn_0,,¿También quieres guardaespaldas?<br>Ir sola es peligroso.
 $tk_slu5b_45_0681_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0681_0030_mbn_0,,"No, gracias."
 $tk_slu5b_45_0681_0030_mbn_0,ACTOR,
@@ -14339,7 +14339,7 @@ $tk_slu5b_45_0702_0010_teis_0,,¡Bienvenido!<br>Siéntese donde quiera.
 $tk_slu5b_45_0702_0010_teis_0,ACTOR,Cocinero
 $tk_slu5b_45_0703_0010_teis_0,,¿Qué va a pedir?
 $tk_slu5b_45_0703_0010_teis_0,ACTOR,Cocinero
-$tk_slu5b_45_0704_0010_teis_0,,"Lo recomendado es,<br>como no, el menú recomendado."
+$tk_slu5b_45_0704_0010_teis_0,,"Lo recomendado es, / cómo no, el menú recomendado."
 $tk_slu5b_45_0704_0010_teis_0,ACTOR,Cocinero
 $tk_slu5b_45_0706_0010_teis_0,,Antes me ayudaste.<br>Come algo.
 $tk_slu5b_45_0706_0010_teis_0,ACTOR,Cocinero
@@ -14419,7 +14419,7 @@ $tk_slu5b_45_0791_0010_mbn_0,,"Es una ciudad interesante, el Mercado del Muro."
 $tk_slu5b_45_0791_0010_mbn_0,ACTOR,
 $tk_slu5b_45_0791_0020_mbn_0,,"Si solo vienes a verlo, sí.<br>Para vivir, es una ciudad complicada."
 $tk_slu5b_45_0791_0020_mbn_0,ACTOR,
-$tk_slu5b_45_0792_0010_mbn_0,,¿No es interesante lo de arriba de la placa?
+$tk_slu5b_45_0792_0010_mbn_0,,¿No es interesante lo de arriba de la plataforma?
 $tk_slu5b_45_0792_0010_mbn_0,ACTOR,
 $tk_slu5b_45_0792_0020_mbn_0,,"Bueno, no es incómodo para vivir, pero..."
 $tk_slu5b_45_0792_0020_mbn_0,ACTOR,
@@ -14435,7 +14435,7 @@ $tk_slu5b_45_0802_0020_mbn_0,,Qué remedio. Me dejaré beber contigo.<br>¡Otro 
 $tk_slu5b_45_0802_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0811_0010_mbn_0,,¿Está todo preparado como siempre?
 $tk_slu5b_45_0811_0010_mbn_0,ACTOR,
-$tk_slu5b_45_0811_0020_mbn_0,,"¡Sí!<br>De paso, también he pedido encargado eso y aquello."
+$tk_slu5b_45_0811_0020_mbn_0,,"¡Sí!<br>De paso, también he encargado eso y aquello."
 $tk_slu5b_45_0811_0020_mbn_0,ACTOR,
 $tk_slu5b_45_0811_0030_mbn_0,,"Okay, buena gestión."
 $tk_slu5b_45_0811_0030_mbn_0,ACTOR,
@@ -14757,7 +14757,7 @@ $tk_slu5b_45_1231_0010_mbn_0,,"¡Jefe, añade pulpo y shirataki!"
 $tk_slu5b_45_1231_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1231_0020_mbn_0,,"¡Y yo, rodajas de gysahl y tofu frito!"
 $tk_slu5b_45_1231_0020_mbn_0,ACTOR,
-$tk_slu5b_45_1231_0030_mbn_0,,"¡Ganmo y tuétano de ternera,<br>y pajarito bien cocido!"
+$tk_slu5b_45_1231_0030_mbn_0,,"¡Ganmo y tendón de ternera, / y pahsana bien cocida!"
 $tk_slu5b_45_1231_0030_mbn_0,ACTOR,
 $tk_slu5b_45_1231_0040_mbn_0,,¡Dos bombas con huevo!
 $tk_slu5b_45_1231_0040_mbn_0,ACTOR,
@@ -14903,11 +14903,11 @@ $tk_slu5b_45_1362_0010_mbn_0,,Tengo que despejarme un poco...
 $tk_slu5b_45_1362_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1363_0010_mbn_0,,Puede que necesite un hombro...
 $tk_slu5b_45_1363_0010_mbn_0,ACTOR,
-$tk_slu5b_45_1371_0010_mbn_0,,Yo vengo a beber todas las noches porque está Mam.
+$tk_slu5b_45_1371_0010_mbn_0,,Yo vengo a beber todas las noches porque está Madame M.
 $tk_slu5b_45_1371_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1371_0020_mbn_0,,"Ya, ya.<br>Seguro que dices lo mismo en todas partes."
 $tk_slu5b_45_1371_0020_mbn_0,ACTOR,
-$tk_slu5b_45_1372_0010_mbn_0,,"Es verdad, solo tengo ojos para Mam.<br>Como prueba, te dejo una botella."
+$tk_slu5b_45_1372_0010_mbn_0,,"Es verdad, solo tengo ojos para Madame M.<br>Como prueba, te dejo una botella."
 $tk_slu5b_45_1372_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1372_0020_mbn_0,,Gracias. Vuelve también mañana.
 $tk_slu5b_45_1372_0020_mbn_0,ACTOR,
@@ -15031,7 +15031,7 @@ $tk_slu5b_45_1501_0020_mbn_0,,Es un negocio de espectáculos de primera que un g
 $tk_slu5b_45_1501_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1502_0010_mbn_0,,"Claro que, como es el Mercado del Muro,<br>también hay variedad en los números."
 $tk_slu5b_45_1502_0010_mbn_0,ACTOR,
-$tk_slu5b_45_1502_0020_mbn_0,,Así que la belleza nace del caos.<br>Arriba de la placa no se ve algo así.
+$tk_slu5b_45_1502_0020_mbn_0,,Así que la belleza nace del caos.<br>Arriba de la plataforma no se ve algo así.
 $tk_slu5b_45_1502_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1511_0010_mbn_0,,¿Te has enterado? Dicen que el espía de Corneo<br>ha recibido una paliza de alguien en el sector 7.
 $tk_slu5b_45_1511_0010_mbn_0,ACTOR,
@@ -15043,11 +15043,11 @@ $tk_slu5b_45_1512_0020_mbn_0,,"No lo sé, pero tengo un mal presentimiento..."
 $tk_slu5b_45_1512_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1521_0010_mbn_0,,"Ah, ¿tú también eres cliente de la casa de masajes?"
 $tk_slu5b_45_1521_0010_mbn_0,ACTOR,
-$tk_slu5b_45_1521_0020_mbn_0,,Ese placer indescriptible...<br>Me he enganchado. Aunque Mam da miedo.
+$tk_slu5b_45_1521_0020_mbn_0,,Ese placer indescriptible...<br>Me he enganchado. Aunque Madame M da miedo.
 $tk_slu5b_45_1521_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1522_0010_mbn_0,,Deshacer los dedos y ajustar todo el cuerpo.<br>Es una gran técnica.
 $tk_slu5b_45_1522_0010_mbn_0,ACTOR,
-$tk_slu5b_45_1522_0020_mbn_0,,Desde luego. Aunque Mam da miedo.
+$tk_slu5b_45_1522_0020_mbn_0,,Desde luego. Aunque Madame M da miedo.
 $tk_slu5b_45_1522_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1531_0010_mbn_0,,Hay mucha gente. ¿Pasa algo?
 $tk_slu5b_45_1531_0010_mbn_0,ACTOR,
@@ -15077,7 +15077,7 @@ $tk_slu5b_45_1551_0010_mbn_0,,"¡Uuh, qué bullicio!"
 $tk_slu5b_45_1551_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1551_0020_mbn_0,,"¡Ah, qué emoción!"
 $tk_slu5b_45_1551_0020_mbn_0,ACTOR,
-$tk_slu5b_45_1552_0010_mbn_0,,"Tú vienes por las conejitas,<br>¿verdad?"
+$tk_slu5b_45_1552_0010_mbn_0,,"Tú vienes por las abejitas, / ¿verdad?"
 $tk_slu5b_45_1552_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1552_0020_mbn_0,,"Y tú por los conejitos,<br>¿no?"
 $tk_slu5b_45_1552_0020_mbn_0,ACTOR,
@@ -15121,7 +15121,7 @@ $tk_slu5b_45_1602_0010_mbn_0,,Hay muchos clientes expulsados. Hay que vigilar bi
 $tk_slu5b_45_1602_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1612_0010_mbn_0,,Hola.<br>Buscamos conejitos y conejitas.
 $tk_slu5b_45_1612_0010_mbn_0,ACTOR,
-$tk_slu5b_45_1612_0020_mbn_0,,¿Por qué no pruebas a ser tú el que mira?
+$tk_slu5b_45_1612_0020_mbn_0,,¿Por qué no pruebas a ser tú el que está en el escenario?
 $tk_slu5b_45_1612_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1613_0010_mbn_0,,Te esperan un escenario y una vida de ensueño.
 $tk_slu5b_45_1613_0010_mbn_0,ACTOR,
@@ -15239,7 +15239,7 @@ $tk_slu5b_45_1721_0020_mbn_0,,Es la primera vez que consigo entradas SS.<br>He i
 $tk_slu5b_45_1721_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1721_0030_mbn_0,,Enhorabuena.
 $tk_slu5b_45_1721_0030_mbn_0,ACTOR,
-$tk_slu5b_45_1722_0010_mbn_0,,¿Tú eres de la placa?
+$tk_slu5b_45_1722_0010_mbn_0,,¿Tú eres de la plataforma?
 $tk_slu5b_45_1722_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1722_0020_mbn_0,,Sí. Mis padres me han pagado.<br>Perdona...
 $tk_slu5b_45_1722_0020_mbn_0,ACTOR,
@@ -15295,7 +15295,7 @@ $tk_slu5b_45_1802_0010_mbn_0,,Beber antes de dormir es mi estilo.<br>Déjame en 
 $tk_slu5b_45_1802_0010_mbn_0,ACTOR,
 $tk_slu5b_45_1811_0010_mbn_0,,"¿De verdad, hermano?<br>¿Vas a dejar que Corneo haga lo que quiera?"
 $tk_slu5b_45_1811_0010_mbn_0,ACTOR,
-$tk_slu5b_45_1811_0020_mbn_0,,"No, no es verdad."
+$tk_slu5b_45_1811_0020_mbn_0,,"No, no me parece bien."
 $tk_slu5b_45_1811_0020_mbn_0,ACTOR,
 $tk_slu5b_45_1811_0030_mbn_0,,"¡Entonces, vamos a darle la vuelta!"
 $tk_slu5b_45_1811_0030_mbn_0,ACTOR,
@@ -15485,13 +15485,13 @@ $tk_slu5b_45_2011_0010_mbn_0,,"Oh, la fuerza fluye de la palma por todo el cuerp
 $tk_slu5b_45_2011_0010_mbn_0,ACTOR,
 $tk_slu5b_45_2012_0010_mbn_0,,Estoy tan caliente y suave<br>que no parece mi cuerpo.
 $tk_slu5b_45_2012_0010_mbn_0,ACTOR,
-$tk_slu5b_45_2013_0010_mbn_0,,Esto engancha.<br>Yo ya no puedo vivir sin Mam.
+$tk_slu5b_45_2013_0010_mbn_0,,Esto engancha.<br>Yo ya no puedo vivir sin Madame M.
 $tk_slu5b_45_2013_0010_mbn_0,ACTOR,
 $tk_slu5b_45_2021_0010_mbn_0,,Bienvenido a la casa de masajes.<br>Experimente la máxima curación nacida de las palmas.
 $tk_slu5b_45_2021_0010_mbn_0,ACTOR,
 $tk_slu5b_45_2022_0010_mbn_0,,"Para curar a todos,<br>esta tienda abre hasta el amanecer."
 $tk_slu5b_45_2022_0010_mbn_0,ACTOR,
-$tk_slu5b_45_2023_0010_mbn_0,,Un consejo:<br>por nada del mundo hagas enfadar a Mam.
+$tk_slu5b_45_2023_0010_mbn_0,,Un consejo:<br>por nada del mundo hagas enfadar a Madame M.
 $tk_slu5b_45_2023_0010_mbn_0,ACTOR,
 $tk_slu5b_45_2031_0010_mbn_0,,"Quiero abrir una tienda en el centro, pero el alquiler es carísimo."
 $tk_slu5b_45_2031_0010_mbn_0,ACTOR,
@@ -16279,7 +16279,7 @@ $tk_slu5b_45_4373_0020_snk_0,,"Por favor, no se lo digas a mi mujer."
 $tk_slu5b_45_4373_0020_snk_0,ACTOR,Gerente de Shinra
 $tk_slu5b_45_4373_0030_snf_0,,Entendido. Es una investigación secreta.
 $tk_slu5b_45_4373_0030_snf_0,ACTOR,Amigo del gerente de Shinra
-$tk_slu5b_45_4381_0010_snk_0,,¡Usted es de la actuación de antes!<br>Un espectáculo tan magnífico que no se ve ni en la placa.
+$tk_slu5b_45_4381_0010_snk_0,,¡Usted es de la actuación de antes!<br>Un espectáculo tan magnífico que no se ve ni en la plataforma.
 $tk_slu5b_45_4381_0010_snk_0,ACTOR,Gerente de Shinra
 $tk_slu5b_45_4381_0020_snk_0,,Yo tampoco puedo quedarme atrás.<br>Haré vibrar mi espíritu Shinra y volveré a trabajar a tope.
 $tk_slu5b_45_4381_0020_snk_0,ACTOR,Gerente de Shinra
@@ -16315,7 +16315,7 @@ $tk_slu5b_45_4460_0020_6w02_0,,La esperamos.
 $tk_slu5b_45_4460_0020_6w02_0,ACTOR,Abejita
 $tk_slu5b_45_4460_0030_6w03_0,,"Si no vienes,<br>te pincharé con el aguijón."
 $tk_slu5b_45_4460_0030_6w03_0,ACTOR,Abejita
-$tk_slu5b_45_4470_0010_mbn_0,,¡Ha sido un escenario milagroso!
+$tk_slu5b_45_4470_0010_mbn_0,,¡Ha sido un número milagroso!
 $tk_slu5b_45_4470_0010_mbn_0,ACTOR,
 $tk_slu5b_45_4480_0010_mbn_0,,¡He visto algo increíble!
 $tk_slu5b_45_4480_0010_mbn_0,ACTOR,
@@ -16443,7 +16443,7 @@ $tk_slu5b_45_4853_0010_mbn_0,,Es super sexy.
 $tk_slu5b_45_4853_0010_mbn_0,ACTOR,
 $tk_slu5b_45_4861_0010_mbn_0,,Ojalá se cuidara más la ropa.
 $tk_slu5b_45_4861_0010_mbn_0,ACTOR,
-$tk_slu5b_45_4862_0010_mbn_0,,"Es mona, normal."
+$tk_slu5b_45_4862_0010_mbn_0,,"Es mona, sin más."
 $tk_slu5b_45_4862_0010_mbn_0,ACTOR,
 $tk_slu5b_45_4863_0010_mbn_0,,¡Guapa y mona!
 $tk_slu5b_45_4863_0010_mbn_0,ACTOR,
@@ -16523,7 +16523,7 @@ $tk_slu5b_45_5031_0010_mbn_0,,¡Mira qué piel tan bonita!
 $tk_slu5b_45_5031_0010_mbn_0,ACTOR,
 $tk_slu5b_45_5032_0010_mbn_0,,¡Quiero un vestido así!
 $tk_slu5b_45_5032_0010_mbn_0,ACTOR,
-$tk_slu5b_45_5041_0010_mbn_0,,¡Qué celos!
+$tk_slu5b_45_5041_0010_mbn_0,,¡Qué envidia!
 $tk_slu5b_45_5041_0010_mbn_0,ACTOR,
 $tk_slu5b_45_5042_0010_mbn_0,,¡Parece una princesa de verdad!
 $tk_slu5b_45_5042_0010_mbn_0,ACTOR,
@@ -16531,13 +16531,13 @@ $tk_slu5b_45_5051_0010_mbn_0,,Me gusta que no sea aduladora.
 $tk_slu5b_45_5051_0010_mbn_0,ACTOR,
 $tk_slu5b_45_5052_0010_mbn_0,,"¡Qué bonito, qué bonito!"
 $tk_slu5b_45_5052_0010_mbn_0,ACTOR,
-$tk_slu5b_45_5061_0010_mbn_0,,¿Esa persona no está roja?
+$tk_slu5b_45_5061_0010_mbn_0,,¿No está sonrojada?
 $tk_slu5b_45_5061_0010_mbn_0,ACTOR,
 $tk_slu5b_45_5062_0010_mbn_0,,Solo puedo suspirar.
 $tk_slu5b_45_5062_0010_mbn_0,ACTOR,
 $tk_slu5b_45_5071_0010_mbn_0,,"La verdad, he perdido."
 $tk_slu5b_45_5071_0010_mbn_0,ACTOR,
-$tk_slu5b_45_5072_0010_mbn_0,,¡Qué aureola!
+$tk_slu5b_45_5072_0010_mbn_0,,¡Qué aura!
 $tk_slu5b_45_5072_0010_mbn_0,ACTOR,
 $tk_slu5b_45_5080_0010_mbn_0,,¿Te has enterado? El rumor del hombre para todo tan fuerte.
 $tk_slu5b_45_5080_0010_mbn_0,ACTOR,
@@ -16557,7 +16557,7 @@ $tk_slu5b_45_5110_0020_mbn_0,,Increíble. ¿También acepta ganar torneos?
 $tk_slu5b_45_5110_0020_mbn_0,ACTOR,
 $tk_slu5b_45_5120_0010_mbn_0,,He visto al campeón del coliseo en el sector 5.
 $tk_slu5b_45_5120_0010_mbn_0,ACTOR,
-$tk_slu5b_45_5130_0010_mbn_0,,Dicen que Mam ha hecho del hombre para todo su subordinado.
+$tk_slu5b_45_5130_0010_mbn_0,,Dicen que Madame M ha hecho del hombre para todo su subordinado.
 $tk_slu5b_45_5130_0010_mbn_0,ACTOR,
 $tk_slu5b_45_5130_0020_mbn_0,,¿No dicen que es su amante?
 $tk_slu5b_45_5130_0020_mbn_0,ACTOR,
@@ -16659,7 +16659,7 @@ $tk_slu5b_49_1110_0010_koc_0,,Parece que no ha surtido mucho efecto.
 $tk_slu5b_49_1110_0010_koc_0,ACTOR,Kotch
 $tk_slu5b_49_1110_0020_koc_0,,No le hace ni cosquillas.
 $tk_slu5b_49_1110_0020_koc_0,ACTOR,Kotch
-$tk_slu5b_49_1110_0030_koc_0,,¿La respuesta no es buena?
+$tk_slu5b_49_1110_0030_koc_0,,¿No está surtiendo efecto?
 $tk_slu5b_49_1110_0030_koc_0,ACTOR,Kotch
 $tk_slu5b_49_1110_0040_soc_0,,¿Piensa seguir insistiendo así?
 $tk_slu5b_49_1110_0040_soc_0,ACTOR,Scotch
@@ -17025,7 +17025,7 @@ $tk_slu5b_50_0001_0010_8w01_0,,¿Aún no nos rescatan?
 $tk_slu5b_50_0001_0010_8w01_0,ACTOR,
 $tk_slu5b_50_0002_0010_8m02_0,,Tenemos que ir a ayudar.
 $tk_slu5b_50_0002_0010_8m02_0,ACTOR,
-$tk_slu5b_50_0002_0020_8m03_0,,Yo paso.
+$tk_slu5b_50_0002_0020_8m03_0,,Déjalo.
 $tk_slu5b_50_0002_0020_8m03_0,ACTOR,
 $tk_slu5b_50_0002_0030_8m02_0,,Pero...
 $tk_slu5b_50_0002_0030_8m02_0,ACTOR,
@@ -17187,7 +17187,7 @@ $tk_slu5b_50_0100_0020_blt_0,,¡Marlene!
 $tk_slu5b_50_0100_0020_blt_0,ACTOR,Barret
 $tk_slu5b_50_0101_0010_blt_0,,¡Marlene!
 $tk_slu5b_50_0101_0010_blt_0,ACTOR,Barret
-$tk_slu5b_50_0110_0020_elm_0,,No hacen falta gritos para despertarla.
+$tk_slu5b_50_0110_0020_elm_0,,No la despertéis con el jaleo.
 $tk_slu5b_50_0110_0020_elm_0,ACTOR,Elmyra
 $tk_slu5b_50_0110_0030_elm_0,,"Vosotros también, subid al segundo piso."
 $tk_slu5b_50_0110_0030_elm_0,ACTOR,Elmyra
@@ -17201,13 +17201,13 @@ $tk_slu5b_50_0150_0010_tif_0,,"La entrada al suburbio del sector 7 está llena d
 $tk_slu5b_50_0150_0010_tif_0,ACTOR,Tifa
 $tk_slu5b_50_0150_0020_cld_0,,Bajemos por el parque al paso subterráneo.
 $tk_slu5b_50_0150_0020_cld_0,ACTOR,Cloud
-$tk_slu5b_50_0150_0030_blt_0,,"Ah, ¿aquel?"
+$tk_slu5b_50_0150_0030_blt_0,,"Ah, aquel."
 $tk_slu5b_50_0150_0030_blt_0,ACTOR,Barret
 $tk_slu5b_50_0150_0040_tif_0,,"¿El parque tampoco servirá, no?"
 $tk_slu5b_50_0150_0040_tif_0,ACTOR,Tifa
 $tk_slu5b_50_0150_0050_cld_0,,Hay otra ruta.<br>Me la contó Aeris.
 $tk_slu5b_50_0150_0050_cld_0,ACTOR,Cloud
-$tk_slu5b_50_0150_0060_blt_0,,"Vaya, como era de esperar de una anciana."
+$tk_slu5b_50_0150_0060_blt_0,,"Vaya, como era de esperar de una Ancient."
 $tk_slu5b_50_0150_0060_blt_0,ACTOR,Barret
 $tk_slu5b_50_0150_0070_blt_0,,...Sin segundas intenciones.
 $tk_slu5b_50_0150_0070_blt_0,ACTOR,Barret
@@ -17255,7 +17255,7 @@ $tk_slu5b_50_0252_0010_sys_0,,¿Vamos al paso subterráneo?
 $tk_slu5b_50_0252_0010_sys_0,ACTOR,
 $tk_slu5b_50_0261_0010_ald_0,,Hay que reunir a los que puedan moverse.
 $tk_slu5b_50_0261_0010_ald_0,ACTOR,Wymer
-$tk_slu5b_50_0262_0010_ald_0,,¿Por dónde empezáramos?
+$tk_slu5b_50_0262_0010_ald_0,,¿Por dónde empezamos?
 $tk_slu5b_50_0262_0010_ald_0,ACTOR,Wymer
 $tk_slu5b_50_0263_0010_ald_0,,No podemos desperdiciar las vidas que se salvaron.
 $tk_slu5b_50_0263_0010_ald_0,ACTOR,Wymer
@@ -17395,7 +17395,7 @@ $tk_slu5b_60_0120_0060_cld_0,,No me acuerdo.
 $tk_slu5b_60_0120_0060_cld_0,ACTOR,Cloud
 $tk_slu5b_60_0130_0020_mom_0,,"Vaya, Cloud."
 $tk_slu5b_60_0130_0020_mom_0,ACTOR,Madame M
-$tk_slu5b_60_0130_0030_cld_0,,¿Sabes cómo subir a la placa?
+$tk_slu5b_60_0130_0030_cld_0,,¿Sabes cómo subir a la plataforma?
 $tk_slu5b_60_0130_0030_cld_0,ACTOR,Cloud
 $tk_slu5b_60_0130_0040_mom_0,,Ahora todo está en estado de alerta máxima.<br>No pasa ni un ratón.
 $tk_slu5b_60_0130_0040_mom_0,ACTOR,Madame M
@@ -17417,7 +17417,7 @@ $tk_slu5b_60_0140_0090_hif_0,,El señor Cloud siempre será bienvenido.
 $tk_slu5b_60_0140_0090_hif_0,ACTOR,Recepcionista
 $tk_slu5b_60_0150_0020_sum_0,,Hola.
 $tk_slu5b_60_0150_0020_sum_0,ACTOR,"Sam, el experto en chocobos"
-$tk_slu5b_60_0150_0030_cld_0,,¿Podrías llevarme a la placa?
+$tk_slu5b_60_0150_0030_cld_0,,¿Podrías llevarme a la plataforma?
 $tk_slu5b_60_0150_0030_cld_0,ACTOR,Cloud
 $tk_slu5b_60_0150_0040_sum_0,,"Lo siento, pero los chocobos no vuelan.<br>Pregunta en otro sitio."
 $tk_slu5b_60_0150_0040_sum_0,ACTOR,"Sam, el experto en chocobos"

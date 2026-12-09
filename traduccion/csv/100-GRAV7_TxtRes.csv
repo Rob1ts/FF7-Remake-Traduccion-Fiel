@@ -1,6 +1,6 @@
 id,sub_id,text
 language,,ES
-$ba_grav7_5020_2010_0010_tif_0,,¿No le damos?
+$ba_grav7_5020_2010_0010_tif_0,,¿No llega?
 $ba_grav7_5020_2010_0010_tif_0,ACTOR,Tifa
 $ba_grav7_5020_2010_0020_art_0,,Con magia...
 $ba_grav7_5020_2010_0020_art_0,ACTOR,Aeris
@@ -212,7 +212,7 @@ $ev_grav7_0630_0045_tif_0,,
 $ev_grav7_0630_0045_tif_0,ACTOR,
 $ev_grav7_0630_0050_tif_0,,¿Marlene?
 $ev_grav7_0630_0050_tif_0,ACTOR,Tifa
-$ev_grav7_0640_0010_mrn_0,,"A los niños que se lleva el viento negro, se pasan la eternidad vagando por el cementerio de trenes."
+$ev_grav7_0640_0010_mrn_0,,Los niños que se lleva el viento negro se pasan la eternidad vagando por el cementerio de trenes.
 $ev_grav7_0640_0010_mrn_0,ACTOR,Marlene
 $ev_grav7_0640_0020_mrn_0,,"Como es peligroso, Tifa tampoco debe acercarse nunca, ¿vale?"
 $ev_grav7_0640_0020_mrn_0,ACTOR,Marlene

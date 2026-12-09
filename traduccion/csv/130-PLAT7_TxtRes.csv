@@ -48,7 +48,7 @@ $ev_plat7_0010_0005_blt_0,,
 $ev_plat7_0010_0005_blt_0,ACTOR,
 $ev_plat7_0010_0010_blt_0,,
 $ev_plat7_0010_0010_blt_0,ACTOR,Barret
-$ev_plat7_0010_0020_blt_0,,Primero: destrozar a los malos que destruyen el planeta.
+$ev_plat7_0010_0020_blt_0,,Destrozar a los malos que destruyen el planeta.
 $ev_plat7_0010_0020_blt_0,ACTOR,Barret
 $ev_plat7_0010_0020_blt_1,,"Segundo: rescatar a la chica y volver, ¡sin falta!"
 $ev_plat7_0010_0020_blt_1,ACTOR,Barret
@@ -70,7 +70,7 @@ $ev_plat7_0050_0016_cld_0,,
 $ev_plat7_0050_0016_cld_0,ACTOR,
 $ev_plat7_0050_0030_cld_0,,¿Un registro?
 $ev_plat7_0050_0030_cld_0,ACTOR,Cloud
-$ev_plat7_0050_0050_blt_0,,¡Mejor!
+$ev_plat7_0050_0050_blt_0,,¡Que vengan!
 $ev_plat7_0050_0050_blt_0,ACTOR,Barret
 $ev_plat7_0050_0055_blt_0,,
 $ev_plat7_0050_0055_blt_0,ACTOR,
@@ -108,7 +108,7 @@ $ev_plat7_0070_0053_blt_0,,
 $ev_plat7_0070_0053_blt_0,ACTOR,
 $ev_plat7_0070_0056_cld_0,,
 $ev_plat7_0070_0056_cld_0,ACTOR,
-$ev_plat7_0070_0060_blt_0,,¡Mejor!
+$ev_plat7_0070_0060_blt_0,,¡Que vengan!
 $ev_plat7_0070_0060_blt_0,ACTOR,Barret
 $ev_plat7_0070_0060_blt_1,,¡Yo no huyo ni me escondo!
 $ev_plat7_0070_0060_blt_1,ACTOR,Barret

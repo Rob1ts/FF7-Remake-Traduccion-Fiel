@@ -610,7 +610,7 @@ $ev_sbil0_1210_0080_tif_0,,
 $ev_sbil0_1210_0080_tif_0,ACTOR,
 $ev_sbil0_1350_0010_re03_0,,"70, 80, 90, 100, 110."
 $ev_sbil0_1350_0010_re03_0,ACTOR,Investigador
-$ev_sbil0_1350_0010_re03_1,,Saturación de la concentración de mako confirmada.
+$ev_sbil0_1350_0010_re03_1,,Sobresaturación de la concentración de mako confirmada.
 $ev_sbil0_1350_0010_re03_1,ACTOR,Investigador
 $ev_sbil0_1350_0015_scr_0,,
 $ev_sbil0_1350_0015_scr_0,ACTOR,
@@ -722,7 +722,7 @@ $ev_sbil0_1640_0020_riv_1,,No. Todos.
 $ev_sbil0_1640_0020_riv_1,ACTOR,Reeve
 $ev_sbil0_1640_0020_riv_2,,No sabemos dónde ni cómo<br>pueden haber afectado.
 $ev_sbil0_1640_0020_riv_2,ACTOR,Reeve
-$ev_sbil0_1640_0030_riv_0,,"Si ven algo raro, por pequeño que sea,<br>informadme."
+$ev_sbil0_1640_0030_riv_0,,"Si veis algo raro, por pequeño que sea, / informadme."
 $ev_sbil0_1640_0030_riv_0,ACTOR,Reeve
 $ev_sbil0_1640_0035_riv_0,,
 $ev_sbil0_1640_0035_riv_0,ACTOR,
@@ -1010,7 +1010,7 @@ $ev_sbil0_1890_0130_hjo_1,,Lo he examinado hasta el último rincón.
 $ev_sbil0_1890_0130_hjo_1,ACTOR,Profesor Hojo
 $ev_sbil0_1890_0140_hjo_0,,Desde el pelo y la piel hasta los órganos y cada fragmento de hueso.
 $ev_sbil0_1890_0140_hjo_0,ACTOR,Profesor Hojo
-$ev_sbil0_1890_0140_hjo_1,,Los antiguos no dejan de sorprenderme.
+$ev_sbil0_1890_0140_hjo_1,,"Desde luego, esta antigua es espléndida."
 $ev_sbil0_1890_0140_hjo_1,ACTOR,Profesor Hojo
 $ev_sbil0_1890_0140_hjo_2,,Siéntete orgullosa.
 $ev_sbil0_1890_0140_hjo_2,ACTOR,Profesor Hojo
@@ -1068,7 +1068,7 @@ $ev_sbil0_2150_0025_cld_0,,
 $ev_sbil0_2150_0025_cld_0,ACTOR,
 $ev_sbil0_2150_0030_ss63_0,,Estaba preocupado.<br>Corría el rumor de que habías muerto.
 $ev_sbil0_2150_0030_ss63_0,ACTOR,Centinela
-$ev_sbil0_2150_0030_ss63_1,,Espera un poco.<br>Voy a llamar también a Kancel y los demás.
+$ev_sbil0_2150_0030_ss63_1,,Espera un poco.<br>Voy a llamar también a Kunsel y los demás.
 $ev_sbil0_2150_0030_ss63_1,ACTOR,Centinela
 $ev_sbil0_2150_0040_ss63_0,,Quédate aquí.
 $ev_sbil0_2150_0040_ss63_0,ACTOR,Centinela
@@ -1164,7 +1164,7 @@ $ev_sbil0_2470_0120_pre_0,,No habrá reconstrucción.
 $ev_sbil0_2470_0120_pre_0,ACTOR,Presidente Shinra
 $ev_sbil0_2470_0130_riv_0,,
 $ev_sbil0_2470_0130_riv_0,ACTOR,
-$ev_sbil0_2470_0140_pre_0,,Hemos conseguido la colaboración<br>de los antiguos.
+$ev_sbil0_2470_0140_pre_0,,Contaremos con la colaboración / de la antigua.
 $ev_sbil0_2470_0140_pre_0,ACTOR,Presidente Shinra
 $ev_sbil0_2470_0150_riv_0,,"No, pero eso no significa que no haya que reconstruir..."
 $ev_sbil0_2470_0150_riv_0,ACTOR,Reeve
@@ -2590,7 +2590,7 @@ $ev_sbil0_6120_0100_blt_0,,Quién sabe.
 $ev_sbil0_6120_0100_blt_0,ACTOR,Barret
 $ev_sbil0_6120_0110_hyd_0,,Da igual.<br>Están atrapados como ratas.
 $ev_sbil0_6120_0110_hyd_0,ACTOR,Heidegger
-$ev_sbil0_6120_0110_hyd_1,,"Capturad a la mujer antiguo.<br>Al resto, matadlos si queréis."
+$ev_sbil0_6120_0110_hyd_1,,"Capturad a la mujer antigua. / Al resto, matadlos si queréis."
 $ev_sbil0_6120_0110_hyd_1,ACTOR,Heidegger
 $ev_sbil0_6120_0112_art_0,,
 $ev_sbil0_6120_0112_art_0,ACTOR,
@@ -3160,7 +3160,7 @@ $ev_sbil0_7660_0070_blt_0,,Hemos superado cosas así mil veces.
 $ev_sbil0_7660_0070_blt_0,ACTOR,Barret
 $ev_sbil0_7660_0080_blt_0,,Es solo cuestión de ver el muro o no verlo.<br>¿O no?
 $ev_sbil0_7660_0080_blt_0,ACTOR,Barret
-$ev_sbil0_7660_0090_blt_0,,"Papá, me voy."
+$ev_sbil0_7660_0090_blt_0,,"Tu papá se va, cielo."
 $ev_sbil0_7660_0090_blt_0,ACTOR,Barret
 $ev_sbil0_7660_0100_blt_0,,
 $ev_sbil0_7660_0100_blt_0,ACTOR,
@@ -3526,7 +3526,7 @@ $ev_sbil0_8110_0060_pre_1,,Concederé cualquier deseo que tengáis.
 $ev_sbil0_8110_0060_pre_1,ACTOR,Presidente Shinra
 $ev_sbil0_8110_0070_blt_0,,Mi deseo es muy humilde.
 $ev_sbil0_8110_0070_blt_0,ACTOR,Barret
-$ev_sbil0_8110_0070_blt_1,,"Si tú mueres,<br>estará casi cumplido."
+$ev_sbil0_8110_0070_blt_1,,"Si tú mueres, / el 90 % estará cumplido."
 $ev_sbil0_8110_0070_blt_1,ACTOR,Barret
 $ev_sbil0_8110_0080_pre_0,,¿Y si hablamos del diez por ciento restante?
 $ev_sbil0_8110_0080_pre_0,ACTOR,Presidente Shinra
@@ -3558,7 +3558,7 @@ $ev_sbil0_8110_0140_blt_0,,"Después, limpiarás nuestro nombre."
 $ev_sbil0_8110_0140_blt_0,ACTOR,Barret
 $ev_sbil0_8110_0140_blt_1,,Avalancha no sirve a nadie.
 $ev_sbil0_8110_0140_blt_1,ACTOR,Barret
-$ev_sbil0_8110_0150_blt_0,,Luchamos contra Shinra<br>por el planeta y por los ciudadanos.
+$ev_sbil0_8110_0150_blt_0,,"Arriesgando la vida, luchamos contra Shinra / por el planeta y por los ciudadanos."
 $ev_sbil0_8110_0150_blt_0,ACTOR,Barret
 $ev_sbil0_8110_0160_blt_0,,¡Eso es Avalancha!
 $ev_sbil0_8110_0160_blt_0,ACTOR,Barret
@@ -3920,7 +3920,7 @@ $ev_sbil0_8410_0020_cld_0,,¿Te alegras?
 $ev_sbil0_8410_0020_cld_0,ACTOR,Cloud
 $ev_sbil0_8410_0030_blt_0,,"Bueno, algo."
 $ev_sbil0_8410_0030_blt_0,ACTOR,Barret
-$ev_sbil0_8410_0040_cld_0,,¿Eso también son Ecos?
+$ev_sbil0_8410_0040_cld_0,,¿Eso también es un Eco?
 $ev_sbil0_8410_0040_cld_0,ACTOR,Cloud
 $ev_sbil0_8410_0050_blt_0,,Ya empiezan a parecer guardianes del destino.
 $ev_sbil0_8410_0050_blt_0,ACTOR,Barret
@@ -4841,7 +4841,7 @@ $pv_sbil0_04_4370_0010_blt_0,,
 $pv_sbil0_04_4370_0010_blt_0,ACTOR,
 $pv_sbil0_0520_0010_tif_0,,Está bloqueado.<br>Será mejor no tocarlo.
 $pv_sbil0_0520_0010_tif_0,ACTOR,Tifa
-$pv_sbil0_0520_0020_blt_0,,"Mierda, qué listo es."
+$pv_sbil0_0520_0020_blt_0,,"Mierda, qué descarado."
 $pv_sbil0_0520_0020_blt_0,ACTOR,Barret
 $pv_sbil0_0520_0030_cld_0,,"En cualquier caso, subamos."
 $pv_sbil0_0520_0030_cld_0,ACTOR,Cloud
@@ -4927,7 +4927,7 @@ $pv_sbil0_0916_0040_tif_0,,"Cloud, cuida de Barret."
 $pv_sbil0_0916_0040_tif_0,ACTOR,Tifa
 $pv_sbil0_0916_0050_cld_0,,
 $pv_sbil0_0916_0050_cld_0,ACTOR,Cloud
-$pv_sbil0_0916_0060_tif_0,,¿No me oyes?
+$pv_sbil0_0916_0060_tif_0,,¿No te oigo? / ¿Cómo?
 $pv_sbil0_0916_0060_tif_0,ACTOR,Tifa
 $pv_sbil0_0916_0070_cld_0,,Barret está en buenas manos.
 $pv_sbil0_0916_0070_cld_0,ACTOR,Cloud
@@ -5189,7 +5189,7 @@ $pv_sbil0_12_4280_0060_art_0,,Sí. Tened cuidado.
 $pv_sbil0_12_4280_0060_art_0,ACTOR,Aeris
 $pv_sbil0_12_4395_0050_art_0,,¡Es horrible!
 $pv_sbil0_12_4395_0050_art_0,ACTOR,Aeris
-$pv_sbil0_12_4395_0060_tif_0,,Demos prisa.
+$pv_sbil0_12_4395_0060_tif_0,,Démonos prisa. / Vamos rápido.
 $pv_sbil0_12_4395_0060_tif_0,ACTOR,Tifa
 $pv_sbil0_1305_0005_cld_0,,
 $pv_sbil0_1305_0005_cld_0,ACTOR,
@@ -5237,9 +5237,9 @@ $pv_sbil0_1545_0010_rpro_0,,Bienvenidos al edificio Shinra.
 $pv_sbil0_1545_0010_rpro_0,ACTOR,Reeve
 $pv_sbil0_1545_0020_rpro_0,,En el departamento de desarrollo urbano gestionamos<br>los reactores de mako que les suministran energía día y noche...
 $pv_sbil0_1545_0020_rpro_0,ACTOR,Reeve
-$pv_sbil0_1545_0030_rpro_0,,"así como las placas, los pilares, la ciudad y el ferrocarril.<br>En resumen, todo Midgar."
+$pv_sbil0_1545_0030_rpro_0,,"así como las plataformas, los pilares, la ciudad y el ferrocarril.<br>En resumen, todo Midgar."
 $pv_sbil0_1545_0030_rpro_0,ACTOR,Reeve
-$pv_sbil0_1545_0040_rpro_0,,Actualmente estamos construyendo<br>una autopista sobre la placa.
+$pv_sbil0_1545_0040_rpro_0,,Actualmente estamos construyendo<br>una autopista sobre la plataforma.
 $pv_sbil0_1545_0040_rpro_0,ACTOR,Reeve
 $pv_sbil0_1545_0050_rpro_0,,"Cuando esté terminada, esperamos ofrecerles<br>una vida aún más cómoda."
 $pv_sbil0_1545_0050_rpro_0,ACTOR,Reeve
@@ -5279,7 +5279,7 @@ $pv_sbil0_1561_0020_nar60_0,,¡Lo explicaremos todo!<br>No se lo pierdan.
 $pv_sbil0_1561_0020_nar60_0,ACTOR,Guía
 $pv_sbil0_1600_0010_nar60_0,,¡Enhorabuena!<br>¡Ya es todo un experto en Shinra!
 $pv_sbil0_1600_0010_nar60_0,ACTOR,Guía
-$pv_sbil0_1600_0020_nar60_0,,"A continuación, diríjanse a la planta 61, la Visual Floor,<br>donde se reúnen la sabiduría de Shinra..."
+$pv_sbil0_1600_0020_nar60_0,,[la indicación de la planta 61 debería ir en la línea 395]
 $pv_sbil0_1600_0020_nar60_0,ACTOR,Guía
 $pv_sbil0_1600_0030_nar60_0,,y su tecnología más avanzada.
 $pv_sbil0_1600_0030_nar60_0,ACTOR,Guía
@@ -5365,7 +5365,7 @@ $pv_sbil0_1910_0040_cld_0,,No os relajéis. Busquemos al colaborador.
 $pv_sbil0_1910_0040_cld_0,ACTOR,Cloud
 $pv_sbil0_1910_0050_blt_0,,Vale. Vamos a ver<br>qué tal trabajan los empleados.
 $pv_sbil0_1910_0050_blt_0,ACTOR,Barret
-$pv_sbil0_2005_0010_rep63_0,,¿Pueden verlo?<br>Los escombros de la placa han derrumbado varias viviendas.
+$pv_sbil0_2005_0010_rep63_0,,¿Pueden verlo?<br>Los escombros de la plataforma han derrumbado varias viviendas.
 $pv_sbil0_2005_0010_rep63_0,ACTOR,Reportera
 $pv_sbil0_2005_0020_rep63_0,,Aquí parece haber habido un incendio.<br>Huele a quemado por todas partes.
 $pv_sbil0_2005_0020_rep63_0,ACTOR,Reportera
@@ -5433,7 +5433,7 @@ $pv_sbil0_2050_0051_hyd_0,,"Eh, ¿me oís,<br>cobardes de Avalancha?"
 $pv_sbil0_2050_0051_hyd_0,ACTOR,Heidegger
 $pv_sbil0_2050_0060_hyd_0,,Escuchadme: huir no servirá de nada.
 $pv_sbil0_2050_0060_hyd_0,ACTOR,Heidegger
-$pv_sbil0_2051_0010_me363_0,,"Las otras placas estarán bien, ¿no?"
+$pv_sbil0_2051_0010_me363_0,,"Las otras plataformas estarán bien, ¿no?"
 $pv_sbil0_2051_0010_me363_0,ACTOR,Empleado de Shinra
 $pv_sbil0_2051_0020_me463_0,,¿Es verdad que Wutai<br>va a atacar?
 $pv_sbil0_2051_0020_me463_0,ACTOR,Empleado de Shinra
@@ -5669,7 +5669,7 @@ $pv_sbil0_2440_0040_cfe64_0,,¿De verdad?
 $pv_sbil0_2440_0040_cfe64_0,ACTOR,Empleada de Shinra
 $pv_sbil0_2440_0050_cme64_0,,Supongo...
 $pv_sbil0_2440_0050_cme64_0,ACTOR,Empleado de Shinra
-$pv_sbil0_2450_0010_udl64_0,,"Según lo que decidan los altos cargos,<br>la reconstrucción de la placa y la de la ciudad irán en paralelo."
+$pv_sbil0_2450_0010_udl64_0,,"Según lo que decidan los altos cargos,<br>la reconstrucción de la plataforma y la de la ciudad irán en paralelo."
 $pv_sbil0_2450_0010_udl64_0,ACTOR,Empleado de Shinra
 $pv_sbil0_2450_0020_udl64_0,,Ambas correrán a cargo<br>del departamento de desarrollo urbano.
 $pv_sbil0_2450_0020_udl64_0,ACTOR,Empleado de Shinra
@@ -6427,7 +6427,7 @@ $tk_sbil0_10_0020_0050_blt_0,,Pero dentro de mí<br>arde esta llama roja...
 $tk_sbil0_10_0020_0050_blt_0,ACTOR,Barret
 $tk_sbil0_10_0020_0060_blt_0,,La llama anti-Shinra. ¿Qué hago con ella?
 $tk_sbil0_10_0020_0060_blt_0,ACTOR,Barret
-$tk_sbil0_10_0020_0070_cld_0,,Hasta un bombero aguantaría.
+$tk_sbil0_10_0020_0070_cld_0,,Hasta un Bomb aguantaría.
 $tk_sbil0_10_0020_0070_cld_0,ACTOR,Cloud
 $tk_sbil0_10_3010_0010_tif_0,,Qué edificio tan bonito.
 $tk_sbil0_10_3010_0010_tif_0,ACTOR,Tifa
@@ -6511,7 +6511,7 @@ $tk_sbil0_4265_0010_tif_0,,¿Esta es la salida?
 $tk_sbil0_4265_0010_tif_0,ACTOR,Tifa
 $tk_sbil0_4355_0010_red_0,,Parece que tampoco hay ascensor por aquí.
 $tk_sbil0_4355_0010_red_0,ACTOR,Red XIII
-$tk_sbil0_4355_0020_cld_0,,Vamos a avisar a Cloud y los demás.
+$tk_sbil0_4355_0020_cld_0,,Vamos a avisar a Tifa y los demás.
 $tk_sbil0_4355_0020_cld_0,ACTOR,Cloud
 $tk_sbil0_4435_0010_art_0,,"De verdad, qué mal rollo."
 $tk_sbil0_4435_0010_art_0,ACTOR,Aeris
@@ -6599,7 +6599,7 @@ $tk_sbil0_59_0060_0010_mbn_0,,Ojalá mi mujer y mi hija estén bien.
 $tk_sbil0_59_0060_0010_mbn_0,ACTOR,
 $tk_sbil0_59_0070_0010_mbn_0,,¿Cuánto tardarán<br>en arreglarlo?
 $tk_sbil0_59_0070_0010_mbn_0,ACTOR,
-$tk_sbil0_59_0080_0010_mbn_0,,¿Tendrán que construir<br>una placa nueva?
+$tk_sbil0_59_0080_0010_mbn_0,,¿Tendrán que construir<br>una plataforma nueva?
 $tk_sbil0_59_0080_0010_mbn_0,ACTOR,
 $tk_sbil0_59_0090_0010_mbn_0,,"Si no detienen a Avalancha,<br>puede haber otro ataque."
 $tk_sbil0_59_0090_0010_mbn_0,ACTOR,
@@ -6643,7 +6643,7 @@ $tk_sbil0_63_0700_0010_mbn_0,,Así están las cosas...<br>las posibilidades de e
 $tk_sbil0_63_0700_0010_mbn_0,ACTOR,Empleado de Shinra
 $tk_sbil0_63_0710_0010_mbn_0,,¿Dónde atacarán ahora?
 $tk_sbil0_63_0710_0010_mbn_0,ACTOR,Empleada de Shinra
-$tk_sbil0_63_0720_0010_mbn_0,,En la tele dijeron<br>que son Peones de Wutai.
+$tk_sbil0_63_0720_0010_mbn_0,,...que son peones de Wutai.
 $tk_sbil0_63_0720_0010_mbn_0,ACTOR,Empleado de Shinra
 $tk_sbil0_63_0730_0010_mbn_0,,"Sean Avalancha o Wutai,<br>lucharemos."
 $tk_sbil0_63_0730_0010_mbn_0,ACTOR,Empleado de Shinra

@@ -1,6 +1,6 @@
 id,sub_id,text
 language,,ES
-$ba_pslm7_0010_0010_0000_yfi_0,,¿Una rata de ciudad? ¡Qué mona!
+$ba_pslm7_0010_0010_0000_yfi_0,,¿Una rata de ciudad?
 $ba_pslm7_0010_0010_0000_yfi_0,ACTOR,Yuffie
 $ba_pslm7_0010_0010_0010_yfi_0,,¡A ver qué sabes hacer!
 $ba_pslm7_0010_0010_0010_yfi_0,ACTOR,Yuffie
@@ -12,7 +12,7 @@ $ba_pslm7_5010_1000_0020_yfi_0,,¡Qué asco!
 $ba_pslm7_5010_1000_0020_yfi_0,ACTOR,Yuffie
 $ba_pslm7_5010_1100_0010_yfi_0,,¿Eso brilla?
 $ba_pslm7_5010_1100_0010_yfi_0,ACTOR,Yuffie
-$ba_pslm7_5010_1100_0020_snn_0,,Es un láser de rastreo.
+$ba_pslm7_5010_1100_0020_snn_0,,Es un láser de captura.
 $ba_pslm7_5010_1100_0020_snn_0,ACTOR,Sonon
 $ba_pslm7_5010_1100_0030_yfi_0,,Ya lo sabía.
 $ba_pslm7_5010_1100_0030_yfi_0,ACTOR,Yuffie
@@ -168,7 +168,7 @@ $ev_pslm7_0010_0055_yfi_0,,
 $ev_pslm7_0010_0055_yfi_0,ACTOR,
 $ev_pslm7_0010_0060_yfi_0,,"Soy Yuffie, de la unidad de élite<br>del gobierno provisional de Wutai, los cazamaterias."
 $ev_pslm7_0010_0060_yfi_0,ACTOR,Yuffie
-$ev_pslm7_0010_0070_yfi_0,,Los planes de la codiciosa y tiránica<br>Compañía Shinra carecen de toda mesura.
+$ev_pslm7_0010_0070_yfi_0,,Arrebataré la materia suprema / a la malvada y tiránica Compañía Shinra.
 $ev_pslm7_0010_0070_yfi_0,ACTOR,Yuffie
 $ev_pslm7_0010_0080_yfi_0,,He venido desde muy lejos<br>para demostrar lo que puede hacer Wutai.
 $ev_pslm7_0010_0080_yfi_0,ACTOR,Yuffie
@@ -250,7 +250,7 @@ $ev_pslm7_0200_0020_scr_0,,"No hay peligro de que los daños se extiendan,<br>as
 $ev_pslm7_0200_0020_scr_0,ACTOR,Escarlata
 $ev_pslm7_0200_0030_scr_0,,"En cuanto a las causas,<br>seguimos investigando con ahínco, pero"
 $ev_pslm7_0200_0030_scr_0,ACTOR,Escarlata
-$ev_pslm7_0200_0040_scr_0,,cabe la posibilidad de que se trate<br>de la misma bomba que en el reactor mako número 1.
+$ev_pslm7_0200_0040_scr_0,,no cabe duda de que se trata / de la misma bomba que en el reactor mako número 1.
 $ev_pslm7_0200_0040_scr_0,ACTOR,Escarlata
 $ev_pslm7_0200_0050_yfi_0,,"¡Ya están aquí, ya están aquí!"
 $ev_pslm7_0200_0050_yfi_0,ACTOR,Yuffie
@@ -282,7 +282,7 @@ $ev_pslm7_0250_0025_yfi_0,,
 $ev_pslm7_0250_0025_yfi_0,ACTOR,Yuffie
 $ev_pslm7_0250_0030_yfi_0,,"Soy Yuffie, de la unidad de élite<br>del gobierno provisional de Wutai, los cazamaterias."
 $ev_pslm7_0250_0030_yfi_0,ACTOR,Yuffie
-$ev_pslm7_0250_0040_yfi_0,,Los planes de la codiciosa y tiránica<br>Compañía Shinra carecen de toda mesura.
+$ev_pslm7_0250_0040_yfi_0,,Arrebataré la materia suprema / a la malvada y tiránica Compañía Shinra.
 $ev_pslm7_0250_0040_yfi_0,ACTOR,Yuffie
 $ev_pslm7_0250_0050_yfi_0,,He venido desde muy lejos<br>para demostrar lo que puede hacer Wutai.
 $ev_pslm7_0250_0050_yfi_0,ACTOR,Yuffie
@@ -492,7 +492,7 @@ $ev_pslm7_0550_0220_blt_0,,Que se olvide de nosotros ese matón de poca monta.
 $ev_pslm7_0550_0220_blt_0,ACTOR,Barret
 $ev_pslm7_0550_0225_tif_0,,
 $ev_pslm7_0550_0225_tif_0,ACTOR,
-$ev_pslm7_0550_0230_blt_0,,Barret.
+$ev_pslm7_0550_0230_blt_0,,Tifa.
 $ev_pslm7_0550_0230_blt_0,ACTOR,Barret
 $ev_pslm7_0550_0240_blt_0,,"Nosotros vamos a seguir corriendo, ¿verdad?"
 $ev_pslm7_0550_0240_blt_0,ACTOR,Barret
@@ -754,7 +754,7 @@ $ev_pslm7_0630_0160_yfi_0,,"Pruébalo, está buenísimo."
 $ev_pslm7_0630_0160_yfi_0,ACTOR,Yuffie
 $ev_pslm7_0630_0165_brk_0,,
 $ev_pslm7_0630_0165_brk_0,ACTOR,
-$ev_pslm7_0630_0170_brk_0,,¡Cata!
+$ev_pslm7_0630_0170_brk_0,,¡Crac!
 $ev_pslm7_0630_0170_brk_0,ACTOR,
 $ev_pslm7_0630_0180_yfi_0,,Todos sois unos blandengues.
 $ev_pslm7_0630_0180_yfi_0,ACTOR,Yuffie
@@ -816,7 +816,7 @@ $ev_pslm7_0710_0020_nay_0,,¿Qué será?
 $ev_pslm7_0710_0020_nay_0,ACTOR,Nayo
 $ev_pslm7_0710_0025_yfi_0,,
 $ev_pslm7_0710_0025_yfi_0,ACTOR,
-$ev_pslm7_0710_0030_nay_0,,"""Cambio de planes. Esperad bajo el pilar.<br>Han llegado antes. Gigie""."
+$ev_pslm7_0710_0030_nay_0,,"""Cambio de planes. Esperad bajo el pilar. / Daos prisa. Gigie""."
 $ev_pslm7_0710_0030_nay_0,ACTOR,Nayo
 $ev_pslm7_0710_0035_yfi_0,,
 $ev_pslm7_0710_0035_yfi_0,ACTOR,
@@ -1414,7 +1414,7 @@ $pv_pslm7_0230_0010_yfi_0,,"Gigie, ¿por qué no vienes a recibirme?"
 $pv_pslm7_0230_0010_yfi_0,ACTOR,Yuffie
 $pv_pslm7_0230_0020_gjy_0,,Me habían dicho que todos los Wu<br>eran guerreros excelentes.
 $pv_pslm7_0230_0020_gjy_0,ACTOR,Zhijie
-$pv_pslm7_0230_0030_yfi_0,,"Aunque seas un guerrero excelente, necesito un guía."
+$pv_pslm7_0230_0030_yfi_0,,"Aunque sea una guerrera excelente, necesito un guía."
 $pv_pslm7_0230_0030_yfi_0,ACTOR,Yuffie
 $pv_pslm7_0230_0040_yfi_0,,"Y además, ¿""los Wu""?"
 $pv_pslm7_0230_0040_yfi_0,ACTOR,Yuffie
@@ -1450,13 +1450,13 @@ $pv_pslm7_0310_0050_yfi_0,,¿Ah?
 $pv_pslm7_0310_0050_yfi_0,ACTOR,Yuffie
 $pv_pslm7_0310_0060_bly_0,,"Perdona, perdona."
 $pv_pslm7_0310_0060_bly_0,ACTOR,Billy Bob
-$pv_pslm7_0310_0070_bly_0,,"Como sabrás, encima de los suburbios<br>se extiende una ciudad llamada ""placa""."
+$pv_pslm7_0310_0070_bly_0,,"Como sabrás, encima de los suburbios<br>se extiende una ciudad llamada ""plataforma""."
 $pv_pslm7_0310_0070_bly_0,ACTOR,Billy Bob
 $pv_pslm7_0310_0080_bly_0,,El edificio Shinra se alza imponente<br>en su centro.
 $pv_pslm7_0310_0080_bly_0,ACTOR,Billy Bob
 $pv_pslm7_0310_0110_yfi_0,,"Ah, eso.<br>Me lo imaginaba."
 $pv_pslm7_0310_0110_yfi_0,ACTOR,Yuffie
-$pv_pslm7_0310_0200_bly_0,,Para entrar en el edificio Shinra<br>primero hay que subir a la placa.
+$pv_pslm7_0310_0200_bly_0,,Para entrar en el edificio Shinra<br>primero hay que subir a la plataforma.
 $pv_pslm7_0310_0200_bly_0,ACTOR,Billy Bob
 $pv_pslm7_0310_0210_bly_0,,"Para eso, pregúntale a Polco."
 $pv_pslm7_0310_0210_bly_0,ACTOR,Billy Bob
@@ -1482,7 +1482,7 @@ $pv_pslm7_0320_0090_yfi_0,,La verdad es que las simulaciones<br>me dan igual.
 $pv_pslm7_0320_0090_yfi_0,ACTOR,Yuffie
 $pv_pslm7_0320_0100_yfi_0,,"Pero bueno, ya que estamos,<br>quizá la pruebe."
 $pv_pslm7_0320_0100_yfi_0,ACTOR,Yuffie
-$pv_pslm7_0320_0110_bly_0,,Delante del puesto de la milicia hay una chica llamada Chadley.
+$pv_pslm7_0320_0110_bly_0,,Delante del puesto de la milicia hay un chaval llamado Chadley.
 $pv_pslm7_0320_0110_bly_0,ACTOR,Billy Bob
 $pv_pslm7_0320_0120_bly_0,,"La tiene ella.<br>Si te apetece, háblale."
 $pv_pslm7_0320_0120_bly_0,ACTOR,Billy Bob
@@ -1494,7 +1494,7 @@ $pv_pslm7_0325_0300_bly_0,,Ser shinobi mola. Tiene algo de misterio.
 $pv_pslm7_0325_0300_bly_0,ACTOR,Billy Bob
 $pv_pslm7_0330_0010_prc_0,,No puedo quedarme quieto.
 $pv_pslm7_0330_0010_prc_0,ACTOR,Polk
-$pv_pslm7_0330_0020_yfi_0,,"Quiero confirmar lo de la operación.<br>Por ejemplo, cómo llegar a la placa."
+$pv_pslm7_0330_0020_yfi_0,,"Quiero confirmar lo de la operación.<br>Por ejemplo, cómo llegar a la plataforma."
 $pv_pslm7_0330_0020_yfi_0,ACTOR,Yuffie
 $pv_pslm7_0330_0030_prc_0,,"Ah, eso..."
 $pv_pslm7_0330_0030_prc_0,ACTOR,Polk
@@ -1554,7 +1554,7 @@ $pv_pslm7_0350_0110_nay_0,,"No hagas locuras, ¿eh?"
 $pv_pslm7_0350_0110_nay_0,ACTOR,Nayo
 $pv_pslm7_0350_0200_nay_0,,Dónde está el edificio Shinra...<br>pregúntale a Billy-Bo.
 $pv_pslm7_0350_0200_nay_0,ACTOR,Nayo
-$pv_pslm7_0350_0300_nay_0,,"Para saber cómo subir a la placa,<br>pregúntale a Polco."
+$pv_pslm7_0350_0300_nay_0,,"Para saber cómo subir a la plataforma,<br>pregúntale a Polco."
 $pv_pslm7_0350_0300_nay_0,ACTOR,Nayo
 $pv_pslm7_0360_0010_nay_0,,Sonon tarda.<br>¿Estará otra vez en el Mercado del Muro?
 $pv_pslm7_0360_0010_nay_0,ACTOR,Nayo
@@ -1698,7 +1698,7 @@ $pv_pslm7_0518_0020_nay_0,,¿Todo listo?
 $pv_pslm7_0518_0020_nay_0,ACTOR,Nayo
 $pv_pslm7_0518_0100_nay_0,,Entonces vamos.<br>Sígueme.
 $pv_pslm7_0518_0100_nay_0,ACTOR,Nayo
-$pv_pslm7_0518_0200_nay_0,,Tómese su tiempo.
+$pv_pslm7_0518_0200_nay_0,,Tómate tu tiempo.
 $pv_pslm7_0518_0200_nay_0,ACTOR,Nayo
 $pv_pslm7_0520_0010_snn_0,,"Nayo, ¿adónde vas?"
 $pv_pslm7_0520_0010_snn_0,ACTOR,Sonon
@@ -1822,7 +1822,7 @@ $pv_pslm7_0625_0060_snn_0,,Es parte del reconocimiento del enemigo.
 $pv_pslm7_0625_0060_snn_0,ACTOR,Sonon
 $pv_pslm7_0635_0010_st04_0,,Reu... nión...
 $pv_pslm7_0635_0010_st04_0,ACTOR,Hombre de la túnica negra
-$pv_pslm7_0650_0010_snn_0,,"""Han llegado antes"", ¿eh?<br>No me gusta nada."
+$pv_pslm7_0650_0010_snn_0,,"""Daos prisa"", ¿eh? / No me gusta nada."
 $pv_pslm7_0650_0010_snn_0,ACTOR,Sonon
 $pv_pslm7_0650_0020_yfi_0,,Justo a tiempo.<br>Aquí nos hemos tomado demasiadas pausas.
 $pv_pslm7_0650_0020_yfi_0,ACTOR,Yuffie
@@ -1982,7 +1982,7 @@ $pv_pslm7_1010_0100_yfi_0,,Nayo y los suyos...
 $pv_pslm7_1010_0100_yfi_0,ACTOR,Yuffie
 $pv_pslm7_1010_0110_yfi_0,,La verdad es que son buena gente.
 $pv_pslm7_1010_0110_yfi_0,ACTOR,Yuffie
-$pv_pslm7_1010_0120_snn_0,,Ahí está el problema.<br>En Midgar no hacen falta los buena gente.
+$pv_pslm7_1010_0120_snn_0,,Ahí está el problema. / En Midgar no hace falta la buena gente.
 $pv_pslm7_1010_0120_snn_0,ACTOR,Sonon
 $pv_pslm7_1010_0130_yfi_0,,
 $pv_pslm7_1010_0130_yfi_0,ACTOR,
@@ -2024,7 +2024,7 @@ $pv_pslm7_3120_0050_prc_0,,"¿Eh? Si le ganas al ""Campeón Cóndor"",<br>parece
 $pv_pslm7_3120_0050_prc_0,ACTOR,Polk
 $pv_pslm7_3120_0060_yfi_0,,¡Materia!
 $pv_pslm7_3120_0060_yfi_0,ACTOR,Yuffie
-$pv_pslm7_3120_0070_prc_0,,"Los auténticos no dan mucha conversación,<br>pero si mejoras, puede que tengas una oportunidad."
+$pv_pslm7_3120_0070_prc_0,,"Los auténticos no te darán partida fácilmente,<br>pero si mejoras, puede que tengas una oportunidad."
 $pv_pslm7_3120_0070_prc_0,ACTOR,Polk
 $pv_pslm7_3120_0080_yfi_0,,¡Pues voy a jugar!
 $pv_pslm7_3120_0080_yfi_0,ACTOR,Yuffie
@@ -2096,7 +2096,7 @@ $pv_pslm7_3250_0200_kre_0,,He ganado yo. ¡Vuelve cuando quieras!
 $pv_pslm7_3250_0200_kre_0,ACTOR,Kyrie
 $pv_pslm7_3310_0010_snk_0,,"Y cuando el rival ataque así...<br>Ay, es realmente difícil."
 $pv_pslm7_3310_0010_snk_0,ACTOR,Gerente de Shinra
-$pv_pslm7_3310_0020_yfi_0,,"Señor, ¿qué está murmurando?"
+$pv_pslm7_3310_0020_yfi_0,,"Señor, ¿qué murmuras?"
 $pv_pslm7_3310_0020_yfi_0,ACTOR,Yuffie
 $pv_pslm7_3310_0030_snk_0,,"Ah, perdona por el ruido."
 $pv_pslm7_3310_0030_snk_0,ACTOR,Gerente de Shinra
@@ -2700,7 +2700,7 @@ $pv_pslm7_4422_0010_npkm_0,,¡Laralará!
 $pv_pslm7_4422_0010_npkm_0,ACTOR,Don Caparazón
 $pv_pslm7_4423_0010_npkm_0,,"¡Hey, hey, hey!"
 $pv_pslm7_4423_0010_npkm_0,ACTOR,Don Caparazón
-$pv_pslm7_6370_0010_mbn_0,,"""La misión del sello del perro fiel"".<br>¡Empezamos, empezamos!"
+$pv_pslm7_6370_0010_mbn_0,,"""La misión de Stamp, el perro fiel"".<br>¡Empezamos, empezamos!"
 $pv_pslm7_6370_0010_mbn_0,ACTOR,Profesora
 $pv_pslm7_6370_0020_mbn_0,,"""¡Guau, guau!<br>Me llamo Stamp""."
 $pv_pslm7_6370_0020_mbn_0,ACTOR,Profesora
@@ -3138,7 +3138,7 @@ $tk_pslm7_5270_0070_mbn_0,,"Lo sé, ¡pero me preocupo!<br>Si te pasara algo..."
 $tk_pslm7_5270_0070_mbn_0,ACTOR,
 $tk_pslm7_5270_0080_mbn_0,,Perdona. Tienes razón.
 $tk_pslm7_5270_0080_mbn_0,ACTOR,
-$tk_pslm7_5280_0010_mbn_0,,Y pensar que hoy ya íbamos a ser residentes de la placa.
+$tk_pslm7_5280_0010_mbn_0,,Y pensar que hoy ya íbamos a ser residentes de la plataforma.
 $tk_pslm7_5280_0010_mbn_0,ACTOR,
 $tk_pslm7_5280_0020_mbn_0,,"Bueno, bueno, no pasa nada.<br>Solo se ha retrasado un día."
 $tk_pslm7_5280_0020_mbn_0,ACTOR,
@@ -3232,7 +3232,7 @@ $tk_pslm7_5390_0040_mbn_0,,Ojalá haya una guerra<br>y la zona de arriba se conv
 $tk_pslm7_5390_0040_mbn_0,ACTOR,
 $tk_pslm7_5390_0050_mbn_0,,Buena idea.
 $tk_pslm7_5390_0050_mbn_0,ACTOR,
-$tk_pslm7_5390_0060_mbn_0,,"Si arriba empieza la juerga,<br>puede que los materiales de la placa<br>caigan a montones."
+$tk_pslm7_5390_0060_mbn_0,,"Si arriba empieza la juerga,<br>puede que los materiales de la plataforma<br>caigan a montones."
 $tk_pslm7_5390_0060_mbn_0,ACTOR,
 $tk_pslm7_5390_0070_mbn_0,,¡Bien! ¡Recursos valiosos<br>a montones!
 $tk_pslm7_5390_0070_mbn_0,ACTOR,
@@ -3342,7 +3342,7 @@ $tk_pslm7_5530_0010_mbn_0,,Ya han volado dos.<br>Shinra no se va a quedar de bra
 $tk_pslm7_5530_0010_mbn_0,ACTOR,
 $tk_pslm7_5530_0020_mbn_0,,Es solo cuestión de tiempo que atrapen a Avalancha.
 $tk_pslm7_5530_0020_mbn_0,ACTOR,
-$tk_pslm7_5540_0010_mbn_0,,Creía que ya me había acostumbrado<br>a vivir con la placa encima.
+$tk_pslm7_5540_0010_mbn_0,,Creía que ya me había acostumbrado<br>a vivir con la plataforma encima.
 $tk_pslm7_5540_0010_mbn_0,ACTOR,
 $tk_pslm7_5540_0020_mbn_0,,Pero que haya atentados<br>justo encima de mi cabeza...
 $tk_pslm7_5540_0020_mbn_0,ACTOR,
@@ -3356,7 +3356,7 @@ $tk_pslm7_5550_0030_mbn_0,,Así que los suburbios son seguros.
 $tk_pslm7_5550_0030_mbn_0,ACTOR,
 $tk_pslm7_5550_0040_mbn_0,,"Aunque haya explosiones arriba,<br>abajo no pasa nada."
 $tk_pslm7_5550_0040_mbn_0,ACTOR,
-$tk_pslm7_5550_0050_mbn_0,,"Eso significa que la placa es<br>una plancha de hierro muy gruesa, ¿no?"
+$tk_pslm7_5550_0050_mbn_0,,"Eso significa que la plataforma es<br>una plancha de hierro muy gruesa, ¿no?"
 $tk_pslm7_5550_0050_mbn_0,ACTOR,
 $tk_pslm7_5550_0060_mbn_0,,Que se pueda levantar algo tan pesado<br>hasta tan arriba...
 $tk_pslm7_5550_0060_mbn_0,ACTOR,
@@ -3394,7 +3394,7 @@ $tk_pslm7_5580_0050_mbn_0,,Hasta que controlemos la chatarra.
 $tk_pslm7_5580_0050_mbn_0,ACTOR,
 $tk_pslm7_5590_0010_mbn_0,,Puede que sea mejor volver a casa.
 $tk_pslm7_5590_0010_mbn_0,ACTOR,
-$tk_pslm7_5590_0020_mbn_0,,¿Y el sueño de vivir en la placa?
+$tk_pslm7_5590_0020_mbn_0,,¿Y el sueño de vivir en la plataforma?
 $tk_pslm7_5590_0020_mbn_0,ACTOR,
 $tk_pslm7_5590_0030_mbn_0,,Para mudarse hace falta dinero.
 $tk_pslm7_5590_0030_mbn_0,ACTOR,
@@ -3418,7 +3418,7 @@ $tk_pslm7_5600_0070_mbn_0,,Eso es lo que quiero.
 $tk_pslm7_5600_0070_mbn_0,ACTOR,
 $tk_pslm7_5620_0010_mbn_0,,La tal Escarlata que salía en la tele<br>es la jefa del departamento de desarrollo de armas.
 $tk_pslm7_5620_0010_mbn_0,ACTOR,
-$tk_pslm7_5620_0020_mbn_0,,Quién lo diría.
+$tk_pslm7_5620_0020_mbn_0,,"¡Vaya, sí que es impresionante!"
 $tk_pslm7_5620_0020_mbn_0,ACTOR,
 $tk_pslm7_5620_0030_mbn_0,,Parece que los daños son menores que en el número 1.
 $tk_pslm7_5620_0030_mbn_0,ACTOR,
@@ -3490,7 +3490,7 @@ $tk_pslm7_5660_0020_mbn_0,,"Por cierto, antes de salir de la ciudad<br>dijo que 
 $tk_pslm7_5660_0020_mbn_0,ACTOR,
 $tk_pslm7_5660_0030_mbn_0,,¡Qué!
 $tk_pslm7_5660_0030_mbn_0,ACTOR,
-$tk_pslm7_5660_0040_mbn_0,,"Johnny, el de la Casa de las Abejas."
+$tk_pslm7_5660_0040_mbn_0,,Johnny debe de estar en la Casa de las Abejas.
 $tk_pslm7_5660_0040_mbn_0,ACTOR,
 $tk_pslm7_5660_0050_mbn_0,,¿Vamos a buscarlo?
 $tk_pslm7_5660_0050_mbn_0,ACTOR,
@@ -3518,7 +3518,7 @@ $tk_pslm7_5680_0050_mbn_0,,¿Será la última moda de arriba?
 $tk_pslm7_5680_0050_mbn_0,ACTOR,
 $tk_pslm7_5680_0060_mbn_0,,¿No quieres probar la moda de los suburbios?
 $tk_pslm7_5680_0060_mbn_0,ACTOR,
-$tk_pslm7_5690_0010_mbn_0,,"Al final, Tifa es Tifa."
+$tk_pslm7_5690_0010_mbn_0,,"Al final, Tifa es la mejor."
 $tk_pslm7_5690_0010_mbn_0,ACTOR,
 $tk_pslm7_5690_0020_mbn_0,,Esa sonrisa cuando te sirve un cóctel...<br>¡Mi ángel!
 $tk_pslm7_5690_0020_mbn_0,ACTOR,
@@ -3664,7 +3664,7 @@ $tk_pslm7_5810_0090_mbn_0,,¿Estará de moda<br>en el Mercado del Muro?
 $tk_pslm7_5810_0090_mbn_0,ACTOR,
 $tk_pslm7_5810_0100_mbn_0,,¿Qué es lo que más quieres ahora?
 $tk_pslm7_5810_0100_mbn_0,ACTOR,
-$tk_pslm7_5810_0110_mbn_0,,¡Pues una casa en la placa!
+$tk_pslm7_5810_0110_mbn_0,,¡Pues una casa en la plataforma!
 $tk_pslm7_5810_0110_mbn_0,ACTOR,
 $tk_pslm7_5810_0120_mbn_0,,¡Yo también!<br>¡Y trabajo!
 $tk_pslm7_5810_0120_mbn_0,ACTOR,
@@ -3784,7 +3784,7 @@ $tk_pslm7_5950_0080_mbn_0,,Tenemos tiempo de sobra.<br>Pensémoslo mientras bebe
 $tk_pslm7_5950_0080_mbn_0,ACTOR,
 $tk_pslm7_5960_0010_mbn_0,,"Señorita, ¿quieres chili con carne?"
 $tk_pslm7_5960_0010_mbn_0,ACTOR,
-$tk_pslm7_5960_0020_mbn_0,,A los niños<br>les recomiendo con queso.
+$tk_pslm7_5960_0020_mbn_0,,A los niños / les recomiendo añadir queso.
 $tk_pslm7_5960_0020_mbn_0,ACTOR,
 $tk_pslm7_5970_0010_mbn_0,,"Por mucho que digas, tres días seguidos<br>bebiendo desde el mediodía..."
 $tk_pslm7_5970_0010_mbn_0,ACTOR,
@@ -3914,7 +3914,7 @@ $tk_pslm7_6090_0040_mbn_0,,"Los humanos también estamos nerviosos, ¿eh?"
 $tk_pslm7_6090_0040_mbn_0,ACTOR,
 $tk_pslm7_6100_0010_mbn_0,,"Por las explosiones, los monstruos andan alborotados."
 $tk_pslm7_6100_0010_mbn_0,ACTOR,
-$tk_pslm7_6100_0020_mbn_0,,No salgas sin cuidado.
+$tk_pslm7_6100_0020_mbn_0,,Ten cuidado al salir.
 $tk_pslm7_6100_0020_mbn_0,ACTOR,
 $tk_pslm7_6100_0030_mbn_0,,Los monstruos también estarán asustados<br>con tantas explosiones.
 $tk_pslm7_6100_0030_mbn_0,ACTOR,
@@ -4120,7 +4120,7 @@ $tk_pslm7_6390_0010_mbn_0,,¿Mog también ha venido a escuchar el cuento?
 $tk_pslm7_6390_0010_mbn_0,ACTOR,
 $tk_pslm7_6390_0020_mbn_0,,¿Tú también has venido<br>a escuchar el cuento?
 $tk_pslm7_6390_0020_mbn_0,ACTOR,
-$tk_pslm7_6400_0010_mbn_0,,Cuánta monería la capa.
+$tk_pslm7_6400_0010_mbn_0,,Qué capa tan mona.
 $tk_pslm7_6400_0010_mbn_0,ACTOR,
 $tk_pslm7_6400_0020_mbn_0,,A mí me gustan los cuentos.
 $tk_pslm7_6400_0020_mbn_0,ACTOR,
@@ -4366,7 +4366,7 @@ $tk_pslm7_6650_0030_mbn_0,,¿No ha afectado a la compra de ropa?
 $tk_pslm7_6650_0030_mbn_0,ACTOR,
 $tk_pslm7_6650_0040_mbn_0,,Sin problema.<br>Lo nuestro se fabrica en los suburbios.
 $tk_pslm7_6650_0040_mbn_0,ACTOR,
-$tk_pslm7_6650_0050_mbn_0,,¿Eh? ¿No decías que se fabricaba en la placa?
+$tk_pslm7_6650_0050_mbn_0,,¿Eh? ¿No decías que se fabricaba en la plataforma?
 $tk_pslm7_6650_0050_mbn_0,ACTOR,
 $tk_pslm7_6660_0010_mbn_0,,"Mira, esa chica.<br>La capa de Moguri."
 $tk_pslm7_6660_0010_mbn_0,ACTOR,
@@ -4396,7 +4396,7 @@ $tk_pslm7_6680_0020_mbn_0,,¿Y si voy a ver a la profesora Gato de la milicia?
 $tk_pslm7_6680_0020_mbn_0,ACTOR,
 $tk_pslm7_6690_0010_mbn_0,,¡Achús!<br>El gato parece tranquilo hoy también. Bien.
 $tk_pslm7_6690_0010_mbn_0,ACTOR,
-$tk_pslm7_6690_0020_mbn_0,,Quién fuera alérgico a los gatos y le gustaran tanto.
+$tk_pslm7_6690_0020_mbn_0,,Duro debe de ser ser alérgico a los gatos con lo que gustan.
 $tk_pslm7_6690_0020_mbn_0,ACTOR,
 $tk_pslm7_6700_0010_mbn_0,,¿Qué pasa? No te había visto nunca.
 $tk_pslm7_6700_0010_mbn_0,ACTOR,
@@ -4548,7 +4548,7 @@ $tk_pslm7_6860_0020_mbn_0,,¿Qué hace un SOLDIER en los suburbios?
 $tk_pslm7_6860_0020_mbn_0,ACTOR,
 $tk_pslm7_6870_0010_mbn_0,,¡Es la primera vez que veo un SOLDIER en persona!
 $tk_pslm7_6870_0010_mbn_0,ACTOR,
-$tk_pslm7_6870_0020_mbn_0,,Parece que alguien de Shinra está buscando a una amiga.
+$tk_pslm7_6870_0020_mbn_0,,Parece que alguien de Shinra está buscando a un amigo.
 $tk_pslm7_6870_0020_mbn_0,ACTOR,
 $tk_pslm7_6880_0010_mbn_0,,¡Hay alguien raro!
 $tk_pslm7_6880_0010_mbn_0,ACTOR,

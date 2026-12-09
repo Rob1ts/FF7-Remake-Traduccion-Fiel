@@ -17,14 +17,18 @@ El mod se distribuye como **release** de este repositorio:
 
 - **[Descargar la última versión](../../releases/latest)**
 - Archivo: `pakchunk99_ES_JP_P.pak`
-- Versión: **1.1** (14/11/2026)
-- Tamaño: **906.684 bytes**
-- SHA-256: `48D8F39B72A5AC10A648F8F3732EE371169AAA90456F58D2FBCE2EEF83085700`
+- Versión: **1.2** (09/12/2026)
+- Tamaño: **892.925 bytes**
+- SHA-256: `BD48AAA042A773921C5703AA3E1DB5FBD8492E3433F6163022F04E804C29894F`
 
-### Novedades de la 1.1
+### Novedades de la 1.2
 
-- Corregidas las 13 líneas con **«Quanta»**: ahora usan **«Cuánta»** o **«Cuánto»** según el género del sustantivo, incluida **«Cuánta energía»** en INTERmission.
-- Normalizadas las comillas angulares `«»` a comillas dobles (`"`), igual que el locale ES oficial. Se elimina así el texto `<<>>` que aparecía en los diálogos de Yuffie.
+- Corregidos los tramos desincronizados de **050-TNNL4** y **090-UNDG6**, en los que la traducción iba una réplica por detrás del japonés.
+- Corregidos los nombres de personaje cruzados (Marlene/Tifa, Tseng/Aeris, Tifa/Barret).
+- Corregidas líneas con el significado invertido, omitido o sin relación con el japonés, y errores gramaticales.
+- Unificada la terminología: **PM**, **plataforma**, **Madame M** y **Kyrie**.
+
+El detalle de la revisión está en `REVISION_ES.md`.
 
 ## Qué incluye
 

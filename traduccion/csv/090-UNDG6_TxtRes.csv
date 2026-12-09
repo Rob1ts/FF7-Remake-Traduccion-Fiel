@@ -86,7 +86,7 @@ $ev_undg6_0080_0040_cld_0,,Sí.
 $ev_undg6_0080_0040_cld_0,ACTOR,Cloud
 $ev_undg6_0080_0045_tif_0,,
 $ev_undg6_0080_0045_tif_0,ACTOR,
-$ev_undg6_0080_0050_tif_0,,"Aeris, lo siento, te estoy metiendo en esto."
+$ev_undg6_0080_0050_tif_0,,"Aeris, te vamos a meter en esto."
 $ev_undg6_0080_0050_tif_0,ACTOR,Tifa
 $ev_undg6_0080_0060_cld_0,,Lo entenderá.
 $ev_undg6_0080_0060_cld_0,ACTOR,Cloud
@@ -578,7 +578,7 @@ $ev_undg6_8020_0115_tif_0,,
 $ev_undg6_8020_0115_tif_0,ACTOR,
 $ev_undg6_8020_0120_art_0,,Siempre hay un caso entre un millón.
 $ev_undg6_8020_0120_art_0,ACTOR,Aeris
-$ev_undg6_8020_0120_art_1,,"Venga, demos prisa."
+$ev_undg6_8020_0120_art_1,,"Venga, démonos prisa."
 $ev_undg6_8020_0120_art_1,ACTOR,Aeris
 $ev_undg6_8020_0130_art_0,,"Y si no pasa nada, mejor, ¿no?"
 $ev_undg6_8020_0130_art_0,ACTOR,Aeris
@@ -654,7 +654,7 @@ $ev_undg6_8110_0150_cln_0,,La plataforma iba a derrumbarse con gran estruendo y 
 $ev_undg6_8110_0150_cln_0,ACTOR,Don Corneo
 $ev_undg6_8110_0155_rez_0,,
 $ev_undg6_8110_0155_rez_0,ACTOR,
-$ev_undg6_8110_0160_cln_0,,Pero esa gente hizo evacuar la barriada.
+$ev_undg6_8110_0160_cln_0,,Pero esas gatitas hicieron evacuar a la gente de la barriada...
 $ev_undg6_8110_0160_cln_0,ACTOR,Don Corneo
 $ev_undg6_8110_0165_blt_0,,
 $ev_undg6_8110_0165_blt_0,ACTOR,
@@ -702,7 +702,7 @@ $ev_undg6_8110_0290_cln_0,,Vosotros...
 $ev_undg6_8110_0290_cln_0,ACTOR,Don Corneo
 $ev_undg6_8110_0300_blt_0,,Cuéntanos lo del sector 7 con detalle.
 $ev_undg6_8110_0300_blt_0,ACTOR,Barret
-$ev_undg6_8110_0310_cln_0,,¡Ah...!
+$ev_undg6_8110_0310_cln_0,,¡Aaaah!
 $ev_undg6_8110_0310_cln_0,ACTOR,Don Corneo
 $ev_undg6_8110_0320_blt_0,,¿Me estás tomando el pelo?
 $ev_undg6_8110_0320_blt_0,ACTOR,Barret
@@ -770,67 +770,67 @@ $ev_undg6_8140_0010_cld_0,,¿Estás bien?
 $ev_undg6_8140_0010_cld_0,ACTOR,Cloud
 $ev_undg6_8140_0015_rez_0,,
 $ev_undg6_8140_0015_rez_0,ACTOR,
-$ev_undg6_8140_0020_rez_0,,¿Leslie?
+$ev_undg6_8140_0020_rez_0,,¿Y Corneo?
 $ev_undg6_8140_0020_rez_0,ACTOR,Leslie
-$ev_undg6_8140_0030_blt_0,,¿Y Corneo?
+$ev_undg6_8140_0030_blt_0,,"Perdona, se ha escapado."
 $ev_undg6_8140_0030_blt_0,ACTOR,Barret
 $ev_undg6_8140_0035_tif_0,,
 $ev_undg6_8140_0035_tif_0,ACTOR,
-$ev_undg6_8140_0040_rez_0,,"Perdona, se ha escapado."
+$ev_undg6_8140_0040_rez_0,,Ya veo.
 $ev_undg6_8140_0040_rez_0,ACTOR,Leslie
 $ev_undg6_8140_0045_rez_0,,
 $ev_undg6_8140_0045_rez_0,ACTOR,
-$ev_undg6_8140_0050_rez_0,,Ya.
+$ev_undg6_8140_0050_rez_0,,Lo buscaré otra vez.<br>Tampoco tengo nada mejor que hacer.
 $ev_undg6_8140_0050_rez_0,ACTOR,Leslie
-$ev_undg6_8140_0060_tif_0,,Lo buscaré otra vez. Tampoco tengo nada mejor que hacer.
+$ev_undg6_8140_0060_tif_0,,¿Seguro que quieres buscar a Corneo?
 $ev_undg6_8140_0060_tif_0,ACTOR,Tifa
 $ev_undg6_8140_0062_rez_0,,
 $ev_undg6_8140_0062_rez_0,ACTOR,
 $ev_undg6_8140_0068_tif_0,,
 $ev_undg6_8140_0068_tif_0,ACTOR,
-$ev_undg6_8140_0070_tif_0,,¿Seguro que quieres buscar a Corneo?
+$ev_undg6_8140_0070_tif_0,,"Es alguien importante para ti, ¿no?"
 $ev_undg6_8140_0070_tif_0,ACTOR,Tifa
-$ev_undg6_8140_0080_blt_0,,"Hay alguien importante para ti, ¿no?"
+$ev_undg6_8140_0080_blt_0,,No te das cuenta hasta que desaparece.
 $ev_undg6_8140_0080_blt_0,ACTOR,Barret
-$ev_undg6_8140_0080_blt_1,,No te das cuenta hasta que desaparece.
+$ev_undg6_8140_0080_blt_1,,"Tú aún estás a tiempo, ¿no?"
 $ev_undg6_8140_0080_blt_1,ACTOR,Barret
 $ev_undg6_8140_0085_rez_0,,
 $ev_undg6_8140_0085_rez_0,ACTOR,
-$ev_undg6_8140_0090_rez_0,,"Tú aún estás a tiempo, ¿no?"
+$ev_undg6_8140_0090_rez_0,,El lenguaje de las flores...
 $ev_undg6_8140_0090_rez_0,ACTOR,Leslie
-$ev_undg6_8140_0100_rez_0,,El lenguaje de las flores...
+$ev_undg6_8140_0100_rez_0,,¿Qué significará?
 $ev_undg6_8140_0100_rez_0,ACTOR,Leslie
 $ev_undg6_8140_0105_cld_0,,
 $ev_undg6_8140_0105_cld_0,ACTOR,
-$ev_undg6_8140_0110_tif_0,,¿Qué significará?
+$ev_undg6_8140_0110_tif_0,,Reencuentro.
 $ev_undg6_8140_0110_tif_0,ACTOR,Tifa
 $ev_undg6_8140_0115_cld_0,,
 $ev_undg6_8140_0115_cld_0,ACTOR,
 $ev_undg6_8140_0120_rez_0,,
 $ev_undg6_8140_0120_rez_0,ACTOR,Leslie
-$ev_undg6_8140_0130_tif_0,,Reencuentro.
+$ev_undg6_8140_0130_tif_0,,"En el lenguaje de las flores significa ""reencuentro""."
 $ev_undg6_8140_0130_tif_0,ACTOR,Tifa
 $ev_undg6_8140_0135_rez_0,,
 $ev_undg6_8140_0135_rez_0,ACTOR,
-$ev_undg6_8140_0140_rez_0,,"En el lenguaje de las flores significa ""reencuentro""."
+$ev_undg6_8140_0140_rez_0,,Entonces primero tengo que encontrarla a ella.
 $ev_undg6_8140_0140_rez_0,ACTOR,Leslie
 $ev_undg6_8140_0143_tif_0,,
 $ev_undg6_8140_0143_tif_0,ACTOR,
-$ev_undg6_8140_0150_rez_0,,Entonces primero tengo que encontrarla a ella.
+$ev_undg6_8140_0150_rez_0,,Gracias.
 $ev_undg6_8140_0150_rez_0,ACTOR,Leslie
-$ev_undg6_8140_0160_blt_0,,Gracias.
+$ev_undg6_8140_0160_blt_0,,"Oye,<br>no habrás olvidado lo prometido, ¿eh?"
 $ev_undg6_8140_0160_blt_0,ACTOR,Barret
-$ev_undg6_8140_0170_rez_0,,"Oye, no habrás olvidado lo prometido, ¿eh?"
+$ev_undg6_8140_0170_rez_0,,Lo sé.
 $ev_undg6_8140_0170_rez_0,ACTOR,Leslie
 $ev_undg6_8140_0175_rez_0,,
 $ev_undg6_8140_0175_rez_0,ACTOR,
-$ev_undg6_8140_0180_rez_0,,Lo sé.
+$ev_undg6_8140_0180_rez_0,,Aquí está.
 $ev_undg6_8140_0180_rez_0,ACTOR,Leslie
-$ev_undg6_8140_0190_rez_0,,Aquí está.
+$ev_undg6_8140_0190_rez_0,,Salgamos a la superficie.
 $ev_undg6_8140_0190_rez_0,ACTOR,Leslie
-$ev_undg6_8140_0190_rez_1,,Salgamos a la superficie.
+$ev_undg6_8140_0190_rez_1,,Os diré cómo subir.
 $ev_undg6_8140_0190_rez_1,ACTOR,Leslie
-$pv_und6a_2400_0010_sys_0,,Os diré cómo subir.
+$pv_und6a_2400_0010_sys_0,,¿Quieres volver a la superficie?
 $pv_und6a_2400_0010_sys_0,ACTOR,
 $pv_und6a_2400_0020_cld_0,,
 $pv_und6a_2400_0020_cld_0,ACTOR,Cloud
@@ -838,7 +838,7 @@ $pv_und6a_2400_0030_cld_0,,
 $pv_und6a_2400_0030_cld_0,ACTOR,Cloud
 $pv_und6a_2401_0010_cld_0,,
 $pv_und6a_2401_0010_cld_0,ACTOR,Cloud
-$pv_und6a_2500_0010_sys_0,,Os diré cómo subir.
+$pv_und6a_2500_0010_sys_0,,¿Quieres volver a la superficie?
 $pv_und6a_2500_0010_sys_0,ACTOR,
 $pv_und6a_2500_0020_cld_0,,
 $pv_und6a_2500_0020_cld_0,ACTOR,Cloud
@@ -850,17 +850,17 @@ $pv_undg6_0090_0010_cld_0,,
 $pv_undg6_0090_0010_cld_0,ACTOR,
 $pv_undg6_0090_0020_cld_0,,
 $pv_undg6_0090_0020_cld_0,ACTOR,
-$pv_undg6_0090_0030_cld_0,,¿Quieres volver a la superficie?
+$pv_undg6_0090_0030_cld_0,,¿Qué pasa?
 $pv_undg6_0090_0030_cld_0,ACTOR,Cloud
-$pv_undg6_0090_0040_tif_0,,¿Qué pasa?
+$pv_undg6_0090_0040_tif_0,,"Si seguimos el canal, deberíamos llegar al sector 7."
 $pv_undg6_0090_0040_tif_0,ACTOR,Tifa
-$pv_undg6_0090_0050_tif_0,,"Si seguimos el canal, deberíamos llegar al sector 7."
+$pv_undg6_0090_0050_tif_0,,"Las cloacas de los sectores 6 y 7 están conectadas.<br>Si te pierdes, sigue el canal."
 $pv_undg6_0090_0050_tif_0,ACTOR,Tifa
-$pv_undg6_0090_0060_cld_0,,"Las cloacas de los sectores 6 y 7 están conectadas. Si te pierdes, sigue el canal."
+$pv_undg6_0090_0060_cld_0,,¿Una lección de la barriada?
 $pv_undg6_0090_0060_cld_0,ACTOR,Cloud
-$pv_undg6_0090_0070_tif_0,,¿Una lección de la barriada?
+$pv_undg6_0090_0070_tif_0,,"No, las cloacas son la ruta de escape de Avalancha."
 $pv_undg6_0090_0070_tif_0,ACTOR,Tifa
-$pv_undg6_0090_0080_tif_0,,"No, las cloacas son la ruta de escape de Avalancha."
+$pv_undg6_0090_0080_tif_0,,Para las emergencias.
 $pv_undg6_0090_0080_tif_0,ACTOR,Tifa
 $pv_undg6_0090_0090_cld_0,,
 $pv_undg6_0090_0090_cld_0,ACTOR,
@@ -868,13 +868,13 @@ $pv_undg6_0090_0100_cld_0,,
 $pv_undg6_0090_0100_cld_0,ACTOR,
 $pv_undg6_0090_0120_cld_0,,
 $pv_undg6_0090_0120_cld_0,ACTOR,
-$pv_undg6_0158_0010_cld_0,,Para las emergencias.
+$pv_undg6_0158_0010_cld_0,,Probablemente sea una instalación eléctrica.
 $pv_undg6_0158_0010_cld_0,ACTOR,Cloud
 $pv_undg6_0160_0010_cld_0,,
 $pv_undg6_0160_0010_cld_0,ACTOR,
-$pv_undg6_0160_0020_art_0,,Probablemente sea una instalación eléctrica.
+$pv_undg6_0160_0020_art_0,,Parece muy antigua.
 $pv_undg6_0160_0020_art_0,ACTOR,Aeris
-$pv_undg6_0160_0030_cld_0,,Parece muy antigua.
+$pv_undg6_0160_0030_cld_0,,"Es una antigüedad de antes del mako.<br>Aunque sea de Shinra, si funciona es un milagro."
 $pv_undg6_0160_0030_cld_0,ACTOR,Cloud
 $pv_undg6_0160_cld_0,,
 $pv_undg6_0160_cld_0,ACTOR,
@@ -884,13 +884,13 @@ $pv_undg6_0190_0020_cld_0,,
 $pv_undg6_0190_0020_cld_0,ACTOR,
 $pv_undg6_0190_0030_cld_0,,
 $pv_undg6_0190_0030_cld_0,ACTOR,
-$pv_undg6_0190_0040_cld_0,,"Es una antigüedad de antes del mako. Aunque sea de Shinra, si funciona es un milagro."
+$pv_undg6_0190_0040_cld_0,,No hay manera.
 $pv_undg6_0190_0040_cld_0,ACTOR,Cloud
-$pv_undg6_0190_0060_tif_0,,No.
+$pv_undg6_0190_0060_tif_0,,La llave maestra. Jessie y los demás la hicieron.
 $pv_undg6_0190_0060_tif_0,ACTOR,Tifa
-$pv_undg6_0190_0080_art_0,,La llave maestra. Jessie y los demás la hicieron.
+$pv_undg6_0190_0080_art_0,,¿Un tesoro bajo el agua?
 $pv_undg6_0190_0080_art_0,ACTOR,Aeris
-$pv_undg6_0190_0100_cld_0,,¿Un tesoro bajo el agua?
+$pv_undg6_0190_0100_cld_0,,Vamos a buscarlo.
 $pv_undg6_0190_0100_cld_0,ACTOR,Cloud
 $pv_undg6_0190_0110_cld_0,,
 $pv_undg6_0190_0110_cld_0,ACTOR,
@@ -900,37 +900,37 @@ $pv_undg6_0190_0130_cld_0,,
 $pv_undg6_0190_0130_cld_0,ACTOR,
 $pv_undg6_0190_cld_0,,
 $pv_undg6_0190_cld_0,ACTOR,
-$pv_undg6_0194_0010_cld_0,,Vamos a buscarla.
+$pv_undg6_0194_0010_cld_0,,Busquemos la llave.
 $pv_undg6_0194_0010_cld_0,ACTOR,Cloud
-$pv_undg6_0250_0010_cld_0,,Busquemos la llave.
+$pv_undg6_0250_0010_cld_0,,Es esta.
 $pv_undg6_0250_0010_cld_0,ACTOR,Cloud
 $pv_undg6_0250_cld_0,,
 $pv_undg6_0250_cld_0,ACTOR,
-$pv_undg6_0252_0010_cld_0,,Es esta.
+$pv_undg6_0252_0010_cld_0,,¿Una llave?
 $pv_undg6_0252_0010_cld_0,ACTOR,Cloud
 $pv_undg6_0252_cld_0,,
 $pv_undg6_0252_cld_0,ACTOR,
-$pv_undg6_0260_0010_art_0,,¿Una llave?
+$pv_undg6_0260_0010_art_0,,¡Bien!
 $pv_undg6_0260_0010_art_0,ACTOR,Aeris
 $pv_undg6_0260_0020_cld_0,,
 $pv_undg6_0260_0020_cld_0,ACTOR,
 $pv_undg6_0260_cld_0,,
 $pv_undg6_0260_cld_0,ACTOR,
-$pv_undg6_0280_0040_tif_0,,¡Bien!
+$pv_undg6_0280_0040_tif_0,,Aquí...
 $pv_undg6_0280_0040_tif_0,ACTOR,Tifa
-$pv_undg6_0280_0050_tif_0,,Aquí...
+$pv_undg6_0280_0050_tif_0,,Conozco este canal.<br>Al otro lado está el sector 7.
 $pv_undg6_0280_0050_tif_0,ACTOR,Tifa
-$pv_undg6_0280_0060_cld_0,,Conozco este canal. Al otro lado está el sector 7.
+$pv_undg6_0280_0060_cld_0,,¿La frontera con el sector 6?
 $pv_undg6_0280_0060_cld_0,ACTOR,Cloud
-$pv_undg6_0280_0080_tif_0,,¿La frontera con el sector 6?
+$pv_undg6_0280_0080_tif_0,,"En todo caso, entremos por la puerta del sector 7.<br>Debería conectar con la barriada."
 $pv_undg6_0280_0080_tif_0,ACTOR,Tifa
-$pv_undg6_0280_0090_cld_0,,"En todo caso, entremos por la puerta del sector 7. Debería conectar con la barriada."
+$pv_undg6_0280_0090_cld_0,,No parece fácil.
 $pv_undg6_0280_0090_cld_0,ACTOR,Cloud
-$pv_undg6_0280_0110_tif_0,,No parece fácil.
+$pv_undg6_0280_0110_tif_0,,¿Usamos la bomba de agua como referencia?<br>No podemos perdernos.
 $pv_undg6_0280_0110_tif_0,ACTOR,Tifa
-$pv_undg6_0280_0130_tif_0,,¿Usamos la bomba de agua como referencia? No podemos perdernos.
+$pv_undg6_0280_0130_tif_0,,"Tranquilos, salgamos de esta."
 $pv_undg6_0280_0130_tif_0,ACTOR,Tifa
-$pv_undg6_0280_0140_art_0,,"Tranquilos, salgamos de esta."
+$pv_undg6_0280_0140_art_0,,"Sí, tienes razón."
 $pv_undg6_0280_0140_art_0,ACTOR,Aeris
 $pv_undg6_0280_0150_cld_0,,
 $pv_undg6_0280_0150_cld_0,ACTOR,
@@ -938,21 +938,21 @@ $pv_undg6_0280_0160_cld_0,,
 $pv_undg6_0280_0160_cld_0,ACTOR,
 $pv_undg6_0280_0170_cld_0,,
 $pv_undg6_0280_0170_cld_0,ACTOR,
-$pv_undg6_0440_0010_cld_0,,"Sí, tienes razón."
+$pv_undg6_0440_0010_cld_0,,Cruzo primero y miro cómo está.
 $pv_undg6_0440_0010_cld_0,ACTOR,Cloud
 $pv_undg6_0440_cld_0,,
 $pv_undg6_0440_cld_0,ACTOR,
-$pv_undg6_0610_0030_art_0,,Cruzo primero y miro cómo está.
+$pv_undg6_0610_0030_art_0,,"Eso es la salida, ¿no?"
 $pv_undg6_0610_0030_art_0,ACTOR,Aeris
 $pv_undg6_0610_cld_0,,
 $pv_undg6_0610_cld_0,ACTOR,
-$pv_undg6_0620_0020_tif_0,,"Eso es la salida, ¿no?"
+$pv_undg6_0620_0020_tif_0,,Mira esto.
 $pv_undg6_0620_0020_tif_0,ACTOR,Tifa
-$pv_undg6_0620_0030_tif_0,,Mira esto.
+$pv_undg6_0620_0030_tif_0,,Había un panel igual en el depósito del bar.<br>Regula la cantidad de agua.
 $pv_undg6_0620_0030_tif_0,ACTOR,Tifa
-$pv_undg6_0620_0040_art_0,,Había un panel igual en el depósito del bar. Regula la cantidad de agua.
+$pv_undg6_0620_0040_art_0,,"¿Qué tal, manitas?"
 $pv_undg6_0620_0040_art_0,ACTOR,Aeris
-$pv_undg6_0620_0050_cld_0,,"¿Qué tal, manitas?"
+$pv_undg6_0620_0050_cld_0,,Desagüe... Es esto.
 $pv_undg6_0620_0050_cld_0,ACTOR,Cloud
 $pv_undg6_0629_0010_cld_0,,
 $pv_undg6_0629_0010_cld_0,ACTOR,
@@ -974,25 +974,25 @@ $pv_undg6_0630_0020_cld_0,,
 $pv_undg6_0630_0020_cld_0,ACTOR,
 $pv_undg6_0630_0030_cld_0,,
 $pv_undg6_0630_0030_cld_0,ACTOR,
-$pv_undg6_0630_0040_art_0,,Desagüe... Es esto.
+$pv_undg6_0630_0040_art_0,,¿Ha fallado?
 $pv_undg6_0630_0040_art_0,ACTOR,Aeris
-$pv_undg6_0630_0050_cld_0,,¿Ha fallado?
+$pv_undg6_0630_0050_cld_0,,Parece que está averiado.
 $pv_undg6_0630_0050_cld_0,ACTOR,Cloud
-$pv_undg6_0630_0060_tif_0,,Parece que está averiado.
+$pv_undg6_0630_0060_tif_0,,La luz roja indica un atasco en la tubería de desagüe.
 $pv_undg6_0630_0060_tif_0,ACTOR,Tifa
-$pv_undg6_0630_0070_tif_0,,"""La luz roja indica un atasco en la tubería de desagüe""."
+$pv_undg6_0630_0070_tif_0,,Use la bomba manual para<br>desatascar la suciedad.
 $pv_undg6_0630_0070_tif_0,ACTOR,Tifa
-$pv_undg6_0630_0080_tif_0,,"""Use la bomba manual para desatascar la suciedad""."
+$pv_undg6_0630_0080_tif_0,,Yo lo he hecho en el bar.
 $pv_undg6_0630_0080_tif_0,ACTOR,Tifa
-$pv_undg6_0630_0090_cld_0,,Yo lo he hecho en el bar.
+$pv_undg6_0630_0090_cld_0,,"Vale, lo hago yo."
 $pv_undg6_0630_0090_cld_0,ACTOR,Cloud
-$pv_undg6_0630_0100_tif_0,,"Vale, lo hago yo."
+$pv_undg6_0630_0100_tif_0,,"Aeris, ¿me acompañas?<br>Cloud, tú vigila que no salgan otros errores."
 $pv_undg6_0630_0100_tif_0,ACTOR,Tifa
-$pv_undg6_0630_0110_cld_0,,"Aeris, ¿me acompañas? Cloud, tú vigila que no salgan otros errores."
+$pv_undg6_0630_0110_cld_0,,"No, yo..."
 $pv_undg6_0630_0110_cld_0,ACTOR,Cloud
-$pv_undg6_0630_0120_tif_0,,"No, yo..."
+$pv_undg6_0630_0120_tif_0,,"Si hay demasiada diferencia de fuerza, no funciona."
 $pv_undg6_0630_0120_tif_0,ACTOR,Tifa
-$pv_undg6_0630_0130_tif_0,,"Si hay demasiada diferencia de fuerza, no funciona."
+$pv_undg6_0630_0130_tif_0,,Volvemos enseguida.
 $pv_undg6_0630_0130_tif_0,ACTOR,Tifa
 $pv_undg6_0630_0140_cld_0,,
 $pv_undg6_0630_0140_cld_0,ACTOR,
@@ -1002,7 +1002,7 @@ $pv_undg6_0630_0160_cld_0,,
 $pv_undg6_0630_0160_cld_0,ACTOR,
 $pv_undg6_0630_cld_0,,
 $pv_undg6_0630_cld_0,ACTOR,
-$pv_undg6_0632_0090_tif_0,,Volvemos enseguida.
+$pv_undg6_0632_0090_tif_0,,"Desde luego, no es como el del bar.<br>Este es más profesional."
 $pv_undg6_0632_0090_tif_0,ACTOR,Tifa
 $pv_undg6_0637_0070_cld_0,,
 $pv_undg6_0637_0070_cld_0,ACTOR,
@@ -1026,11 +1026,11 @@ $pv_undg6_0638_0160_cld_0,,
 $pv_undg6_0638_0160_cld_0,ACTOR,
 $pv_undg6_0638_0170_cld_0,,
 $pv_undg6_0638_0170_cld_0,ACTOR,
-$pv_undg6_0638_0180_cld_0,,"Desde luego, no es como el del bar. Este es más profesional."
+$pv_undg6_0638_0180_cld_0,,Ha salido bien.
 $pv_undg6_0638_0180_cld_0,ACTOR,Cloud
-$pv_undg6_0638_0190_tif_0,,Ha salido bien.
+$pv_undg6_0638_0190_tif_0,,Lo hemos hecho bien.
 $pv_undg6_0638_0190_tif_0,ACTOR,Tifa
-$pv_undg6_0638_0200_art_0,,Lo hemos hecho bien.
+$pv_undg6_0638_0200_art_0,,¡Sí!
 $pv_undg6_0638_0200_art_0,ACTOR,Aeris
 $pv_undg6_0638_0210_cld_0,,
 $pv_undg6_0638_0210_cld_0,ACTOR,
@@ -1040,11 +1040,11 @@ $pv_undg6_0638_0230_cld_0,,
 $pv_undg6_0638_0230_cld_0,ACTOR,
 $pv_undg6_0638_cld_0,,
 $pv_undg6_0638_cld_0,ACTOR,
-$pv_undg6_0641_0010_art_0,,¡Sí!
+$pv_undg6_0641_0010_art_0,,Voy.
 $pv_undg6_0641_0010_art_0,ACTOR,Aeris
 $pv_undg6_0642_0010_art_0,,
 $pv_undg6_0642_0010_art_0,ACTOR,
-$pv_undg6_0643_0010_art_0,,Voy.
+$pv_undg6_0643_0010_art_0,,Vale.
 $pv_undg6_0643_0010_art_0,ACTOR,Aeris
 $pv_undg6_0644_0010_art_0,,
 $pv_undg6_0644_0010_art_0,ACTOR,
@@ -1060,9 +1060,9 @@ $pv_undg6_0653_0010_tif_0,,
 $pv_undg6_0653_0010_tif_0,ACTOR,
 $pv_undg6_0654_0010_tif_0,,
 $pv_undg6_0654_0010_tif_0,ACTOR,
-$pv_undg6_0661_0010_art_0,,Vale.
+$pv_undg6_0661_0010_art_0,,¡Voy!
 $pv_undg6_0661_0010_art_0,ACTOR,Aeris
-$pv_undg6_0662_0010_art_0,,¡Vamos!
+$pv_undg6_0662_0010_art_0,,¡Déjamelo a mí!
 $pv_undg6_0662_0010_art_0,ACTOR,
 $pv_undg6_0663_0010_art_0,,¡A la de tres!
 $pv_undg6_0663_0010_art_0,ACTOR,
@@ -1072,11 +1072,11 @@ $pv_undg6_0672_0010_art_0,,
 $pv_undg6_0672_0010_art_0,ACTOR,
 $pv_undg6_0673_0010_art_0,,
 $pv_undg6_0673_0010_art_0,ACTOR,
-$pv_undg6_0681_0010_tif_0,,¡Déjamelo a mí!
+$pv_undg6_0681_0010_tif_0,,Coordinemos la respiración.
 $pv_undg6_0681_0010_tif_0,ACTOR,Tifa
-$pv_undg6_0682_0010_tif_0,,Coordinemos la respiración.
+$pv_undg6_0682_0010_tif_0,,Sin prisa.
 $pv_undg6_0682_0010_tif_0,ACTOR,Tifa
-$pv_undg6_0683_0010_art_0,,Sin prisa.
+$pv_undg6_0683_0010_art_0,,"Vaya, no."
 $pv_undg6_0683_0010_art_0,ACTOR,Aeris
 $pv_undg6_0691_0010_art_0,,
 $pv_undg6_0691_0010_art_0,ACTOR,
@@ -1084,9 +1084,9 @@ $pv_undg6_0692_0010_art_0,,
 $pv_undg6_0692_0010_art_0,ACTOR,
 $pv_undg6_0693_0010_art_0,,
 $pv_undg6_0693_0010_art_0,ACTOR,
-$pv_undg6_0701_0010_tif_0,,"Vaya, no."
+$pv_undg6_0701_0010_tif_0,,Perfecto.
 $pv_undg6_0701_0010_tif_0,ACTOR,Tifa
-$pv_undg6_0702_0010_art_0,,Perfecto.
+$pv_undg6_0702_0010_art_0,,Ha salido bien.
 $pv_undg6_0702_0010_art_0,ACTOR,Aeris
 $pv_undg6_0703_cld_0,,
 $pv_undg6_0703_cld_0,ACTOR,
@@ -1094,11 +1094,11 @@ $pv_undg6_0730_0010_cld_0,,
 $pv_undg6_0730_0010_cld_0,ACTOR,
 $pv_undg6_0730_0020_cld_0,,
 $pv_undg6_0730_0020_cld_0,ACTOR,
-$pv_undg6_0730_0030_tif_0,,¿Una llave?
+$pv_undg6_0730_0030_tif_0,,¡Lo he conseguido!
 $pv_undg6_0730_0030_tif_0,ACTOR,Tifa
-$pv_undg6_0730_0040_art_0,,Ha salido bien.
+$pv_undg6_0730_0040_art_0,,¡Éxito!
 $pv_undg6_0730_0040_art_0,ACTOR,Aeris
-$pv_undg6_0730_0050_tif_0,,¡Éxito!
+$pv_undg6_0730_0050_tif_0,,Vamos de vuelta.<br>Puede que Cloud se sienta solo.
 $pv_undg6_0730_0050_tif_0,ACTOR,Tifa
 $pv_undg6_0730_0060_cld_0,,
 $pv_undg6_0730_0060_cld_0,ACTOR,
@@ -1106,61 +1106,61 @@ $pv_undg6_0730_0070_cld_0,,
 $pv_undg6_0730_0070_cld_0,ACTOR,
 $pv_undg6_0730_cld_0,,
 $pv_undg6_0730_cld_0,ACTOR,
-$pv_undg6_2029_0010_rez_0,,Volvamos. Puede que Cloud se sienta solo.
+$pv_undg6_2029_0010_rez_0,,Nos dirigimos al gran canal en la frontera con el sector 7.
 $pv_undg6_2029_0010_rez_0,ACTOR,Leslie
-$pv_undg6_2030_0070_rez_0,,Nos dirigimos al gran canal en la frontera con el sector 7.
+$pv_undg6_2030_0070_rez_0,,Id primero.<br>Yo os seguiré de cerca.
 $pv_undg6_2030_0070_rez_0,ACTOR,Leslie
 $pv_undg6_2030_0080_cld_0,,
 $pv_undg6_2030_0080_cld_0,ACTOR,
-$pv_undg6_2098_0030_blt_0,,Id primero. Yo os seguiré de cerca.
+$pv_undg6_2098_0030_blt_0,,¿Es una señal de Avalancha?
 $pv_undg6_2098_0030_blt_0,ACTOR,Barret
-$pv_undg6_2098_0040_blt_0,,¿Es una señal de Avalancha?
+$pv_undg6_2098_0040_blt_0,,Es donde Jessie y Biggs escondieron<br>la llave maestra.
 $pv_undg6_2098_0040_blt_0,ACTOR,Barret
-$pv_undg6_2100_0050_tif_0,,Es donde Jessie y Biggs escondieron la llave maestra.
+$pv_undg6_2100_0050_tif_0,,No llegué a decirles que sirvió de algo.
 $pv_undg6_2100_0050_tif_0,ACTOR,Tifa
-$pv_undg6_2100_0060_cld_0,,No llegué a decirles que sirvió de algo.
+$pv_undg6_2100_0060_cld_0,,Tifa...
 $pv_undg6_2100_0060_cld_0,ACTOR,Cloud
-$pv_undg6_2100_0070_tif_0,,Tifa...
+$pv_undg6_2100_0070_tif_0,,Tenemos que darnos prisa.
 $pv_undg6_2100_0070_tif_0,ACTOR,Tifa
-$pv_undg6_2100_0080_rez_0,,Tenemos que darnos prisa.
+$pv_undg6_2100_0080_rez_0,,"Siento interrumpir,<br>pero el canal está tras esa puerta."
 $pv_undg6_2100_0080_rez_0,ACTOR,Leslie
-$pv_undg6_2100_0090_blt_0,,"Siento interrumpir, pero el canal está tras esa puerta."
+$pv_undg6_2100_0090_blt_0,,Ya lo sé.
 $pv_undg6_2100_0090_blt_0,ACTOR,Barret
-$pv_undg6_2120_0070_tif_0,,Ya lo sé.
+$pv_undg6_2120_0070_tif_0,,Aquí antes estaba cerrado.
 $pv_undg6_2120_0070_tif_0,ACTOR,Tifa
-$pv_undg6_2120_0080_rez_0,,Aquí antes estaba cerrado.
+$pv_undg6_2120_0080_rez_0,,Encargaos de la seguridad.
 $pv_undg6_2120_0080_rez_0,ACTOR,Leslie
-$pv_undg6_2120_0090_blt_0,,Encargaos de la seguridad.
+$pv_undg6_2120_0090_blt_0,,"Sí, sí."
 $pv_undg6_2120_0090_blt_0,ACTOR,Barret
-$pv_undg6_2120_0100_tif_0,,"Sí, sí."
+$pv_undg6_2120_0100_tif_0,,¿Puedo preguntarte?
 $pv_undg6_2120_0100_tif_0,ACTOR,Tifa
-$pv_undg6_2120_0110_tif_0,,¿Puedo preguntarte?
+$pv_undg6_2120_0110_tif_0,,¿Por qué nos ayudaste en la audición?
 $pv_undg6_2120_0110_tif_0,ACTOR,Tifa
-$pv_undg6_2120_0120_rez_0,,¿Por qué nos ayudaste en la audición?
+$pv_undg6_2120_0120_rez_0,,Porque Andreas me lo pidió.
 $pv_undg6_2120_0120_rez_0,ACTOR,Leslie
-$pv_undg6_2120_0130_tif_0,,Porque Andreas me lo pidió.
+$pv_undg6_2120_0130_tif_0,,¿Solo por eso?
 $pv_undg6_2120_0130_tif_0,ACTOR,Tifa
-$pv_undg6_2120_0140_rez_0,,¿Solo por eso?
+$pv_undg6_2120_0140_rez_0,,Yo no fui capaz de arriesgarme<br>hasta ese punto.
 $pv_undg6_2120_0140_rez_0,ACTOR,Leslie
 $pv_undg6_2120_0150_tif_0,,
 $pv_undg6_2120_0150_tif_0,ACTOR,Tifa
-$pv_undg6_2120_0160_rez_0,,Yo no fui capaz de arriesgarme hasta ese punto.
+$pv_undg6_2120_0160_rez_0,,"Venga, id rápido."
 $pv_undg6_2120_0160_rez_0,ACTOR,Leslie
 $pv_undg6_2120_0170_cld_0,,
 $pv_undg6_2120_0170_cld_0,ACTOR,
-$pv_undg6_2150_0010_blt_0,,"Venga, id rápido."
+$pv_undg6_2150_0010_blt_0,,¿Dónde se ha metido ese tipo?
 $pv_undg6_2150_0010_blt_0,ACTOR,Barret
-$pv_undg6_2150_0020_rez_0,,¿Dónde se ha metido ese tipo?
+$pv_undg6_2150_0020_rez_0,,¡Arriba! Esto se complica.
 $pv_undg6_2150_0020_rez_0,ACTOR,Leslie
-$pv_undg6_2180_0010_blt_0,,¡Arriba! Esto se complica.
+$pv_undg6_2180_0010_blt_0,,¿Ahora al escondite?
 $pv_undg6_2180_0010_blt_0,ACTOR,Barret
 $pv_undg6_2210_0050_cld_0,,
 $pv_undg6_2210_0050_cld_0,ACTOR,
-$pv_undg6_2210_0060_cld_0,,¿Ahora al escondite?
+$pv_undg6_2210_0060_cld_0,,Vamos a flanquearlo.
 $pv_undg6_2210_0060_cld_0,ACTOR,Cloud
 $pv_undg6_2210_0070_tif_0,,Entendido.
 $pv_undg6_2210_0070_tif_0,ACTOR,Tifa
-$pv_undg6_2210_0080_blt_0,,Vamos a flanquearlo.
+$pv_undg6_2210_0080_blt_0,,¡Que no escape!
 $pv_undg6_2210_0080_blt_0,ACTOR,Barret
 $pv_undg6_2210_0090_cld_0,,
 $pv_undg6_2210_0090_cld_0,ACTOR,
@@ -1170,23 +1170,23 @@ $pv_undg6_2210_0110_cld_0,,
 $pv_undg6_2210_0110_cld_0,ACTOR,Cloud
 $pv_undg6_2210_0120_cld_0,,
 $pv_undg6_2210_0120_cld_0,ACTOR,Cloud
-$pv_undg6_2300_0050_rez_0,,¡Que no escape!
+$pv_undg6_2300_0050_rez_0,,Esperad aquí.
 $pv_undg6_2300_0050_rez_0,ACTOR,Leslie
-$pv_undg6_2300_0070_blt_0,,Esperad aquí.
+$pv_undg6_2300_0070_blt_0,,¿De verdad estará bien él solo?
 $pv_undg6_2300_0070_blt_0,ACTOR,Barret
-$tk_undg6_0005_0010_tif_0,,¿De verdad estará bien él solo?
+$tk_undg6_0005_0010_tif_0,,"Como esperaba, conecta con las cloacas."
 $tk_undg6_0005_0010_tif_0,ACTOR,Tifa
-$tk_undg6_0010_0010_cld_0,,"Como esperaba, conecta con las cloacas."
+$tk_undg6_0010_0010_cld_0,,Parece un laberinto.
 $tk_undg6_0010_0010_cld_0,ACTOR,Cloud
-$tk_undg6_0010_0020_tif_0,,Parece un laberinto.
+$tk_undg6_0010_0020_tif_0,,Más adelante hay un canal grande.<br>Apuntemos primero ahí.
 $tk_undg6_0010_0020_tif_0,ACTOR,Tifa
-$tk_undg6_0010_0030_art_0,,Más adelante hay un canal grande. Apuntemos primero ahí.
+$tk_undg6_0010_0030_art_0,,Entendido.
 $tk_undg6_0010_0030_art_0,ACTOR,Aeris
 $tk_undg6_0010_cld_0,,
 $tk_undg6_0010_cld_0,ACTOR,
-$tk_undg6_0060_0010_art_0,,Entendido.
+$tk_undg6_0060_0010_art_0,,Qué peste.
 $tk_undg6_0060_0010_art_0,ACTOR,Aeris
-$tk_undg6_0060_0020_tif_0,,Qué peste.
+$tk_undg6_0060_0020_tif_0,,"Al fin y al cabo, son las cloacas de una barriada<br>que no se puede decir que sea limpia."
 $tk_undg6_0060_0020_tif_0,ACTOR,Tifa
 $tk_undg6_0060_cld_0,,
 $tk_undg6_0060_cld_0,ACTOR,
@@ -1210,7 +1210,7 @@ $tk_undg6_0080_0050_tif_0,,"Será mentira de Corneo. Es Corneo, al fin y al cabo
 $tk_undg6_0080_0050_tif_0,ACTOR,Tifa
 $tk_undg6_0080_cld_0,,
 $tk_undg6_0080_cld_0,ACTOR,
-$tk_undg6_0095_0010_tif_0,,¿Una llave?
+$tk_undg6_0095_0010_tif_0,,¡Bien!
 $tk_undg6_0095_0010_tif_0,ACTOR,Tifa
 $tk_undg6_0095_0020_art_0,,"Bien, me gusta la luz."
 $tk_undg6_0095_0020_art_0,ACTOR,Aeris

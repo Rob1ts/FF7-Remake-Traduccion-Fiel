@@ -1,5 +1,16 @@
 # Historial de versiones
 
+## v1.2 — 09/12/2026
+
+Revisión completa de la traducción contra el japonés original.
+
+- Retraducidos los tramos desincronizados de **050-TNNL4** (85 líneas) y **090-UNDG6** (111 líneas), en los que la traducción iba una réplica por detrás del japonés.
+- Corregidos los nombres de personaje cruzados: **Marlene/Tifa**, **Tseng/Aeris** y **Tifa/Barret/Cloud**.
+- Corregidas 247 líneas con el significado invertido, omitido o sin relación con el japonés, además de errores gramaticales y de naturalidad.
+- Unificada la terminología: **MP → PM**, **placa → plataforma**, **Mam/señora Mam → Madame M**, y los actores **Kylie → Kyrie** y **Jessie. → Jessie**.
+- Reconstruidos y verificados los 21 recursos (753 líneas modificadas, sin cambios estructurales).
+- Pak reconstruido: **892.925 bytes**, SHA-256 `BD48AAA042A773921C5703AA3E1DB5FBD8492E3433F6163022F04E804C29894F`.
+
 ## v1.1 — 14/11/2026
 
 Corrección de errores de la v1.0.

@@ -70,7 +70,7 @@ $ba_tnnl4_5010_1100_0010_blt_0,,"Bien, ¡dispara todo lo que quieras!"
 $ba_tnnl4_5010_1100_0010_blt_0,ACTOR,Barret
 $ba_tnnl4_5010_1110_0010_tif_0,,¿Me está mirando a mí?
 $ba_tnnl4_5010_1110_0010_tif_0,ACTOR,Tifa
-$ba_tnnl4_5010_1120_0010_tif_0,,Deja el cebo de mi cuenta.
+$ba_tnnl4_5010_1120_0010_tif_0,,El cebo corre de mi cuenta.
 $ba_tnnl4_5010_1120_0010_tif_0,ACTOR,Tifa
 $ba_tnnl4_5010_1210_0010_tif_0,,"¡Mira, ahí!"
 $ba_tnnl4_5010_1210_0010_tif_0,ACTOR,Tifa
@@ -90,7 +90,7 @@ $ba_tnnl4_5010_1250_0020_tif_0,,Parece que está funcionando.
 $ba_tnnl4_5010_1250_0020_tif_0,ACTOR,Tifa
 $ba_tnnl4_5010_1250_0030_cld_0,,¡Seguimos así!
 $ba_tnnl4_5010_1250_0030_cld_0,ACTOR,Cloud
-$ba_tnnl4_5010_2010_0010_tif_0,,¿Qué es eso?
+$ba_tnnl4_5010_2010_0010_tif_0,,Viene algo.
 $ba_tnnl4_5010_2010_0010_tif_0,ACTOR,Tifa
 $ba_tnnl4_5010_2010_0020_cld_0,,¿Aeronaves de combate?
 $ba_tnnl4_5010_2010_0020_cld_0,ACTOR,Cloud
@@ -192,17 +192,17 @@ $ev_tnnl4_0010_0040_tan_0,,"Debido al estado de alerta especial,"
 $ev_tnnl4_0010_0040_tan_0,ACTOR,Megafonía
 $ev_tnnl4_0010_0050_tan_0,,los horarios de todos los trenes se han visto gravemente alterados.
 $ev_tnnl4_0010_0050_tan_0,ACTOR,Megafonía
-$ev_tnnl4_0010_0060_blt_0,,La llegada a la estación del sector 4 se producirá con retraso.
+$ev_tnnl4_0010_0060_blt_0,,El objetivo es el reactor de mako n.º 5.
 $ev_tnnl4_0010_0060_blt_0,ACTOR,Barret
-$ev_tnnl4_0010_0070_blt_0,,El objetivo es el reactor de mako n.º 5.
+$ev_tnnl4_0010_0070_blt_0,,"Desde la estación, iremos por los callejones del centro."
 $ev_tnnl4_0010_0070_blt_0,ACTOR,Barret
-$ev_tnnl4_0010_0070_blt_1,,"Desde la estación, iremos por los callejones del centro."
+$ev_tnnl4_0010_0070_blt_1,,"Una vez dentro del reactor de mako,<br>será igual que en el n.º 1..."
 $ev_tnnl4_0010_0070_blt_1,ACTOR,Barret
-$ev_tnnl4_0010_0080_cld_0,,"Una vez dentro del reactor, será igual que el n.º 1."
+$ev_tnnl4_0010_0080_cld_0,,Vamos a por el depósito de mako.
 $ev_tnnl4_0010_0080_cld_0,ACTOR,Cloud
-$ev_tnnl4_0010_0090_blt_0,,Vamos a por el depósito de mako.
+$ev_tnnl4_0010_0090_blt_0,,¡Y lo vamos a hacer saltar por los aires!
 $ev_tnnl4_0010_0090_blt_0,ACTOR,Barret
-$ev_tnnl4_0010_0100_blt_0,,¡Y lo haremos volar por los aires!
+$ev_tnnl4_0010_0100_blt_0,,Lo haremos por Jessie y por Wedge.<br>Nosotros dos lo conseguiremos.
 $ev_tnnl4_0010_0100_blt_0,ACTOR,Barret
 $ev_tnnl4_0010_0110_tif_0,,
 $ev_tnnl4_0010_0110_tif_0,ACTOR,Tifa
@@ -210,71 +210,71 @@ $ev_tnnl4_0010_0120_cld_0,,
 $ev_tnnl4_0010_0120_cld_0,ACTOR,Cloud
 $ev_tnnl4_0010_0125_tif_0,,
 $ev_tnnl4_0010_0125_tif_0,ACTOR,
-$ev_tnnl4_0010_0130_tif_0,,Lo haremos por Jessie y por Wedge. Nosotros dos.
+$ev_tnnl4_0010_0130_tif_0,,"Hay pocos pasajeros, ¿eh?"
 $ev_tnnl4_0010_0130_tif_0,ACTOR,Tifa
-$ev_tnnl4_0010_0130_tif_1,,Hay pocos pasajeros.
+$ev_tnnl4_0010_0130_tif_1,,Lo del aviso de bomba<br>se ha extendido más rápido de lo que esperaba Biggs.
 $ev_tnnl4_0010_0130_tif_1,ACTOR,Tifa
-$ev_tnnl4_0010_0140_blt_0,,La noticia del atentado se ha extendido más rápido de lo que esperaba Biggs.
+$ev_tnnl4_0010_0140_blt_0,,¿Llama la atención si vamos juntos?
 $ev_tnnl4_0010_0140_blt_0,ACTOR,Barret
-$ev_tnnl4_0010_0140_blt_1,,¿Llama la atención si vamos juntos?
+$ev_tnnl4_0010_0140_blt_1,,Vosotros quedaos aquí.
 $ev_tnnl4_0010_0140_blt_1,ACTOR,Barret
 $ev_tnnl4_0010_0150_tif_0,,
 $ev_tnnl4_0010_0150_tif_0,ACTOR,
 $ev_tnnl4_0050_0009_snk_0,,
 $ev_tnnl4_0050_0009_snk_0,ACTOR,
-$ev_tnnl4_0050_0010_snk_0,,Vosotros quedaos aquí.
+$ev_tnnl4_0050_0010_snk_0,,¿Tú también los defiendes?
 $ev_tnnl4_0050_0010_snk_0,ACTOR,Gerente de Shinra
-$ev_tnnl4_0050_0030_snk_0,,¿Tú también los defiendes?
+$ev_tnnl4_0050_0030_snk_0,,"Vaya plaga, Avalancha."
 $ev_tnnl4_0050_0030_snk_0,ACTOR,Gerente de Shinra
 $ev_tnnl4_0050_0040_blt_0,,
 $ev_tnnl4_0050_0040_blt_0,ACTOR,Barret
-$ev_tnnl4_0050_0050_snk_0,,"Vaya molestia, Avalancha."
+$ev_tnnl4_0050_0050_snk_0,,"Con el aviso de bomba, todas las oficinas están hechas un caos.<br>En el lugar de los hechos no dejan de oírse gritos."
 $ev_tnnl4_0050_0050_snk_0,ACTOR,Gerente de Shinra
-$ev_tnnl4_0050_0060_snk_0,,La amenaza de bomba ha sembrado el caos en todas las oficinas. En el lugar de los hechos no dejan de oírse gritos.
+$ev_tnnl4_0050_0060_snk_0,,"Pero yo...<br>No, los empleados de Shinra lucharemos."
 $ev_tnnl4_0050_0060_snk_0,ACTOR,Gerente de Shinra
-$ev_tnnl4_0050_0060_snk_1,,"Pero yo... No, los empleados de Shinra lucharemos."
+$ev_tnnl4_0050_0060_snk_1,,¡Ni se nos ocurrirá parar el reactor!
 $ev_tnnl4_0050_0060_snk_1,ACTOR,Gerente de Shinra
-$ev_tnnl4_0050_0070_blt_0,,¡Ni se nos ocurrirá parar el reactor!
+$ev_tnnl4_0050_0070_blt_0,,Vaya...
 $ev_tnnl4_0050_0070_blt_0,ACTOR,Barret
-$ev_tnnl4_0050_0080_snk_0,,Vaya...
+$ev_tnnl4_0050_0080_snk_0,,¿Qué pasa? ¿Tienes alguna queja?
 $ev_tnnl4_0050_0080_snk_0,ACTOR,Gerente de Shinra
-$ev_tnnl4_0050_0090_blt_0,,¿Qué pasa? ¿Tienes alguna queja?
+$ev_tnnl4_0050_0090_blt_0,,¿Una queja? Pues mira...
 $ev_tnnl4_0050_0090_blt_0,ACTOR,Barret
-$ev_tnnl4_0050_0100_cld_0,,¿Una queja? Eso es...
+$ev_tnnl4_0050_0100_cld_0,,Ninguna en particular.
 $ev_tnnl4_0050_0100_cld_0,ACTOR,Cloud
 $ev_tnnl4_0050_0110_snk_0,,
 $ev_tnnl4_0050_0110_snk_0,ACTOR,
 $ev_tnnl4_0050_0115_snk_0,,
 $ev_tnnl4_0050_0115_snk_0,ACTOR,
-$ev_tnnl4_0050_0120_blt_0,,Ninguna en particular.
+$ev_tnnl4_0050_0120_blt_0,,¡Mocoso!
 $ev_tnnl4_0050_0120_blt_0,ACTOR,Barret
 $ev_tnnl4_0050_0129_cld_0,,
 $ev_tnnl4_0050_0129_cld_0,ACTOR,
-$ev_tnnl4_0050_0130_cld_0,,Qué hombre tan pequeño.
+$ev_tnnl4_0050_0130_cld_0,,"Tú mantente firme, sin moverte."
 $ev_tnnl4_0050_0130_cld_0,ACTOR,Cloud
 $ev_tnnl4_0050_0135_blt_0,,
 $ev_tnnl4_0050_0135_blt_0,ACTOR,
 $ev_tnnl4_0050_0136_blt_0,,
 $ev_tnnl4_0050_0136_blt_0,ACTOR,
-$ev_tnnl4_0050_0140_blt_0,,Tú mantente firme.
+$ev_tnnl4_0050_0140_blt_0,,"Cha-cha-cha-chán,<br>cha-cha-cha-chán..."
 $ev_tnnl4_0050_0140_blt_0,ACTOR,
-$ev_tnnl4_0070_0040_tan_0,,"Cha-cha-cha-chán, cha-cha-cha-chán."
+$ev_tnnl4_0070_0040_tan_0,,Activación del estado de alerta de emergencia.
 $ev_tnnl4_0070_0040_tan_0,ACTOR,Megafonía
-$ev_tnnl4_0070_0050_tan_0,,Activación del estado de alerta de emergencia.
+$ev_tnnl4_0070_0050_tan_0,,Sospecha de portadores de ID buscados.
 $ev_tnnl4_0070_0050_tan_0,ACTOR,Megafonía
 $ev_tnnl4_0070_0055_cld_0,,
 $ev_tnnl4_0070_0055_cld_0,ACTOR,
-$ev_tnnl4_0070_0060_tan_0,,Sospecha de portadores de ID buscados.
+$ev_tnnl4_0070_0060_tan_0,,"Desde el vagón de cola, comenzamos la inspección de los vagones<br>y la preparación del aislamiento."
 $ev_tnnl4_0070_0060_tan_0,ACTOR,Megafonía
-$ev_tnnl4_0070_0070_tif_0,,"Desde el vagón de cola, comenzamos la inspección de los vagones y la preparación del aislamiento."
+$ev_tnnl4_0070_0070_tif_0,,¡Esto es grave!
 $ev_tnnl4_0070_0070_tif_0,ACTOR,Tifa
 $ev_tnnl4_0070_0079_blt_0,,
 $ev_tnnl4_0070_0079_blt_0,ACTOR,
-$ev_tnnl4_0070_0080_blt_0,,¡Esto es grave!
+$ev_tnnl4_0070_0080_blt_0,,"¡Vosotros, venid rápido!"
 $ev_tnnl4_0070_0080_blt_0,ACTOR,Barret
 $ev_tnnl4_0070_0085_tif_0,,
 $ev_tnnl4_0070_0085_tif_0,ACTOR,
-$ev_tnnl4_0070_0090_ym01_0,,"¡Vosotros, venid rápido!"
+$ev_tnnl4_0070_0090_ym01_0,,¿¡Qué pasa!?
 $ev_tnnl4_0070_0090_ym01_0,ACTOR,Pasajero
 $ev_tnnl4_0070_0091_ym02_0,,
 $ev_tnnl4_0070_0091_ym02_0,ACTOR,
@@ -284,9 +284,9 @@ $ev_tnnl4_0070_0093_wm02_0,,
 $ev_tnnl4_0070_0093_wm02_0,ACTOR,
 $ev_tnnl4_0070_0100_ym02_0,,
 $ev_tnnl4_0070_0100_ym02_0,ACTOR,
-$ev_tnnl4_0070_0110_tif_0,,¿¡Qué pasa!?
+$ev_tnnl4_0070_0110_tif_0,,"¡Cloud, encárgate de esos!"
 $ev_tnnl4_0070_0110_tif_0,ACTOR,Tifa
-$ev_tnnl4_0070_0120_cld_0,,"¡Cloud, encárgate de esos!"
+$ev_tnnl4_0070_0120_cld_0,,Déjamelo a mí.
 $ev_tnnl4_0070_0120_cld_0,ACTOR,Cloud
 $ev_tnnl4_0090_0000_cld_0,,
 $ev_tnnl4_0090_0000_cld_0,ACTOR,
@@ -302,29 +302,29 @@ $ev_tnnl4_0090_0005_cld_0,,
 $ev_tnnl4_0090_0005_cld_0,ACTOR,
 $ev_tnnl4_0090_0006_blt_0,,
 $ev_tnnl4_0090_0006_blt_0,ACTOR,
-$ev_tnnl4_0090_0008_tif_0,,Déjamelo a mí.
+$ev_tnnl4_0090_0008_tif_0,,"¡Vamos, huid rápido!"
 $ev_tnnl4_0090_0008_tif_0,ACTOR,Tifa
 $ev_tnnl4_0090_0009_snk_0,,
 $ev_tnnl4_0090_0009_snk_0,ACTOR,
-$ev_tnnl4_0090_0010_snk_0,,"¡Vamos, huid rápido!"
+$ev_tnnl4_0090_0010_snk_0,,¿Qué pretendéis?
 $ev_tnnl4_0090_0010_snk_0,ACTOR,Gerente de Shinra
 $ev_tnnl4_0090_0015_tif_0,,
 $ev_tnnl4_0090_0015_tif_0,ACTOR,
-$ev_tnnl4_0090_0020_tif_0,,¿Qué pretendéis?
+$ev_tnnl4_0090_0020_tif_0,,Seguro que allí estaréis a salvo.
 $ev_tnnl4_0090_0020_tif_0,ACTOR,Tifa
-$ev_tnnl4_0090_0030_snk_0,,Seguro que allí estaréis a salvo.
+$ev_tnnl4_0090_0030_snk_0,,"Soy empleada de Shinra. Soy el enemigo, ¿no?"
 $ev_tnnl4_0090_0030_snk_0,ACTOR,Gerente de Shinra
-$ev_tnnl4_0090_0040_tif_0,,"Soy empleada de Shinra. Soy el enemigo, ¿no?"
+$ev_tnnl4_0090_0040_tif_0,,No sois enemigos.
 $ev_tnnl4_0090_0040_tif_0,ACTOR,Tifa
-$ev_tnnl4_0090_0050_tif_0,,No sois enemigos.
+$ev_tnnl4_0090_0050_tif_0,,Quiero proteger a todos. Por favor.
 $ev_tnnl4_0090_0050_tif_0,ACTOR,Tifa
 $ev_tnnl4_0090_0060_snk_0,,
 $ev_tnnl4_0090_0060_snk_0,ACTOR,
-$ev_tnnl4_0090_0060_snk_1,,Quiero proteger a todos. Por favor.
+$ev_tnnl4_0090_0060_snk_1,,Yo me encargo de estos.
 $ev_tnnl4_0090_0060_snk_1,ACTOR,Gerente de Shinra
 $ev_tnnl4_0090_0065_tif_0,,
 $ev_tnnl4_0090_0065_tif_0,ACTOR,
-$ev_tnnl4_0090_0070_tif_0,,Yo me encargo de estos.
+$ev_tnnl4_0090_0070_tif_0,,Los protejo.
 $ev_tnnl4_0090_0070_tif_0,ACTOR,Tifa
 $ev_tnnl4_0090_0071_tif_0,,
 $ev_tnnl4_0090_0071_tif_0,ACTOR,
@@ -332,31 +332,31 @@ $ev_tnnl4_0090_0072_tif_0,,
 $ev_tnnl4_0090_0072_tif_0,ACTOR,
 $ev_tnnl4_0090_0079_cld_0,,
 $ev_tnnl4_0090_0079_cld_0,ACTOR,
-$ev_tnnl4_0090_0080_cld_0,,Los protejo.
+$ev_tnnl4_0090_0080_cld_0,,No tienen fin.
 $ev_tnnl4_0090_0080_cld_0,ACTOR,Cloud
-$ev_tnnl4_0090_0090_tan_0,,No tienen fin.
+$ev_tnnl4_0090_0090_tan_0,,Confirmado el aislamiento de tres portadores de ID buscados.
 $ev_tnnl4_0090_0090_tan_0,ACTOR,Megafonía
 $ev_tnnl4_0090_0091_cld_0,,
 $ev_tnnl4_0090_0091_cld_0,ACTOR,
 $ev_tnnl4_0090_0092_tif_0,,
 $ev_tnnl4_0090_0092_tif_0,ACTOR,
-$ev_tnnl4_0090_0100_tan_0,,Confirmado el aislamiento de tres portadores de ID buscados.
+$ev_tnnl4_0090_0100_tan_0,,Pasamos a la fase de barrido.
 $ev_tnnl4_0090_0100_tan_0,ACTOR,Megafonía
-$ev_tnnl4_0090_0110_blt_0,,Pasamos a la fase de barrido.
+$ev_tnnl4_0090_0110_blt_0,,"Como dice el señor SOLDIER, ¿eh?"
 $ev_tnnl4_0090_0110_blt_0,ACTOR,Barret
-$ev_tnnl4_0090_0120_cld_0,,"Como dice el señor SOLDIER, ¿eh?"
+$ev_tnnl4_0090_0120_cld_0,,No hay más remedio.
 $ev_tnnl4_0090_0120_cld_0,ACTOR,Cloud
 $ev_tnnl4_0090_0160_blt_0,,
 $ev_tnnl4_0090_0160_blt_0,ACTOR,Barret
-$ev_tnnl4_0090_0170_cld_0,,No hay más remedio.
+$ev_tnnl4_0090_0170_cld_0,,La estación debe de estar rodeada.<br>Vamos a saltar.
 $ev_tnnl4_0090_0170_cld_0,ACTOR,Cloud
-$ev_tnnl4_0090_0180_blt_0,,La estación debe de estar rodeada. Vamos a saltar.
+$ev_tnnl4_0090_0180_blt_0,,¡¿En serio?!
 $ev_tnnl4_0090_0180_blt_0,ACTOR,Barret
-$ev_tnnl4_0090_0190_cld_0,,¡¿En serio?!
+$ev_tnnl4_0090_0190_cld_0,,Solo hay que reducir la velocidad.
 $ev_tnnl4_0090_0190_cld_0,ACTOR,Cloud
 $ev_tnnl4_0090_0192_tif_0,,
 $ev_tnnl4_0090_0192_tif_0,ACTOR,
-$ev_tnnl4_0090_0195_blt_0,,Solo hay que reducir la velocidad.
+$ev_tnnl4_0090_0195_blt_0,,"Eso es el ""plan E"" de Biggs, ¿no?"
 $ev_tnnl4_0090_0195_blt_0,ACTOR,Barret
 $ev_tnnl4_0090_0200_tif_0,,
 $ev_tnnl4_0090_0200_tif_0,ACTOR,
@@ -380,9 +380,9 @@ $ev_tnnl4_0090_0266_tif_0,,
 $ev_tnnl4_0090_0266_tif_0,ACTOR,
 $ev_tnnl4_0090_0270_blt_0,,
 $ev_tnnl4_0090_0270_blt_0,ACTOR,
-$ev_tnnl4_0090_0280_blt_0,,"Eso es el ""plan E"" de Biggs, ¿no?"
+$ev_tnnl4_0090_0280_blt_0,,"Entonces, primero...<br>¡Allá voy, allá voy, allá voooy!"
 $ev_tnnl4_0090_0280_blt_0,ACTOR,Barret
-$ev_tnnl4_0090_0300_cld_0,,"Entonces, primero... ¡Allá voy, allá voy, allá voooy!"
+$ev_tnnl4_0090_0300_cld_0,,¡Tifa!
 $ev_tnnl4_0090_0300_cld_0,ACTOR,Cloud
 $ev_tnnl4_0090_0310_tif_0,,
 $ev_tnnl4_0090_0310_tif_0,ACTOR,
@@ -402,7 +402,7 @@ $ev_tnnl4_0090_0350_tif_0,,
 $ev_tnnl4_0090_0350_tif_0,ACTOR,
 $ev_tnnl4_0110_0005_cld_0,,
 $ev_tnnl4_0110_0005_cld_0,ACTOR,
-$ev_tnnl4_0110_0010_cld_0,,¡Tifa!
+$ev_tnnl4_0110_0010_cld_0,,¿No hay manera?
 $ev_tnnl4_0110_0010_cld_0,ACTOR,Cloud
 $ev_tnnl4_0110_0011_cld_0,,
 $ev_tnnl4_0110_0011_cld_0,ACTOR,
@@ -418,25 +418,25 @@ $ev_tnnl4_0110_0019_ym02_0,,
 $ev_tnnl4_0110_0019_ym02_0,ACTOR,
 $ev_tnnl4_0110_0020_blt_0,,
 $ev_tnnl4_0110_0020_blt_0,ACTOR,
-$ev_tnnl4_0110_0030_tif_0,,No puedo.
+$ev_tnnl4_0110_0030_tif_0,,¡Date prisa!
 $ev_tnnl4_0110_0030_tif_0,ACTOR,Tifa
 $ev_tnnl4_0110_0035_tif_0,,
 $ev_tnnl4_0110_0035_tif_0,ACTOR,
-$ev_tnnl4_0110_0040_tif_0,,¡Date prisa!
+$ev_tnnl4_0110_0040_tif_0,,No tienen fin.
 $ev_tnnl4_0110_0040_tif_0,ACTOR,Tifa
-$ev_tnnl4_0110_0050_tan_0,,No tienen fin.
+$ev_tnnl4_0110_0050_tan_0,,Confirmado el aislamiento de tres portadores de ID buscados.
 $ev_tnnl4_0110_0050_tan_0,ACTOR,Megafonía
 $ev_tnnl4_0110_0055_blt_0,,
 $ev_tnnl4_0110_0055_blt_0,ACTOR,
 $ev_tnnl4_0110_0056_tif_0,,
 $ev_tnnl4_0110_0056_tif_0,ACTOR,
-$ev_tnnl4_0110_0060_tan_0,,No tienen fin.
+$ev_tnnl4_0110_0060_tan_0,,Pasamos a la fase de barrido.
 $ev_tnnl4_0110_0060_tan_0,ACTOR,Megafonía
 $ev_tnnl4_0110_0065_blt_0,,
 $ev_tnnl4_0110_0065_blt_0,ACTOR,
 $ev_tnnl4_0110_0067_tif_0,,
 $ev_tnnl4_0110_0067_tif_0,ACTOR,
-$ev_tnnl4_0110_0070_blt_0,,Pasamos a la fase de barrido.
+$ev_tnnl4_0110_0070_blt_0,,No queda otra que bajar.
 $ev_tnnl4_0110_0070_blt_0,ACTOR,Barret
 $ev_tnnl4_0110_0072_tif_0,,
 $ev_tnnl4_0110_0072_tif_0,ACTOR,
@@ -460,21 +460,21 @@ $ev_tnnl4_0110_0110_cld_0,,
 $ev_tnnl4_0110_0110_cld_0,ACTOR,
 $ev_tnnl4_0120_0005_cld_0,,
 $ev_tnnl4_0120_0005_cld_0,ACTOR,
-$ev_tnnl4_0120_0010_cld_0,,No queda otra que bajar.
+$ev_tnnl4_0120_0010_cld_0,,Tifa. Barret.
 $ev_tnnl4_0120_0010_cld_0,ACTOR,Cloud
 $ev_tnnl4_0120_0011_cld_0,,
 $ev_tnnl4_0120_0011_cld_0,ACTOR,
 $ev_tnnl4_0120_0015_cld_0,,
 $ev_tnnl4_0120_0015_cld_0,ACTOR,
-$ev_tnnl4_0120_0020_cld_0,,Tifa. Barret.
+$ev_tnnl4_0120_0020_cld_0,,"No me sigáis más, os vais a romper."
 $ev_tnnl4_0120_0020_cld_0,ACTOR,Cloud
 $ev_tnnl4_0160_0000_cld_0,,
 $ev_tnnl4_0160_0000_cld_0,ACTOR,
 $ev_tnnl4_0160_0005_tif_0,,
 $ev_tnnl4_0160_0005_tif_0,ACTOR,
-$ev_tnnl4_0160_0010_cld_0,,No me sigáis hasta que os rompáis.
+$ev_tnnl4_0160_0010_cld_0,,¿Estás bien?
 $ev_tnnl4_0160_0010_cld_0,ACTOR,Cloud
-$ev_tnnl4_0160_0020_tif_0,,¿Estás bien?
+$ev_tnnl4_0160_0020_tif_0,,Sí.
 $ev_tnnl4_0160_0020_tif_0,ACTOR,Tifa
 $ev_tnnl4_0160_0021_cld_0,,
 $ev_tnnl4_0160_0021_cld_0,ACTOR,
@@ -484,9 +484,9 @@ $ev_tnnl4_0160_0024_cld_0,,
 $ev_tnnl4_0160_0024_cld_0,ACTOR,
 $ev_tnnl4_0160_0026_cld_0,,
 $ev_tnnl4_0160_0026_cld_0,ACTOR,
-$ev_tnnl4_0160_0030_cld_0,,Sí.
+$ev_tnnl4_0160_0030_cld_0,,"Tifa, ¿puedes seguir?"
 $ev_tnnl4_0160_0030_cld_0,ACTOR,Cloud
-$ev_tnnl4_0160_0040_tif_0,,"Tifa, ¿puedes seguir?"
+$ev_tnnl4_0160_0040_tif_0,,¡Estoy bien!
 $ev_tnnl4_0160_0040_tif_0,ACTOR,Tifa
 $ev_tnnl4_0160_0050_cld_0,,
 $ev_tnnl4_0160_0050_cld_0,ACTOR,
@@ -494,59 +494,59 @@ $ev_tnnl4_0160_0060_tif_0,,
 $ev_tnnl4_0160_0060_tif_0,ACTOR,
 $ev_tnnl4_0180_0010_hyd_0,,
 $ev_tnnl4_0180_0010_hyd_0,ACTOR,
-$ev_tnnl4_0180_0010_hyd_1,,¡Estoy bien!
+$ev_tnnl4_0180_0010_hyd_1,,Así que os habéis colado en la fase de barrido.
 $ev_tnnl4_0180_0010_hyd_1,ACTOR,Heidegger
-$ev_tnnl4_0180_0010_hyd_2,,Así que os habéis colado en la fase de barrido.
+$ev_tnnl4_0180_0010_hyd_2,,¡Qué divertido! ¡Qué placer!
 $ev_tnnl4_0180_0010_hyd_2,ACTOR,Heidegger
 $ev_tnnl4_0180_0020_kb01_0,,
 $ev_tnnl4_0180_0020_kb01_0,ACTOR,Subordinado
-$ev_tnnl4_0180_0030_hyd_0,,¡Qué divertido! ¡Qué placer!
+$ev_tnnl4_0180_0030_hyd_0,,Sois unas ratas persistentes.
 $ev_tnnl4_0180_0030_hyd_0,ACTOR,Heidegger
-$ev_tnnl4_0180_0030_hyd_1,,Sois unas ratas persistentes.
+$ev_tnnl4_0180_0030_hyd_1,,¿Habéis dejado vivo al tercero?
 $ev_tnnl4_0180_0030_hyd_1,ACTOR,Heidegger
-$ev_tnnl4_0180_0040_kb01_0,,¿Habéis dejado vivo al tercero?
+$ev_tnnl4_0180_0040_kb01_0,,Lo tenemos acorralado.
 $ev_tnnl4_0180_0040_kb01_0,ACTOR,Subordinado
-$ev_tnnl4_0180_0050_hyd_0,,Lo tenemos acorralado.
+$ev_tnnl4_0180_0050_hyd_0,,Haced que se reúna con los otros dos.
 $ev_tnnl4_0180_0050_hyd_0,ACTOR,Heidegger
-$ev_tnnl4_0180_0060_kb01_0,,Haced que se reúna con los otros dos.
+$ev_tnnl4_0180_0060_kb01_0,,Entendido.
 $ev_tnnl4_0180_0060_kb01_0,ACTOR,Subordinado
 $ev_tnnl4_0180_0070_hyd_0,,
 $ev_tnnl4_0180_0070_hyd_0,ACTOR,
-$ev_tnnl4_0230_0010_blt_0,,Entendido.
+$ev_tnnl4_0230_0010_blt_0,,"A partir de aquí es el ""plan E""."
 $ev_tnnl4_0230_0010_blt_0,ACTOR,Barret
-$ev_tnnl4_0230_0020_cld_0,,"A partir de aquí es el ""plan E""."
+$ev_tnnl4_0230_0020_cld_0,,Te escucho.
 $ev_tnnl4_0230_0020_cld_0,ACTOR,Cloud
-$ev_tnnl4_0230_0030_blt_0,,Te escucho.
+$ev_tnnl4_0230_0030_blt_0,,"Si todo hubiera salido según lo previsto, sería el plan A."
 $ev_tnnl4_0230_0030_blt_0,ACTOR,Barret
-$ev_tnnl4_0230_0030_blt_1,,"Si todo hubiera salido según lo previsto, sería el plan A."
+$ev_tnnl4_0230_0030_blt_1,,"Ahora nos hemos desviado de lo previsto,<br>pero no hay fallos."
 $ev_tnnl4_0230_0030_blt_1,ACTOR,Barret
-$ev_tnnl4_0230_0030_blt_2,,"Ahora nos hemos desviado de lo previsto, pero no hay fallos."
+$ev_tnnl4_0230_0030_blt_2,,"Por orden de cercanía al reactor:<br>plan B, C, D... ¡y así!"
 $ev_tnnl4_0230_0030_blt_2,ACTOR,Barret
-$ev_tnnl4_0230_0030_blt_3,,"Por orden de cercanía al reactor: plan B, C, D... ¡y así!"
+$ev_tnnl4_0230_0030_blt_3,,Esta es la ruta que va directa<br>de la estación al reactor.
 $ev_tnnl4_0230_0030_blt_3,ACTOR,Barret
-$ev_tnnl4_0230_0030_blt_4,,Esta es la ruta que va directa de la estación al reactor.
+$ev_tnnl4_0230_0030_blt_4,,Tengo preparadas varias opciones.
 $ev_tnnl4_0230_0030_blt_4,ACTOR,Barret
-$ev_tnnl4_0230_0040_cld_0,,Tengo preparadas varias opciones.
+$ev_tnnl4_0230_0040_cld_0,,¿Cuántas hay?
 $ev_tnnl4_0230_0040_cld_0,ACTOR,Cloud
-$ev_tnnl4_0230_0050_tif_0,,¿Cuántas hay?
+$ev_tnnl4_0230_0050_tif_0,,Hasta la E.
 $ev_tnnl4_0230_0050_tif_0,ACTOR,Tifa
-$ev_tnnl4_0230_0060_cld_0,,Hasta la E.
+$ev_tnnl4_0230_0060_cld_0,,Por los pelos.
 $ev_tnnl4_0230_0060_cld_0,ACTOR,Cloud
 $ev_tnnl4_0230_0070_blt_0,,
 $ev_tnnl4_0230_0070_blt_0,ACTOR,
-$ev_tnnl4_0230_0070_blt_1,,Por los pelos.
+$ev_tnnl4_0230_0070_blt_1,,¡Qué suerte!
 $ev_tnnl4_0230_0070_blt_1,ACTOR,Barret
-$ev_tnnl4_0230_0080_tif_0,,¡Qué suerte!
+$ev_tnnl4_0230_0080_tif_0,,"El tren en el que íbamos era la línea del sector 4,<br>que une el pilar principal con el sector 4."
 $ev_tnnl4_0230_0080_tif_0,ACTOR,Tifa
-$ev_tnnl4_0230_0080_tif_1,,"El tren en el que íbamos era la línea del sector 4, que une el pilar principal con el sector 4."
+$ev_tnnl4_0230_0080_tif_1,,"Donde estamos ahora es la línea del reactor de mako n.º 5,<br>la de al lado."
 $ev_tnnl4_0230_0080_tif_1,ACTOR,Tifa
-$ev_tnnl4_0230_0090_blt_0,,"Donde estamos ahora es la línea del reactor de mako n.º 5, la de al lado."
+$ev_tnnl4_0230_0090_blt_0,,Primero avanzaremos hacia el reactor<br>siguiendo las vías.
 $ev_tnnl4_0230_0090_blt_0,ACTOR,Barret
-$ev_tnnl4_0230_0090_blt_1,,Primero avanzaremos hacia el reactor siguiendo las vías.
+$ev_tnnl4_0230_0090_blt_1,,Las estaciones cercanas al reactor están vigiladas<br>que da miedo.
 $ev_tnnl4_0230_0090_blt_1,ACTOR,Barret
-$ev_tnnl4_0230_0090_blt_2,,Las estaciones cercanas al reactor están vigiladas que da miedo.
+$ev_tnnl4_0230_0090_blt_2,,Pero no llegaremos a la estación.<br>Nos desviaremos antes.
 $ev_tnnl4_0230_0090_blt_2,ACTOR,Barret
-$ev_tnnl4_0230_0100_tif_0,,Pero no llegaremos a la estación. Nos desviaremos antes.
+$ev_tnnl4_0230_0100_tif_0,,Vamos.
 $ev_tnnl4_0230_0100_tif_0,ACTOR,Tifa
 $ev_tnnl4_0230_0110_blt_0,,Nuestros compañeros del sector 5 han dejado marcas. No hay de qué preocuparse.
 $ev_tnnl4_0230_0110_blt_0,ACTOR,Barret
@@ -726,7 +726,7 @@ $ev_tnnl4_0390_0127_kd01_0,,
 $ev_tnnl4_0390_0127_kd01_0,ACTOR,
 $ev_tnnl4_0430_0010_blt_0,,De aquí en adelante se va a poner un poco peliagudo.
 $ev_tnnl4_0430_0010_blt_0,ACTOR,Barret
-$ev_tnnl4_0430_0020_cld_0,,Ya era hora.
+$ev_tnnl4_0430_0020_cld_0,,A estas alturas...
 $ev_tnnl4_0430_0020_cld_0,ACTOR,Cloud
 $ev_tnnl4_8020_0010_cld_0,,
 $ev_tnnl4_8020_0010_cld_0,ACTOR,
@@ -928,7 +928,7 @@ $tk_tnnl4_0195_0000_cld_0,,
 $tk_tnnl4_0195_0000_cld_0,ACTOR,
 $tk_tnnl4_0195_0010_tif_0,,¡Ahí está!
 $tk_tnnl4_0195_0010_tif_0,ACTOR,Tifa
-$tk_tnnl4_0195_0020_tif_0,,Está cerca. ¡Date prisa!
+$tk_tnnl4_0195_0020_tif_0,,Está cerca. ¡Démonos prisa!
 $tk_tnnl4_0195_0020_tif_0,ACTOR,Tifa
 $tk_tnnl4_0205_0010_tif_0,,Por estas escaleras deberíamos poder pasar al otro lado.
 $tk_tnnl4_0205_0010_tif_0,ACTOR,Tifa
@@ -1080,7 +1080,7 @@ $tk_tnnl4_1800_0020_mn01_0,,"No digo que no entienda los argumentos de Avalancha
 $tk_tnnl4_1800_0020_mn01_0,ACTOR,
 $tk_tnnl4_2020_0010_blt_0,,"Oye, no andes de aquí para allá."
 $tk_tnnl4_2020_0010_blt_0,ACTOR,Barret
-$tk_tnnl4_2030_0010_blt_0,,"Tifa no está por ahí, idiota."
+$tk_tnnl4_2030_0010_blt_0,,Tifa no está por ahí.
 $tk_tnnl4_2030_0010_blt_0,ACTOR,Barret
 $tk_tnnl4_2110_0010_cld_0,,El ruido no viene de aquí.
 $tk_tnnl4_2110_0010_cld_0,ACTOR,Cloud
@@ -1108,7 +1108,7 @@ $tk_tnnl4_2710_0010_tif_0,,El reactor no está por aquí.
 $tk_tnnl4_2710_0010_tif_0,ACTOR,Tifa
 $tk_tnnl4_2720_0010_blt_0,,No te orientas nada bien.
 $tk_tnnl4_2720_0010_blt_0,ACTOR,Barret
-$tk_tnnl4_2730_0010_blt_0,,"Si vamos más allá, tendrás que explicártelo."
+$tk_tnnl4_2730_0010_blt_0,,"Si vamos más allá, tendrás que darnos una explicación."
 $tk_tnnl4_2730_0010_blt_0,ACTOR,Barret
 $tk_tnnl4_2730_0020_tif_0,,"El reactor está en la dirección opuesta, ¿no?"
 $tk_tnnl4_2730_0020_tif_0,ACTOR,Tifa
@@ -1122,7 +1122,7 @@ $tk_tnnl4_2820_0010_tif_0,,¿Era por aquí?
 $tk_tnnl4_2820_0010_tif_0,ACTOR,Tifa
 $tk_tnnl4_2820_0020_blt_0,,"Oye, señor Cloud."
 $tk_tnnl4_2820_0020_blt_0,ACTOR,Barret
-$tk_tnnl4_2820_0030_tif_0,,¿No deberíamos volver una vez?
+$tk_tnnl4_2820_0030_tif_0,,¿Y si volvemos?
 $tk_tnnl4_2820_0030_tif_0,ACTOR,Tifa
 $tk_tnnl4_2910_0010_blt_0,,"Oye, por aquí no."
 $tk_tnnl4_2910_0010_blt_0,ACTOR,Barret
@@ -1186,7 +1186,7 @@ $tk_tnnl4_9030_0020_blt_0,,"Era un trabajo que tenía que hacer con Jessie, así
 $tk_tnnl4_9030_0020_blt_0,ACTOR,Barret
 $tk_tnnl4_9030_0030_blt_0,,Hay que ir a ayudarlo.
 $tk_tnnl4_9030_0030_blt_0,ACTOR,Barret
-$tk_tnnl4_9030_0040_tif_0,,¿Estás bien?
+$tk_tnnl4_9030_0040_tif_0,,Sí.
 $tk_tnnl4_9030_0040_tif_0,ACTOR,Tifa
 $tk_tnnl4_9040_0010_tif_0,,¿Qué será?
 $tk_tnnl4_9040_0010_tif_0,ACTOR,Tifa
@@ -1234,7 +1234,7 @@ $tk_tnnl4_9060_0020_blt_0,,¿Tiramos la pared abajo?
 $tk_tnnl4_9060_0020_blt_0,ACTOR,Barret
 $tk_tnnl4_9060_0030_cld_0,,No tiene gracia.
 $tk_tnnl4_9060_0030_cld_0,ACTOR,Cloud
-$tk_tnnl4_9060_0040_blt_0,,¿Lo digo en serio?
+$tk_tnnl4_9060_0040_blt_0,,"Lo digo en serio, ¿eh?"
 $tk_tnnl4_9060_0040_blt_0,ACTOR,Barret
 $tk_tnnl4_9065_0010_blt_0,,No me digas que te has perdido.
 $tk_tnnl4_9065_0010_blt_0,ACTOR,Barret
